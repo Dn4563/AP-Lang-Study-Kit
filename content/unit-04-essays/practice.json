@@ -1,0 +1,1156 @@
+{
+ "sections": [
+  {
+   "name": "Rhetorical analysis essays",
+   "mode": "practice",
+   "tips": [
+    "On the midterm you choose ONE essay: a rhetorical analysis or an argument. Here each part of the essay has its own box so you can check it against a model.",
+    "Before writing: TAG, the command, the conquer question (\"What...?\"), then inform + persuade. Find 2 pieces of evidence each in the beginning, middle and end.",
+    "Name specific choices and a specific purpose; never \"ethos, pathos, logos\" or \"to convey his message.\" Use active verbs, not \"uses.\"",
+    "Scoring here is by part (5 boxes); the real rubric is 6 points: thesis 1, evidence and commentary 4 (all body paragraphs together), sophistication 1."
+   ],
+   "sources": {
+    "banneker": {
+     "title": "Benjamin Banneker, letter to Thomas Jefferson (1791), excerpt",
+     "attr": "Public domain. Text as printed in William Wells Brown, The Black Man (1863); a few sentences of the letter are left out between paragraphs.",
+     "label": "Primary source",
+     "paras": [
+      "It is a truth too well attested to need a proof here, that we are a race of beings who have long labored under the abuse and censure of the world; that we have long been looked upon with an eye of contempt, and considered rather as brutish than human, and scarcely capable of mental endowments. I hope I may safely admit, in consequence of the report which has reached me, that you are a man far less inflexible in sentiments of this nature than many others; that you are measurably friendly and well disposed towards us, and that you are willing to lend your aid and assistance for our relief from those many distresses and numerous calamities to which we are reduced. If this is founded in truth, I apprehend you will embrace every opportunity to eradicate that train of absurd and false ideas and opinions which so generally prevail with respect to us, and that your sentiments are concurrent with mine, which are, that one universal Father hath given being to us all; that he hath not only made us all of one flesh, but that he hath also, without partiality, afforded us all the same sensations, and endowed us all with the same faculties; and that, however variable we may be in society or religion, however diversified in situation or in color, we are all of the same family, and stand in the same relation to him. If these are sentiments of which you are fully persuaded, you cannot but acknowledge that it is the indispensable duty of those who maintain the rights of human nature, and who profess the obligations of Christianity, to extend their power and influence to the relief of every part of the human race from whatever burden or oppression they may unjustly labor under; and this, I apprehend, a full conviction of the truth and obligation of these principles should lead all to. I have long been convinced that if your love for yourselves, and for those inestimable laws which preserved to you the rights of human nature, was founded on sincerity, you could not but be solicitous that every individual, of whatever rank or distinction, might with you equally enjoy the blessings thereof; neither could you rest satisfied short of the most active effusion of your exertions, in order to effect their promotion from any state of degradation to which the unjustifiable cruelty and barbarism of men may have reduced them.",
+      "I freely and cheerfully acknowledge that I am one of the African race, and in that color which is natural to them, of the deepest dye; and it is under a sense of the most profound gratitude to the Supreme Ruler of the universe, that I now confess to you that I am not under that state of tyrannical thraldom and inhuman captivity to which too many of my brethren are doomed; but that I have abundantly tasted of the fruition of those blessings which proceed from that free and unequalled liberty with which you are favored, and which I hope you will willingly allow you have mercifully received from the immediate hand of that Being from whom proceedeth every good and perfect gift.",
+      "Your knowledge of the situation of my brethren is too extensive to need a recital here; neither shall I presume to prescribe methods by which they may be relieved, otherwise than by recommending to you and to others to wean yourselves from those narrow prejudices which you have imbibed with respect to them, and, as Job proposed to his friends, 'put your soul in their souls' stead.' Thus shall your hearts be enlarged with kindness and benevolence towards them; and thus shall you need neither the direction of myself or others in what manner to proceed herein. The calculation for this almanac is the production of my arduous study in my advanced stage of life; for having long had unbounded desires to become acquainted with the secrets of nature, I have had to gratify my curiosity herein through my own assiduous application to astronomical study, in which I need not recount to you the many difficulties and disadvantages which I have had to encounter."
+     ]
+    },
+    "sentiments": {
+     "title": "Declaration of Sentiments, Seneca Falls Convention (1848), excerpt",
+     "attr": "Public domain. Some of the grievances are left out.",
+     "label": "Primary source",
+     "paras": [
+      "When, in the course of human events, it becomes necessary for one portion of the family of man to assume among the people of the earth a position different from that which they have hitherto occupied, but one to which the laws of nature and of nature's God entitle them, a decent respect to the opinions of mankind requires that they should declare the causes that impel them to such a course.",
+      "We hold these truths to be self-evident; that all men and women are created equal; that they are endowed by their Creator with certain inalienable rights; that among these are life, liberty, and the pursuit of happiness; that to secure these rights governments are instituted, deriving their just powers from the consent of the governed. Whenever any form of government becomes destructive of these ends, it is the right of those who suffer from it to refuse allegiance to it, and to insist upon the institution of a new government, laying its foundation on such principles, and organizing its powers in such form, as to them shall seem most likely to effect their safety and happiness. Prudence, indeed, will dictate that governments long established should not be changed for light and transient causes; and, accordingly, all experience hath shown that mankind are more disposed to suffer, while evils are sufferable, than to right themselves by abolishing the forms to which they were accustomed. But when a long train of abuses and usurpations, pursuing invariably the same object, evinces a design to reduce them under absolute despotism, it is their duty to throw off such government, and to provide new guards for their future security. Such has been the patient sufferance of the women under this government, and such is now the necessity which constrains them to demand the equal station to which they are entitled.",
+      "The history of mankind is a history of repeated injuries and usurpations on the part of man toward woman, having in direct object the establishment of an absolute tyranny over her. To prove this, let facts be submitted to a candid world.",
+      "He has never permitted her to exercise her inalienable right to the elective franchise.",
+      "He has compelled her to submit to laws, in the formation of which she had no voice.",
+      "He has withheld from her rights which are given to the most ignorant and degraded men - both natives and foreigners.",
+      "He has made her, if married, in the eye of the law, civilly dead.",
+      "He has taken from her all right in property, even to the wages she earns.",
+      "He has monopolized nearly all the profitable employments, and from those she is permitted to follow, she receives but a scanty remuneration.",
+      "He has denied her the facilities for obtaining a thorough education - all colleges being closed against her.",
+      "He has endeavored, in every way that he could to destroy her confidence in her own powers, to lessen her self-respect, and to make her willing to lead a dependent and abject life.",
+      "Now, in view of this entire disfranchisement of one-half the people of this country, their social and religious degradation, - in view of the unjust laws above mentioned, and because women do feel themselves aggrieved, oppressed, and fraudulently deprived of their most sacred rights, we insist that they have immediate admission to all the rights and privileges which belong to them as citizens of these United States.",
+      "In entering upon the great work before us, we anticipate no small amount of misconception, misrepresentation, and ridicule; but we shall use every instrumentality within our power to effect our object. We shall employ agents, circulate tracts, petition the State and national Legislatures, and endeavor to enlist the pulpit and the press in our behalf. We hope this Convention will be followed by a series of Conventions, embracing every part of the country.",
+      "Firmly relying upon the final triumph of the Right and the True, we do this day affix our signatures to this declaration."
+     ]
+    },
+    "bush": {
+     "title": "President George W. Bush, address to the nation, September 11, 2001",
+     "attr": "Public domain (a U.S. government work). Full text.",
+     "label": "Primary source",
+     "paras": [
+      "Good evening. Today, our fellow citizens, our way of life, our very freedom came under attack in a series of deliberate and deadly terrorist acts. The victims were in airplanes, or in their offices; secretaries, businessmen and women, military and federal workers; moms and dads, friends and neighbors. Thousands of lives were suddenly ended by evil, despicable acts of terror.",
+      "The pictures of airplanes flying into buildings, fires burning, huge structures collapsing, have filled us with disbelief, terrible sadness, and a quiet, unyielding anger. These acts of mass murder were intended to frighten our nation into chaos and retreat. But they have failed; our country is strong.",
+      "A great people have been moved to defend a great nation. Terrorist attacks can shake the foundations of our biggest buildings, but they cannot touch the foundation of America. These acts shattered steel, but they cannot dent the steel of American resolve.",
+      "America was targeted for attack because we're the brightest beacon for freedom and opportunity in the world. And no one will keep that light from shining.",
+      "Today, our nation saw evil, the very worst of human nature. And we responded with the best of America -- with the daring of our rescue workers, with the caring for strangers and neighbors who came to give blood and help in any way they could.",
+      "Immediately following the first attack, I implemented our government's emergency response plans. Our military is powerful, and it's prepared. Our emergency teams are working in New York City and Washington, D.C. to help with local rescue efforts.",
+      "Our first priority is to get help to those who have been injured, and to take every precaution to protect our citizens at home and around the world from further attacks.",
+      "The functions of our government continue without interruption. Federal agencies in Washington which had to be evacuated today are reopening for essential personnel tonight, and will be open for business tomorrow. Our financial institutions remain strong, and the American economy will be open for business, as well.",
+      "The search is underway for those who are behind these evil acts. I've directed the full resources of our intelligence and law enforcement communities to find those responsible and to bring them to justice. We will make no distinction between the terrorists who committed these acts and those who harbor them.",
+      "I appreciate so very much the members of Congress who have joined me in strongly condemning these attacks. And on behalf of the American people, I thank the many world leaders who have called to offer their condolences and assistance.",
+      "America and our friends and allies join with all those who want peace and security in the world, and we stand together to win the war against terrorism. Tonight, I ask for your prayers for all those who grieve, for the children whose worlds have been shattered, for all whose sense of safety and security has been threatened. And I pray they will be comforted by a power greater than any of us, spoken through the ages in Psalm 23: \"Even though I walk through the valley of the shadow of death, I fear no evil, for You are with me.\"",
+      "This is a day when all Americans from every walk of life unite in our resolve for justice and peace. America has stood down enemies before, and we will do so this time. None of us will ever forget this day. Yet, we go forward to defend freedom and all that is good and just in our world.",
+      "Thank you. Good night, and God bless America."
+     ]
+    }
+   },
+   "questions": [
+    {
+     "id": "RA1",
+     "type": "saq",
+     "laq": true,
+     "kind": "ra",
+     "label": "Rhetorical analysis essay",
+     "title": "Rhetorical analysis: Banneker's letter (1791)",
+     "lead": "In 1791 Benjamin Banneker, a free Black astronomer and mathematician, sent the almanac he had calculated to Thomas Jefferson, then the U.S. Secretary of State and the author of the Declaration of Independence, along with a letter. Read the excerpt carefully. Write an essay that analyzes the rhetorical choices Banneker makes to argue against slavery and prejudice.",
+     "parts": [
+      {
+       "k": "A",
+       "prompt": "Introduction and thesis",
+       "skill": "Row A: thesis (1 point)",
+       "ph": "Your introduction: TAG, the context as an appositive, then a thesis naming 2 or 3 specific choices and the purpose (understand + do).",
+       "model": "In his 1791 letter to Thomas Jefferson, Benjamin Banneker—a free Black astronomer writing to the man who had declared that all men are created equal—flatters Jefferson's open mind, appeals to the shared faith that \"one universal Father hath given being to us all,\" and presents his own almanac as living proof of Black ability. Together these choices expose the gap between Jefferson's professed principles and the prejudice he holds, in order to move him to \"wean\" himself from that prejudice and use his power for the relief of the enslaved.",
+       "earns": "Your thesis is defensible and names the writer's specific rhetorical choices (not \"ethos, pathos, logos\" or \"strategies\") and a specific purpose (not \"to convey his message\").",
+       "check": [
+        [
+         "banneker"
+        ],
+        [
+         "flatter",
+         "flatters",
+         "praise",
+         "praises",
+         "compliment"
+        ],
+        [
+         "faith",
+         "father",
+         "religion",
+         "religious",
+         "christianity",
+         "god"
+        ],
+        [
+         "almanac",
+         "proof",
+         "his own"
+        ],
+        [
+         "prejudice",
+         "slavery",
+         "enslaved",
+         "hypocrisy",
+         "gap"
+        ]
+       ],
+       "checkLabels": [
+        "Names the writer",
+        "Choice 1: praise or flattery of Jefferson",
+        "Choice 2: the shared religious appeal",
+        "Choice 3: his almanac as proof",
+        "The purpose: prejudice, slavery or hypocrisy"
+       ]
+      },
+      {
+       "k": "B",
+       "prompt": "Body paragraph 1",
+       "skill": "Row B: evidence and commentary",
+       "ph": "Topic sentence (choice + why), evidence from the beginning of the passage (\"Take, for example, how...\"), then at least 2 sentences of commentary.",
+       "model": "Banneker opens not with an attack but with careful flattery, which makes his later charge harder to refuse. Take, for example, how he says he hopes he may \"safely admit\" that Jefferson is \"far less inflexible\" than many others and \"measurably friendly\" toward Black Americans. These hedged compliments do two jobs at once. They praise Jefferson enough to keep him reading, yet words like \"measurably\" quietly signal that Banneker expects more than Jefferson has done. By casting Jefferson as the reasonable exception, Banneker invites him to live up to that image, so that agreeing with the rest of the letter becomes the only way for Jefferson to remain the man Banneker describes.",
+       "earns": "Specific, embedded evidence, and commentary that explains HOW the choice works on this audience and ties it to the purpose in your thesis.",
+       "check": [
+        [
+         "flattery",
+         "praise",
+         "compliment",
+         "compliments",
+         "flatters"
+        ],
+        [
+         "inflexible",
+         "friendly",
+         "safely admit"
+        ],
+        [
+         "jefferson"
+        ],
+        [
+         "prejudice",
+         "agree",
+         "agreeing",
+         "live up",
+         "charge"
+        ]
+       ],
+       "checkLabels": [
+        "Names the choice (flattery or praise)",
+        "Quotes the passage (\"far less inflexible,\" \"measurably friendly\")",
+        "Says how it works on Jefferson",
+        "Ties it to the purpose"
+       ]
+      },
+      {
+       "k": "C",
+       "prompt": "Body paragraph 2",
+       "skill": "Row B: evidence and commentary",
+       "ph": "Second choice, evidence from the middle of the passage, commentary that ties it to the same purpose.",
+       "model": "Next, Banneker grounds his argument in a religious premise that Jefferson cannot deny without contradicting himself. He insists that \"one universal Father hath given being to us all\" and that God has \"endowed us all with the same faculties.\" The archaic, scriptural diction lifts the claim from opinion to sacred principle, and the repeated \"us all\" erases the line between Banneker and his reader. Once Jefferson accepts this common father, Banneker draws the conclusion: anyone who professes Christianity has an \"indispensable duty\" to relieve \"every part of the human race\" from oppression. The deductive move turns Jefferson's own faith into the major premise of an argument against slavery.",
+       "earns": "A new choice (or new work by the same one), specific evidence, and commentary tied to the SAME purpose, so the line of reasoning holds.",
+       "check": [
+        [
+         "religious",
+         "faith",
+         "father",
+         "god",
+         "christianity",
+         "scriptural"
+        ],
+        [
+         "universal father",
+         "same faculties",
+         "us all",
+         "indispensable duty"
+        ],
+        [
+         "deductive",
+         "premise",
+         "duty",
+         "contradict",
+         "contradicting"
+        ]
+       ],
+       "checkLabels": [
+        "Names the choice (the religious appeal)",
+        "Quotes the passage",
+        "Explains the logic: shared premise leads to duty"
+       ]
+      },
+      {
+       "k": "D",
+       "prompt": "Body paragraph 3",
+       "skill": "Row B: evidence and commentary",
+       "ph": "Third choice (or the same choice doing new work), evidence from the end, commentary, closing sentence back to the purpose.",
+       "model": "Finally, Banneker offers himself as evidence. He \"freely and cheerfully\" acknowledges that he is \"of the African race\" and \"of the deepest dye,\" then reveals that the almanac in Jefferson's hands is \"the production of my arduous study.\" The juxtaposition is deliberate: the very person whom prejudice calls \"scarcely capable of mental endowments\" has calculated the motions of the heavens. Rather than argue that Black people are capable, Banneker lets the almanac prove it, and he closes by asking Jefferson to \"put your soul in their souls' stead,\" an allusion to Job that asks for empathy instead of pity. All of this would move Jefferson to see that his prejudice is a false idea he can abandon.",
+       "earns": "Specific evidence from the end of the passage and commentary that explains how this choice works with the earlier ones. All three body paragraphs together decide Row B (4 points).",
+       "check": [
+        [
+         "almanac",
+         "evidence",
+         "proof",
+         "himself"
+        ],
+        [
+         "juxtaposition",
+         "contrast",
+         "allusion",
+         "job"
+        ],
+        [
+         "deepest dye",
+         "arduous study",
+         "souls' stead",
+         "souls stead",
+         "mental endowments"
+        ],
+        [
+         "prejudice",
+         "empathy",
+         "abandon"
+        ]
+       ],
+       "checkLabels": [
+        "Names the choice (himself and his almanac as proof)",
+        "Names a device (juxtaposition, contrast or allusion)",
+        "Quotes the passage",
+        "Ties it to the purpose"
+       ]
+      },
+      {
+       "k": "E",
+       "prompt": "Conclusion",
+       "skill": "Row C: sophistication (1 point)",
+       "ph": "Glass slipper: 2 or 3 abstract ideas, tie them to the purpose (a metaphor helps), end with a universal application, not a question.",
+       "model": "Banneker's letter is a mirror held up to a founder. Its quiet courtesy is not weakness but strategy: a man who could not vote addresses one of the most powerful men in the nation using that man's own faith and principles, so that rejecting the argument would mean rejecting himself. The tension between Banneker's humble tone and his unbending logic is the point; politeness lets Jefferson listen, and logic leaves him nowhere to hide. Arguments that hold the powerful to their own words remain among the hardest to refuse.",
+       "earns": "Sophistication runs through the essay: explain why these choices matter in this situation, or what a tension in the text accomplishes. The conclusion is where you make it explicit, without listing strategies.",
+       "check": [
+        [
+         "tension",
+         "significance",
+         "situation",
+         "powerful",
+         "courtesy",
+         "tone"
+        ],
+        [
+         "principles",
+         "own words",
+         "faith",
+         "himself"
+        ]
+       ],
+       "checkLabels": [
+        "Explains significance or a tension (sophistication)",
+        "Ties it back to Jefferson's own principles"
+       ]
+      }
+     ],
+     "gem": "This is an AP English Language rhetorical analysis essay, split into an introduction with thesis (A), three body paragraphs (B-D) and a conclusion (E). Grade A against the thesis row (defensible thesis that names the writer's rhetorical choices), B-D against evidence and commentary (specific evidence, commentary explaining how each choice serves the writer's purpose), and E against sophistication (significance of choices in the rhetorical situation, or the function of tensions).",
+     "src": "banneker"
+    },
+    {
+     "id": "RA2",
+     "type": "saq",
+     "laq": true,
+     "kind": "ra",
+     "label": "Rhetorical analysis essay",
+     "title": "Rhetorical analysis: Declaration of Sentiments (1848)",
+     "lead": "In July 1848, at the first women's rights convention in Seneca Falls, New York, Elizabeth Cady Stanton presented the Declaration of Sentiments, modeled on the Declaration of Independence. Read the excerpt carefully. Write an essay that analyzes the rhetorical choices Stanton makes to argue for women's rights.",
+     "parts": [
+      {
+       "k": "A",
+       "prompt": "Introduction and thesis",
+       "skill": "Row A: thesis (1 point)",
+       "ph": "Your introduction: TAG, the context as an appositive, then a thesis naming 2 or 3 specific choices and the purpose (understand + do).",
+       "model": "In the Declaration of Sentiments, presented at the 1848 Seneca Falls convention, Elizabeth Cady Stanton—an activist addressing a nation that celebrated its own founding declaration—borrows the language of the Declaration of Independence, builds a parallel list of grievances against \"man,\" and closes with a defiant pledge of action. These choices recast women's demands as the completion of America's founding promise, in order to make readers see women's subordination as tyranny and move them to grant women \"immediate admission\" to the rights of citizens.",
+       "earns": "Your thesis is defensible and names the writer's specific rhetorical choices (not \"ethos, pathos, logos\" or \"strategies\") and a specific purpose (not \"to convey his message\").",
+       "check": [
+        [
+         "stanton"
+        ],
+        [
+         "declaration of independence",
+         "borrows",
+         "echo",
+         "echoes",
+         "language"
+        ],
+        [
+         "list",
+         "grievances",
+         "parallel"
+        ],
+        [
+         "tyranny",
+         "founding",
+         "rights",
+         "citizens",
+         "equal"
+        ]
+       ],
+       "checkLabels": [
+        "Names the writer",
+        "Choice 1: borrowing the Declaration of Independence",
+        "Choice 2: the list of grievances",
+        "The purpose: rights, tyranny or the founding promise"
+       ]
+      },
+      {
+       "k": "B",
+       "prompt": "Body paragraph 1",
+       "skill": "Row B: evidence and commentary",
+       "ph": "Topic sentence (choice + why), evidence from the beginning of the passage (\"Take, for example, how...\"), then at least 2 sentences of commentary.",
+       "model": "Stanton opens by borrowing the nation's most sacred words and changing just enough of them to expose what they left out. Take, for example, how she writes, \"We hold these truths to be self-evident; that all men and women are created equal.\" The two added words, \"and women,\" are almost invisible, which is exactly the point: by quietly inserting women into a sentence every American knew by heart, Stanton suggests that the founders' principle already required equality and that the nation simply failed to apply it. Her audience cannot reject her argument without rejecting the Declaration of Independence itself.",
+       "earns": "Specific, embedded evidence, and commentary that explains HOW the choice works on this audience and ties it to the purpose in your thesis.",
+       "check": [
+        [
+         "borrow",
+         "borrows",
+         "borrowing",
+         "echo",
+         "allusion",
+         "declaration of independence"
+        ],
+        [
+         "and women",
+         "self-evident",
+         "self evident"
+        ],
+        [
+         "principle",
+         "founders",
+         "reject",
+         "rejecting",
+         "equality"
+        ]
+       ],
+       "checkLabels": [
+        "Names the choice (borrowing the Declaration)",
+        "Quotes the passage (\"and women\")",
+        "Explains how it works on the audience"
+       ]
+      },
+      {
+       "k": "C",
+       "prompt": "Body paragraph 2",
+       "skill": "Row B: evidence and commentary",
+       "ph": "Second choice, evidence from the middle of the passage, commentary that ties it to the same purpose.",
+       "model": "Next, Stanton turns the king of 1776 into \"man\" and indicts him with a relentless parallel list. Line after line begins \"He has\": he \"has never permitted her\" to vote, \"has compelled her to submit to laws\" she had no voice in, \"has taken from her all right in property, even to the wages she earns.\" The repetition works like a prosecutor's case, each charge adding weight until the reader sees not isolated unfairness but a system, \"an absolute tyranny over her.\" By letting \"facts be submitted to a candid world,\" Stanton presents her claim as proved rather than asserted, which makes the demand that follows feel earned.",
+       "earns": "A new choice (or new work by the same one), specific evidence, and commentary tied to the SAME purpose, so the line of reasoning holds.",
+       "check": [
+        [
+         "parallel",
+         "repetition",
+         "list",
+         "anaphora"
+        ],
+        [
+         "he has"
+        ],
+        [
+         "tyranny",
+         "system",
+         "facts",
+         "prosecutor",
+         "proved"
+        ]
+       ],
+       "checkLabels": [
+        "Names the choice (parallel list or repetition)",
+        "Quotes the repeated \"He has\"",
+        "Explains the effect: a proven case of tyranny"
+       ]
+      },
+      {
+       "k": "D",
+       "prompt": "Body paragraph 3",
+       "skill": "Row B: evidence and commentary",
+       "ph": "Third choice (or the same choice doing new work), evidence from the end, commentary, closing sentence back to the purpose.",
+       "model": "Finally, Stanton shifts from accusation to resolve. After the catalog of wrongs, she insists that women \"have immediate admission to all the rights and privileges which belong to them as citizens,\" then anticipates the reaction: \"we anticipate no small amount of misconception, misrepresentation, and ridicule.\" Naming the ridicule in advance disarms it, and the list of plans that follows, to \"employ agents, circulate tracts, petition\" legislatures, turns outrage into a program. The closing phrase, \"Firmly relying upon the final triumph of the Right and the True,\" ends on certainty rather than complaint. All of this would move her audience to see the movement as serious, organized and inevitable.",
+       "earns": "Specific evidence from the end of the passage and commentary that explains how this choice works with the earlier ones. All three body paragraphs together decide Row B (4 points).",
+       "check": [
+        [
+         "anticipate",
+         "anticipates",
+         "anticipating",
+         "objection",
+         "objections",
+         "ridicule",
+         "resolve",
+         "shift",
+         "shifts"
+        ],
+        [
+         "immediate admission",
+         "ridicule",
+         "firmly relying",
+         "petition"
+        ],
+        [
+         "serious",
+         "organized",
+         "inevitable",
+         "certainty",
+         "program"
+        ]
+       ],
+       "checkLabels": [
+        "Names the choice (anticipating ridicule or the shift to resolve)",
+        "Quotes the passage",
+        "Ties it to the purpose"
+       ]
+      },
+      {
+       "k": "E",
+       "prompt": "Conclusion",
+       "skill": "Row C: sophistication (1 point)",
+       "ph": "Glass slipper: 2 or 3 abstract ideas, tie them to the purpose (a metaphor helps), end with a universal application, not a question.",
+       "model": "Stanton's genius lies in the tension between imitation and accusation. By wearing the form of the Declaration of Independence, she claims its authority; by replacing the king with \"man,\" she turns that authority against the very readers who revere it. The document's familiarity is its weapon, because a nation that celebrated rebellion against tyranny could hardly call women's rebellion illegitimate. Movements for justice often win not by inventing new principles but by demanding that old ones finally be kept.",
+       "earns": "Sophistication runs through the essay: explain why these choices matter in this situation, or what a tension in the text accomplishes. The conclusion is where you make it explicit, without listing strategies.",
+       "check": [
+        [
+         "tension",
+         "imitation",
+         "familiarity",
+         "authority",
+         "significance"
+        ],
+        [
+         "principles",
+         "tyranny",
+         "rebellion",
+         "justice"
+        ]
+       ],
+       "checkLabels": [
+        "Explains a tension or the significance of her choices",
+        "Ties it to the larger principle"
+       ]
+      }
+     ],
+     "gem": "This is an AP English Language rhetorical analysis essay, split into an introduction with thesis (A), three body paragraphs (B-D) and a conclusion (E). Grade A against the thesis row (defensible thesis that names the writer's rhetorical choices), B-D against evidence and commentary (specific evidence, commentary explaining how each choice serves the writer's purpose), and E against sophistication (significance of choices in the rhetorical situation, or the function of tensions).",
+     "src": "sentiments"
+    },
+    {
+     "id": "RA3",
+     "type": "saq",
+     "laq": true,
+     "kind": "ra",
+     "label": "Rhetorical analysis essay",
+     "title": "Rhetorical analysis: the 9/11 address (2001)",
+     "lead": "On the evening of September 11, 2001, hours after terrorist attacks in New York, Washington, D.C., and Pennsylvania, President George W. Bush addressed the nation on television. Read the address carefully. Write an essay that analyzes the rhetorical choices Bush makes to respond to the attacks.",
+     "parts": [
+      {
+       "k": "A",
+       "prompt": "Introduction and thesis",
+       "skill": "Row A: thesis (1 point)",
+       "ph": "Your introduction: TAG, the context as an appositive, then a thesis naming 2 or 3 specific choices and the purpose (understand + do).",
+       "model": "In his televised address on the night of September 11, 2001, President George W. Bush—speaking to a nation that had watched the attacks unfold live only hours earlier—juxtaposes images of destruction with metaphors of American strength, lists the concrete steps his government has already taken, and closes with a psalm of comfort. These choices carry his audience from shock to resolve, in order to show Americans that the nation is wounded but unbroken and to move them to trust their government and stand together.",
+       "earns": "Your thesis is defensible and names the writer's specific rhetorical choices (not \"ethos, pathos, logos\" or \"strategies\") and a specific purpose (not \"to convey his message\").",
+       "check": [
+        [
+         "bush"
+        ],
+        [
+         "juxtapose",
+         "juxtaposes",
+         "juxtaposition",
+         "contrast",
+         "contrasts",
+         "metaphor",
+         "metaphors"
+        ],
+        [
+         "steps",
+         "lists",
+         "actions",
+         "government"
+        ],
+        [
+         "psalm",
+         "comfort",
+         "prayer"
+        ],
+        [
+         "resolve",
+         "trust",
+         "unbroken",
+         "together",
+         "confidence"
+        ]
+       ],
+       "checkLabels": [
+        "Names the speaker",
+        "Choice 1: contrast or metaphor of strength",
+        "Choice 2: the list of government steps",
+        "Choice 3: the psalm or prayer",
+        "The purpose: resolve, trust or unity"
+       ]
+      },
+      {
+       "k": "B",
+       "prompt": "Body paragraph 1",
+       "skill": "Row B: evidence and commentary",
+       "ph": "Topic sentence (choice + why), evidence from the beginning of the passage (\"Take, for example, how...\"), then at least 2 sentences of commentary.",
+       "model": "Bush first acknowledges the horror his audience has seen, then immediately turns it into proof of American strength. Take, for example, how he recalls \"pictures of airplanes flying into buildings, fires burning, huge structures collapsing.\" The vivid imagery validates the \"disbelief, terrible sadness, and a quiet, unyielding anger\" his listeners feel, which earns their trust. Then he pivots with a metaphor built on that same image: \"These acts shattered steel, but they cannot dent the steel of American resolve.\" By repeating \"steel\" in two senses, Bush takes the material that fell that morning and rebuilds it as national character, so the image of collapse becomes an image of endurance.",
+       "earns": "Specific, embedded evidence, and commentary that explains HOW the choice works on this audience and ties it to the purpose in your thesis.",
+       "check": [
+        [
+         "imagery",
+         "image",
+         "images",
+         "metaphor"
+        ],
+        [
+         "steel",
+         "collapsing",
+         "unyielding anger",
+         "pictures of airplanes"
+        ],
+        [
+         "resolve",
+         "strength",
+         "endurance",
+         "character"
+        ]
+       ],
+       "checkLabels": [
+        "Names the choice (imagery or the steel metaphor)",
+        "Quotes the passage",
+        "Explains the turn from collapse to strength"
+       ]
+      },
+      {
+       "k": "C",
+       "prompt": "Body paragraph 2",
+       "skill": "Row B: evidence and commentary",
+       "ph": "Second choice, evidence from the middle of the passage, commentary that ties it to the same purpose.",
+       "model": "Next, Bush shifts from emotion to action, listing what his government has done in plain, concrete terms. He has \"implemented our government's emergency response plans\"; the military \"is powerful, and it's prepared\"; federal agencies \"will be open for business tomorrow.\" The short, assertive clauses sound calm and certain, the opposite of the \"chaos and retreat\" the attackers intended. For a frightened audience, this practical logos matters as much as any image: it shows that the institutions protecting them still work, which builds Bush's ethos as a leader in control.",
+       "earns": "A new choice (or new work by the same one), specific evidence, and commentary tied to the SAME purpose, so the line of reasoning holds.",
+       "check": [
+        [
+         "list",
+         "lists",
+         "steps",
+         "logos",
+         "concrete",
+         "short",
+         "assertive"
+        ],
+        [
+         "emergency response",
+         "open for business",
+         "prepared"
+        ],
+        [
+         "calm",
+         "certain",
+         "control",
+         "ethos",
+         "institutions",
+         "confidence"
+        ]
+       ],
+       "checkLabels": [
+        "Names the choice (the list of actions or short assertive sentences)",
+        "Quotes the passage",
+        "Explains the effect: calm, control, credibility"
+       ]
+      },
+      {
+       "k": "D",
+       "prompt": "Body paragraph 3",
+       "skill": "Row B: evidence and commentary",
+       "ph": "Third choice (or the same choice doing new work), evidence from the end, commentary, closing sentence back to the purpose.",
+       "model": "Finally, Bush closes by speaking to his listeners' grief directly, through prayer. He asks for prayers \"for the children whose worlds have been shattered\" and quotes Psalm 23: \"Even though I walk through the valley of the shadow of death, I fear no evil.\" The allusion offers comfort in words many Americans already knew by heart, and its message of fearlessness echoes his earlier claim that the attacks \"have failed.\" He then ends on unity: \"all Americans from every walk of life unite in our resolve.\" All of this would move a grieving nation to face the future together rather than in fear.",
+       "earns": "Specific evidence from the end of the passage and commentary that explains how this choice works with the earlier ones. All three body paragraphs together decide Row B (4 points).",
+       "check": [
+        [
+         "allusion",
+         "psalm",
+         "prayer",
+         "religious"
+        ],
+        [
+         "valley of the shadow",
+         "fear no evil",
+         "every walk of life"
+        ],
+        [
+         "comfort",
+         "unity",
+         "unite",
+         "together",
+         "fear"
+        ]
+       ],
+       "checkLabels": [
+        "Names the choice (the psalm allusion or prayer)",
+        "Quotes the passage",
+        "Ties it to the purpose: comfort and unity"
+       ]
+      },
+      {
+       "k": "E",
+       "prompt": "Conclusion",
+       "skill": "Row C: sophistication (1 point)",
+       "ph": "Glass slipper: 2 or 3 abstract ideas, tie them to the purpose (a metaphor helps), end with a universal application, not a question.",
+       "model": "The address works because it refuses to choose between grief and strength. Bush lets the nation mourn and fight at once, moving from images of collapse to steel, from sadness to schedules, from fear to faith. In a moment when the country's sense of safety had been shattered, these choices were less about information than reassurance. Leaders are tested not by whether they can describe a disaster, but by whether they can give people a reason to stand up the next morning.",
+       "earns": "Sophistication runs through the essay: explain why these choices matter in this situation, or what a tension in the text accomplishes. The conclusion is where you make it explicit, without listing strategies.",
+       "check": [
+        [
+         "grief",
+         "mourn",
+         "sadness",
+         "tension"
+        ],
+        [
+         "strength",
+         "resolve",
+         "reassurance",
+         "faith"
+        ],
+        [
+         "moment",
+         "situation",
+         "safety",
+         "leaders"
+        ]
+       ],
+       "checkLabels": [
+        "Holds grief and strength together (a tension)",
+        "Says what the choices achieve",
+        "Connects to the situation or a larger idea"
+       ]
+      }
+     ],
+     "gem": "This is an AP English Language rhetorical analysis essay, split into an introduction with thesis (A), three body paragraphs (B-D) and a conclusion (E). Grade A against the thesis row (defensible thesis that names the writer's rhetorical choices), B-D against evidence and commentary (specific evidence, commentary explaining how each choice serves the writer's purpose), and E against sophistication (significance of choices in the rhetorical situation, or the function of tensions).",
+     "src": "bush"
+    }
+   ]
+  },
+  {
+   "name": "Argument essays",
+   "mode": "practice",
+   "tips": [
+    "On the midterm you choose ONE essay: a rhetorical analysis or an argument. Here each part of the essay has its own box so you can check it against a model.",
+    "Before writing: gut reaction, then a REHUGO brainstorm for both sides. Argue the side with the most SPECIFIC evidence (named books, events, laws, experiences).",
+    "Take a position that says why, not just yes or no. A counterargument paragraph that concedes and then rebuts is one road to sophistication.",
+    "Scoring here is by part (5 boxes); the real rubric is 6 points: thesis 1, evidence and commentary 4 (all body paragraphs together), sophistication 1."
+   ],
+   "sources": {},
+   "questions": [
+    {
+     "id": "ARG1",
+     "type": "saq",
+     "laq": true,
+     "kind": "arg",
+     "label": "Argument essay",
+     "title": "Argument: later school start times",
+     "lead": "Many school districts have debated moving high school start times later so that teenagers get more sleep. Supporters point to teenagers' body clocks and to attendance and grades; opponents point to sports, after-school jobs, bus schedules and working parents. Write an essay that argues your position on whether high schools should start later.",
+     "parts": [
+      {
+       "k": "A",
+       "prompt": "Introduction and thesis",
+       "skill": "Row A: thesis (1 point)",
+       "ph": "Your introduction: a hook, then a thesis that takes a clear position and says why (not just agree or disagree).",
+       "model": "Every weekday morning, thousands of teenagers sit through first period with their eyes open and their minds still asleep. High schools should start later, not because teenagers are lazy, but because their body clocks shift later in adolescence and an early bell punishes them for biology. A later start is not a perfect fix, since it complicates buses and practices, but those problems can be solved with planning, while lost sleep cannot be made up.",
+       "earns": "A defensible position that answers the prompt and goes beyond yes or no (it says why). No fence-sitting, no obvious fact.",
+       "check": [
+        [
+         "should start later",
+         "start later",
+         "later start"
+        ],
+        [
+         "body clocks",
+         "body clock",
+         "sleep",
+         "biology"
+        ]
+       ],
+       "checkLabels": [
+        "Takes a clear position (start later)",
+        "Gives a reason (sleep or body clocks)"
+       ]
+      },
+      {
+       "k": "B",
+       "prompt": "Body paragraph 1",
+       "skill": "Row B: evidence and commentary",
+       "ph": "First reason with one SPECIFIC example (a named book, event, law or experience) and commentary on how it proves your claim.",
+       "model": "The strongest reason is medical. In 2014 the American Academy of Pediatrics recommended that middle and high schools start no earlier than 8:30 a.m., because the shift in teenagers' sleep cycles makes it hard for them to fall asleep early enough for a 7:30 bell. When the country's pediatricians, who see the effects of sleep loss in their offices every day, make a recommendation this specific, schools that ignore it are choosing convenience over health. An early start does not teach discipline; it simply guarantees that many students arrive tired.",
+       "earns": "One specific, accurate example and commentary that explains how it proves your claim.",
+       "check": [
+        [
+         "american academy of pediatrics",
+         "pediatricians",
+         "doctors"
+        ],
+        [
+         "8:30",
+         "8 30",
+         "830"
+        ],
+        [
+         "sleep",
+         "health"
+        ]
+       ],
+       "checkLabels": [
+        "A specific source (the pediatricians' recommendation)",
+        "A specific detail (8:30)",
+        "Explains how it supports the claim"
+       ]
+      },
+      {
+       "k": "C",
+       "prompt": "Body paragraph 2",
+       "skill": "Row B: evidence and commentary",
+       "ph": "Second reason with a different kind of specific example, linked to the first so the line of reasoning builds.",
+       "model": "Lawmakers have taken this evidence seriously enough to act. California passed a law in 2019 requiring most public high schools to start no earlier than 8:30 a.m., making it the first state to set a start-time rule statewide. A state does not change the schedule of millions of students lightly; the law shows that the medical recommendation can become workable policy across a huge and varied system, with its own buses, sports leagues and working families. If a state that size can adjust, a single district can too.",
+       "earns": "A second specific example of a different kind, explained, that builds on the first. Together the body paragraphs decide Row B (4 points).",
+       "check": [
+        [
+         "california"
+        ],
+        [
+         "law",
+         "statewide",
+         "policy",
+         "state"
+        ],
+        [
+         "workable",
+         "adjust",
+         "can too",
+         "possible"
+        ]
+       ],
+       "checkLabels": [
+        "A specific example (California's law)",
+        "Says what kind of action it was",
+        "Explains how it supports the claim (it's workable)"
+       ]
+      },
+      {
+       "k": "D",
+       "prompt": "Counterargument paragraph",
+       "skill": "Row B: evidence and commentary",
+       "ph": "Counterargument: concede what the other side gets right, then rebut or refute it with evidence.",
+       "model": "Critics are right that a later bell creates real problems. Practices and games would end later, students with after-school jobs could lose hours, and parents who drop children off on the way to work would need new plans. These concerns deserve answers, not dismissal. But they are scheduling problems, and schedules can change: districts can stagger bus routes, move some practices before dinner, and test a 30- or 45-minute shift with data before committing. A teenager's need for sleep, by contrast, cannot be rescheduled.",
+       "earns": "You take the other side seriously: concede what's fair, then rebut or refute with evidence (this is one way to earn sophistication).",
+       "check": [
+        [
+         "critics",
+         "concede",
+         "right that",
+         "true that",
+         "opponents"
+        ],
+        [
+         "practice",
+         "practices",
+         "jobs",
+         "buses",
+         "bus",
+         "parents"
+        ],
+        [
+         "but",
+         "however",
+         "yet"
+        ]
+       ],
+       "checkLabels": [
+        "Concedes the other side's point",
+        "Names a specific concern",
+        "Rebuts it"
+       ]
+      },
+      {
+       "k": "E",
+       "prompt": "Conclusion",
+       "skill": "Row C: sophistication (1 point)",
+       "ph": "Conclusion: the implications or limits of your argument in a broader context. No new minor points; don't end on a question.",
+       "model": "The debate over start times is really a debate about whom a school day is designed for. A schedule built around buses and adults' commutes treats students as passengers; a schedule built around how adolescents actually sleep treats them as learners. A later start will not fix every problem, but it is one of the few reforms that asks nothing of students except that they show up awake.",
+       "earns": "Implications or limits of your argument in a broader context, or a nuanced qualification, woven in, not tacked on.",
+       "check": [
+        [
+         "designed for",
+         "built around",
+         "whom",
+         "really a debate"
+        ],
+        [
+         "learners",
+         "students",
+         "adolescents"
+        ]
+       ],
+       "checkLabels": [
+        "Places the issue in a bigger context (whom school is for)",
+        "Ties it back to students"
+       ]
+      }
+     ],
+     "gem": "This is an AP English Language argument essay, split into an introduction with thesis (A), two body paragraphs (B, C), a counterargument paragraph (D) and a conclusion (E). Grade A against the thesis row (a defensible position), B-D against evidence and commentary (specific evidence that is explained and supports a line of reasoning), and E against sophistication (nuance, implications or limits in a broader context)."
+    },
+    {
+     "id": "ARG2",
+     "type": "saq",
+     "laq": true,
+     "kind": "arg",
+     "label": "Argument essay",
+     "title": "Argument: \"private wants\" and national identity",
+     "lead": "The late Barbara Jordan, a former U.S. representative from Texas, once warned that the great danger America faces is that \"we will cease to be one nation and become instead a collection of interest groups: city against suburb, region against region, individual against individual; each seeking to satisfy private wants.\" Write an essay that argues your position on Jordan's claim that \"private wants\" threaten national identity.",
+     "parts": [
+      {
+       "k": "A",
+       "prompt": "Introduction and thesis",
+       "skill": "Row A: thesis (1 point)",
+       "ph": "Your introduction: a hook, then a thesis that takes a clear position and says why (not just agree or disagree).",
+       "model": "Barbara Jordan is right that private wants can tear a nation apart, but she overlooks that they can also hold it together. Interest groups threaten national identity only when they stop appealing to shared ideals; when they argue in the language of the whole nation, their private wants become the engine of national progress. The danger is not that Americans want different things, but that they forget to justify those wants in terms of what they share.",
+       "earns": "A defensible position that answers the prompt and goes beyond yes or no (it says why). No fence-sitting, no obvious fact.",
+       "check": [
+        [
+         "jordan"
+        ],
+        [
+         "right",
+         "partly",
+         "but",
+         "only when",
+         "overlooks",
+         "qualify"
+        ],
+        [
+         "shared ideals",
+         "ideals",
+         "whole nation",
+         "share"
+        ]
+       ],
+       "checkLabels": [
+        "Responds to Jordan's claim",
+        "Takes a qualified position",
+        "Gives the reason (shared ideals)"
+       ]
+      },
+      {
+       "k": "B",
+       "prompt": "Body paragraph 1",
+       "skill": "Row B: evidence and commentary",
+       "ph": "First reason with one SPECIFIC example (a named book, event, law or experience) and commentary on how it proves your claim.",
+       "model": "History shows what happens when private interests abandon a common ideal. In 1858 Abraham Lincoln warned that \"a house divided against itself cannot stand\" as the dispute over slavery split the nation by region. Southern slaveholders defended their economic interest in slavery as a regional right, and when they could no longer win that argument within the Union, eleven states seceded. The Civil War is the clearest case of Jordan's fear coming true: region against region, each side treating its own wants as more important than the nation.",
+       "earns": "One specific, accurate example and commentary that explains how it proves your claim.",
+       "check": [
+        [
+         "lincoln",
+         "civil war",
+         "secession",
+         "seceded"
+        ],
+        [
+         "house divided",
+         "1858",
+         "region"
+        ],
+        [
+         "interest",
+         "interests",
+         "wants",
+         "nation"
+        ]
+       ],
+       "checkLabels": [
+        "A specific historical example",
+        "A specific detail (date, quote or event)",
+        "Explains how it fits Jordan's fear"
+       ]
+      },
+      {
+       "k": "C",
+       "prompt": "Body paragraph 2",
+       "skill": "Row B: evidence and commentary",
+       "ph": "Second reason with a different kind of specific example, linked to the first so the line of reasoning builds.",
+       "model": "Yet the same history shows private wants strengthening national identity when they speak in national terms. The civil rights movement began with specific groups seeking specific goals, from bus riders in Montgomery to workers wanting fair pay. But leaders like Martin Luther King Jr. framed those demands as a claim on the nation's founding promise, calling at the 1963 March on Washington for America to live out the creed that all men are created equal. A group's wants did not divide the nation; they forced it to become more fully itself.",
+       "earns": "A second specific example of a different kind, explained, that builds on the first. Together the body paragraphs decide Row B (4 points).",
+       "check": [
+        [
+         "civil rights",
+         "king",
+         "march on washington",
+         "montgomery"
+        ],
+        [
+         "1963",
+         "founding promise",
+         "creed"
+        ],
+        [
+         "strengthen",
+         "strengthening",
+         "nation",
+         "national"
+        ]
+       ],
+       "checkLabels": [
+        "A second specific example (the civil rights movement)",
+        "A specific detail",
+        "Explains how it strengthens national identity"
+       ]
+      },
+      {
+       "k": "D",
+       "prompt": "Counterargument paragraph",
+       "skill": "Row B: evidence and commentary",
+       "ph": "Counterargument: concede what the other side gets right, then rebut or refute it with evidence.",
+       "model": "Jordan's warning still deserves weight. James Madison argued in Federalist No. 10 that factions, groups pursuing interests against the rights of others or the good of the whole, are the chief danger to a republic, and today's politics, sorted into rival camps that rarely speak to each other, can look like the collection of interest groups she feared. But Madison's answer was not to abolish private interests, which he thought impossible without destroying liberty; it was to build a large republic where many interests check one another. Private wants are a permanent feature of a free nation, not a sign of its collapse.",
+       "earns": "You take the other side seriously: concede what's fair, then rebut or refute with evidence (this is one way to earn sophistication).",
+       "check": [
+        [
+         "madison",
+         "federalist"
+        ],
+        [
+         "factions",
+         "faction"
+        ],
+        [
+         "but",
+         "however",
+         "yet"
+        ],
+        [
+         "liberty",
+         "check",
+         "permanent"
+        ]
+       ],
+       "checkLabels": [
+        "Takes the other side seriously (Madison or a fair concession)",
+        "A specific detail (factions)",
+        "Rebuts it",
+        "Explains the rebuttal"
+       ]
+      },
+      {
+       "k": "E",
+       "prompt": "Conclusion",
+       "skill": "Row C: sophistication (1 point)",
+       "ph": "Conclusion: the implications or limits of your argument in a broader context. No new minor points; don't end on a question.",
+       "model": "National identity, then, is not the absence of private wants but the habit of translating them into a common language. A country where every group argues for itself in the name of everyone can disagree endlessly and remain one nation. The real threat Jordan names is not ambition but forgetting: the moment Americans stop asking whether their wants fit the ideals they share is the moment a nation becomes a crowd.",
+       "earns": "Implications or limits of your argument in a broader context, or a nuanced qualification, woven in, not tacked on.",
+       "check": [
+        [
+         "national identity"
+        ],
+        [
+         "common language",
+         "share",
+         "shared",
+         "ideals"
+        ]
+       ],
+       "checkLabels": [
+        "Restates the qualified claim about national identity",
+        "Names its implication (shared ideals)"
+       ]
+      }
+     ],
+     "gem": "This is an AP English Language argument essay, split into an introduction with thesis (A), two body paragraphs (B, C), a counterargument paragraph (D) and a conclusion (E). Grade A against the thesis row (a defensible position), B-D against evidence and commentary (specific evidence that is explained and supports a line of reasoning), and E against sophistication (nuance, implications or limits in a broader context)."
+    },
+    {
+     "id": "ARG3",
+     "type": "saq",
+     "laq": true,
+     "kind": "arg",
+     "label": "Argument essay",
+     "title": "Argument: ownership and character",
+     "lead": "Philosophers have long disagreed about what owning things does to a person. Plato held that owning objects is harmful to a person's character. Aristotle argued that owning material goods helps a person develop moral character. Jean-Paul Sartre widened the idea, saying that we can also come to own intangible things, such as a skill or knowledge we master. Write an essay that argues your position on how ownership affects a person's character.",
+     "parts": [
+      {
+       "k": "A",
+       "prompt": "Introduction and thesis",
+       "skill": "Row A: thesis (1 point)",
+       "ph": "Your introduction: a hook, then a thesis that takes a clear position and says why (not just agree or disagree).",
+       "model": "Ownership shapes character, but what we own matters less than how we come to own it. Possessions handed to us or chased for status tend to corrupt, as Plato feared; things we earn and must care for, including the skills Sartre describes, build responsibility, as Aristotle hoped. Ownership improves character when it demands work and care, and harms it when it becomes a substitute for them.",
+       "earns": "A defensible position that answers the prompt and goes beyond yes or no (it says why). No fence-sitting, no obvious fact.",
+       "check": [
+        [
+         "ownership",
+         "own"
+        ],
+        [
+         "character"
+        ],
+        [
+         "work",
+         "care",
+         "earn",
+         "responsibility"
+        ]
+       ],
+       "checkLabels": [
+        "Takes a position on ownership",
+        "About character",
+        "Says why (work, care, responsibility)"
+       ]
+      },
+      {
+       "k": "B",
+       "prompt": "Body paragraph 1",
+       "skill": "Row B: evidence and commentary",
+       "ph": "First reason with one SPECIFIC example (a named book, event, law or experience) and commentary on how it proves your claim.",
+       "model": "F. Scott Fitzgerald's The Great Gatsby shows how possessions chased for status hollow a person out. Jay Gatsby builds a mansion, throws enormous parties and piles his imported shirts before Daisy, all to win back a woman who left him for a richer man. His wealth is a performance, and it hides a past built on lies and illegal business. By the end, almost no one comes to his funeral; the things he owned could not buy him the loyalty or the life he wanted. Gatsby illustrates Plato's warning: when owning becomes a way to impress, it replaces character instead of building it.",
+       "earns": "One specific, accurate example and commentary that explains how it proves your claim.",
+       "check": [
+        [
+         "gatsby",
+         "fitzgerald"
+        ],
+        [
+         "mansion",
+         "shirts",
+         "parties",
+         "funeral"
+        ],
+        [
+         "plato",
+         "status",
+         "impress",
+         "hollow",
+         "replaces"
+        ]
+       ],
+       "checkLabels": [
+        "A specific example (The Great Gatsby)",
+        "A specific detail from the book",
+        "Explains how it supports the claim"
+       ]
+      },
+      {
+       "k": "C",
+       "prompt": "Body paragraph 2",
+       "skill": "Row B: evidence and commentary",
+       "ph": "Second reason with a different kind of specific example, linked to the first so the line of reasoning builds.",
+       "model": "Ownership that must be earned, by contrast, can build character. The Homestead Act of 1862 offered settlers 160 acres of public land, but only if they lived on it and farmed it for five years. The law tied ownership to labor and commitment: the land became yours because you had cared for it. The same is true of the intangible things Sartre describes. A student who practices piano for years does not just own a skill; the hours of discipline she invested become part of who she is.",
+       "earns": "A second specific example of a different kind, explained, that builds on the first. Together the body paragraphs decide Row B (4 points).",
+       "check": [
+        [
+         "homestead act",
+         "homestead",
+         "1862"
+        ],
+        [
+         "160 acres",
+         "five years",
+         "farmed"
+        ],
+        [
+         "sartre",
+         "skill",
+         "piano",
+         "intangible"
+        ],
+        [
+         "labor",
+         "discipline",
+         "earned",
+         "commitment"
+        ]
+       ],
+       "checkLabels": [
+        "A specific historical example (the Homestead Act)",
+        "A specific detail",
+        "Connects to Sartre's intangible ownership",
+        "Explains how earning builds character"
+       ]
+      },
+      {
+       "k": "D",
+       "prompt": "Counterargument paragraph",
+       "skill": "Row B: evidence and commentary",
+       "ph": "Counterargument: concede what the other side gets right, then rebut or refute it with evidence.",
+       "model": "Plato's critics would say he goes too far, and Aristotle's defenders have a point: owning things can teach responsibility, as anyone who has paid for and maintained a first car knows. But that lesson comes from the paying and maintaining, not from the owning itself. A car given as a gift and wrecked without consequence teaches nothing. The evidence supports neither Plato's blanket suspicion nor Aristotle's confidence; it supports a condition, ownership joined to effort.",
+       "earns": "You take the other side seriously: concede what's fair, then rebut or refute with evidence (this is one way to earn sophistication).",
+       "check": [
+        [
+         "aristotle",
+         "plato"
+        ],
+        [
+         "point",
+         "fair",
+         "true",
+         "concede",
+         "critics"
+        ],
+        [
+         "but",
+         "however",
+         "yet"
+        ],
+        [
+         "effort",
+         "maintaining",
+         "paying"
+        ]
+       ],
+       "checkLabels": [
+        "Brings in the philosophers' sides",
+        "Concedes a fair point",
+        "Rebuts it",
+        "With a reason (effort)"
+       ]
+      },
+      {
+       "k": "E",
+       "prompt": "Conclusion",
+       "skill": "Row C: sophistication (1 point)",
+       "ph": "Conclusion: the implications or limits of your argument in a broader context. No new minor points; don't end on a question.",
+       "model": "In an economy that sells identity through brands, this distinction matters more than ever. If people believe that buying the right things makes them the right kind of person, ownership becomes a shortcut around character. The better lesson from the homestead and the practice room is older and slower: we become what we take care of.",
+       "earns": "Implications or limits of your argument in a broader context, or a nuanced qualification, woven in, not tacked on.",
+       "check": [
+        [
+         "economy",
+         "brands",
+         "today",
+         "more than ever"
+        ],
+        [
+         "character",
+         "take care",
+         "become"
+        ]
+       ],
+       "checkLabels": [
+        "Places the argument in a broader context",
+        "Ties it back to character"
+       ]
+      }
+     ],
+     "gem": "This is an AP English Language argument essay, split into an introduction with thesis (A), two body paragraphs (B, C), a counterargument paragraph (D) and a conclusion (E). Grade A against the thesis row (a defensible position), B-D against evidence and commentary (specific evidence that is explained and supports a line of reasoning), and E against sophistication (nuance, implications or limits in a broader context)."
+    }
+   ]
+  }
+ ]
+}

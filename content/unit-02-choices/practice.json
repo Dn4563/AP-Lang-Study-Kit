@@ -1,0 +1,215 @@
+{
+ "sections": [
+  {
+   "name": "Set B: Reading a declaration (1848)",
+   "mode": "practice",
+   "tips": [
+    "Read the questions first, then the passage, so you know what to look for.",
+    "These are practice questions written for this kit in the style of the AP exam's reading questions. Your midterm is an essay, so treat them as warm-up for analysis.",
+    "\"Primarily\" and \"chiefly\" mean pick the BEST answer: several can be partly true.",
+    "Watch for choices that are too extreme or that describe something the passage doesn't do."
+   ],
+   "sources": {
+    "sentiments": {
+     "title": "Declaration of Sentiments, Seneca Falls Convention (1848), excerpt",
+     "attr": "Public domain. Some of the grievances are left out.",
+     "label": "Primary source",
+     "paras": [
+      "When, in the course of human events, it becomes necessary for one portion of the family of man to assume among the people of the earth a position different from that which they have hitherto occupied, but one to which the laws of nature and of nature's God entitle them, a decent respect to the opinions of mankind requires that they should declare the causes that impel them to such a course.",
+      "We hold these truths to be self-evident; that all men and women are created equal; that they are endowed by their Creator with certain inalienable rights; that among these are life, liberty, and the pursuit of happiness; that to secure these rights governments are instituted, deriving their just powers from the consent of the governed. Whenever any form of government becomes destructive of these ends, it is the right of those who suffer from it to refuse allegiance to it, and to insist upon the institution of a new government, laying its foundation on such principles, and organizing its powers in such form, as to them shall seem most likely to effect their safety and happiness. Prudence, indeed, will dictate that governments long established should not be changed for light and transient causes; and, accordingly, all experience hath shown that mankind are more disposed to suffer, while evils are sufferable, than to right themselves by abolishing the forms to which they were accustomed. But when a long train of abuses and usurpations, pursuing invariably the same object, evinces a design to reduce them under absolute despotism, it is their duty to throw off such government, and to provide new guards for their future security. Such has been the patient sufferance of the women under this government, and such is now the necessity which constrains them to demand the equal station to which they are entitled.",
+      "The history of mankind is a history of repeated injuries and usurpations on the part of man toward woman, having in direct object the establishment of an absolute tyranny over her. To prove this, let facts be submitted to a candid world.",
+      "He has never permitted her to exercise her inalienable right to the elective franchise.",
+      "He has compelled her to submit to laws, in the formation of which she had no voice.",
+      "He has withheld from her rights which are given to the most ignorant and degraded men - both natives and foreigners.",
+      "He has made her, if married, in the eye of the law, civilly dead.",
+      "He has taken from her all right in property, even to the wages she earns.",
+      "He has monopolized nearly all the profitable employments, and from those she is permitted to follow, she receives but a scanty remuneration.",
+      "He has denied her the facilities for obtaining a thorough education - all colleges being closed against her.",
+      "He has endeavored, in every way that he could to destroy her confidence in her own powers, to lessen her self-respect, and to make her willing to lead a dependent and abject life.",
+      "Now, in view of this entire disfranchisement of one-half the people of this country, their social and religious degradation, - in view of the unjust laws above mentioned, and because women do feel themselves aggrieved, oppressed, and fraudulently deprived of their most sacred rights, we insist that they have immediate admission to all the rights and privileges which belong to them as citizens of these United States.",
+      "In entering upon the great work before us, we anticipate no small amount of misconception, misrepresentation, and ridicule; but we shall use every instrumentality within our power to effect our object. We shall employ agents, circulate tracts, petition the State and national Legislatures, and endeavor to enlist the pulpit and the press in our behalf. We hope this Convention will be followed by a series of Conventions, embracing every part of the country.",
+      "Firmly relying upon the final triumph of the Right and the True, we do this day affix our signatures to this declaration."
+     ]
+    }
+   },
+   "questions": [
+    {
+     "id": "B1",
+     "type": "mcq",
+     "skill": "Choices",
+     "topic": "Choices",
+     "stem": "The opening paragraph's close imitation of the Declaration of Independence primarily serves to",
+     "options": [
+      "show that the writers had not read the Declaration of Independence closely enough to quote it",
+      "mock the founders",
+      "claim the authority of the nation's founding text",
+      "introduce a story"
+     ],
+     "ans": 2,
+     "exp": "Borrowing a revered form lends the argument its authority.",
+     "why": [
+      "The imitation is deliberate.",
+      "It borrows their authority.",
+      "",
+      "It's not narration."
+     ],
+     "src": "sentiments"
+    },
+    {
+     "id": "B2",
+     "type": "mcq",
+     "skill": "Choices",
+     "topic": "Choices",
+     "stem": "In the second paragraph, the phrase \"all men and women are created equal\" is significant chiefly because it",
+     "options": [
+      "introduces a new principle that had never been stated anywhere in American history before",
+      "states an obvious fact",
+      "concedes the opposing view",
+      "inserts women into a principle readers revered"
+     ],
+     "ans": 3,
+     "exp": "Two added words extend the founding promise to women.",
+     "why": [
+      "It adapts an old one.",
+      "In 1848 it was a radical claim.",
+      "No concession.",
+      ""
+     ],
+     "src": "sentiments"
+    },
+    {
+     "id": "B3",
+     "type": "mcq",
+     "skill": "Claims",
+     "topic": "Claims",
+     "stem": "The sentence \"To prove this, let facts be submitted to a candid world\" functions mainly to",
+     "options": [
+      "admit that the writers have no evidence and must rely on the reader's sympathy instead",
+      "present the list that follows as evidence",
+      "change the subject",
+      "address men directly"
+     ],
+     "ans": 1,
+     "exp": "It frames the grievances as proof of the claim.",
+     "why": [
+      "The opposite.",
+      "",
+      "It introduces the proof.",
+      "It addresses a \"candid world.\""
+     ],
+     "src": "sentiments"
+    },
+    {
+     "id": "B4",
+     "type": "mcq",
+     "skill": "Choices",
+     "topic": "Choices",
+     "stem": "The repeated opening \"He has...\" in the list of grievances is an example of",
+     "options": [
+      "a periodic sentence that holds back its main point until the very end of the paragraph",
+      "an analogy",
+      "a rhetorical question",
+      "parallel structure"
+     ],
+     "ans": 3,
+     "exp": "The same structure, repeated, piles up the charges.",
+     "why": [
+      "Each line is a separate parallel charge.",
+      "No comparison.",
+      "No questions.",
+      ""
+     ],
+     "src": "sentiments"
+    },
+    {
+     "id": "B5",
+     "type": "mcq",
+     "skill": "Reasoning",
+     "topic": "Reasoning",
+     "stem": "Read together with its first paragraphs, the document's overall reasoning is best described as",
+     "options": [
+      "deductive, with a premise proved by a list of facts",
+      "purely emotional, since it offers no facts and relies only on stories about individual women",
+      "Rogerian, seeking compromise",
+      "a definition essay"
+     ],
+     "ans": 0,
+     "exp": "As your slides say: deductive overall, with facts in parallel structure.",
+     "why": [
+      "",
+      "It lists facts.",
+      "It demands, it doesn't compromise.",
+      "Not its structure."
+     ],
+     "src": "sentiments"
+    },
+    {
+     "id": "B6",
+     "type": "mcq",
+     "skill": "Audience",
+     "topic": "Audience",
+     "stem": "The writers' choice to name \"man\" as the one who \"has\" done each wrong most likely aims to",
+     "options": [
+      "cast men as a single tyrant, like the king",
+      "blame one particular man in the audience for each of the injustices that are listed",
+      "praise men's leadership",
+      "avoid any accusation"
+     ],
+     "ans": 0,
+     "exp": "\"Man\" takes the king's place from 1776.",
+     "why": [
+      "",
+      "\"Man\" stands for men as a group.",
+      "No.",
+      "It accuses."
+     ],
+     "src": "sentiments"
+    },
+    {
+     "id": "B7",
+     "type": "mcq",
+     "skill": "Line of reasoning",
+     "topic": "Line of reasoning",
+     "stem": "The paragraph beginning \"In entering upon the great work before us\" shifts the document from",
+     "options": [
+      "a plan of action back to a description of the founding of the United States in 1776",
+      "accusation to a plan of action",
+      "celebration to grief",
+      "fact to fiction"
+     ],
+     "ans": 1,
+     "exp": "Agents, tracts, petitions: the grievances become a program.",
+     "why": [
+      "It moves forward, not back.",
+      "",
+      "No.",
+      "No."
+     ],
+     "src": "sentiments"
+    },
+    {
+     "id": "B8",
+     "type": "mcq",
+     "skill": "Choices",
+     "topic": "Choices",
+     "stem": "By anticipating \"misconception, misrepresentation, and ridicule,\" the writers mainly",
+     "options": [
+      "admit that their demands are unreasonable and are likely to fail in the end",
+      "blame the press",
+      "disarm critics before they can respond",
+      "ask for sympathy"
+     ],
+     "ans": 2,
+     "exp": "Naming the ridicule in advance takes its force away.",
+     "why": [
+      "They pledge to press on.",
+      "They hope to enlist the press.",
+      "",
+      "It's resolve."
+     ],
+     "src": "sentiments"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,204 @@
+{
+ "sections": [
+  {
+   "name": "Set C: Revising a draft",
+   "mode": "practice",
+   "tips": [
+    "These questions ask how to improve a student's draft, like the AP exam's writing questions.",
+    "Ask what the writer is trying to do in that spot (preview, explain, transition, concede, end), then pick the revision that does it best."
+   ],
+   "sources": {
+    "draft": {
+     "title": "A student's draft: \"Let Us Sleep\"",
+     "attr": "A practice draft written for this kit.",
+     "label": "Practice draft",
+     "paras": [
+      "(1) Many high schools in our state start before 7:45 a.m. (2) Doctors have long said that teenagers' body clocks shift later during adolescence. (3) Our district should move high school start times to 8:30 a.m. or later.",
+      "(4) First, later start times would improve attendance. (5) Students who are exhausted are more likely to oversleep or skip first period. (6) A school that starts later gives them a better chance to arrive.",
+      "(7) Students are tired. (8) They are also stressed. (9) Many work after school.",
+      "(10) Some parents worry that a later start would make it harder to get to work on time. (11) The district could keep an early drop-off room open with a teacher on duty.",
+      "(12) Changing the bell schedule is not simple, but it is worth it. (13) We should do it."
+     ]
+    }
+   },
+   "questions": [
+    {
+     "id": "C1",
+     "type": "mcq",
+     "skill": "Thesis",
+     "topic": "Thesis",
+     "stem": "The writer wants to revise sentence 3 so it previews the line of reasoning of the whole draft. Which is best?",
+     "options": [
+      "Our district should start high schools later, because this is a very important issue that many people care about",
+      "Many schools start early",
+      "Our district should start at 8:30 to raise attendance, ease stress and still serve families",
+      "Start times are complicated"
+     ],
+     "ans": 2,
+     "exp": "A preview thesis names the claims of the body paragraphs.",
+     "why": [
+      "Doesn't preview the reasons.",
+      "A fact, not a thesis.",
+      "",
+      "No position."
+     ],
+     "src": "draft"
+    },
+    {
+     "id": "C2",
+     "type": "mcq",
+     "skill": "Commentary",
+     "topic": "Commentary",
+     "stem": "Which sentence, added after sentence 5, best explains how the evidence supports the claim?",
+     "options": [
+      "Every class period a student misses is instruction lost for good",
+      "Some students also miss school because they are sick, have family trips or simply forget",
+      "Attendance is taken every day",
+      "First period is often math"
+     ],
+     "ans": 0,
+     "exp": "Commentary links the evidence (missed first period) to why it matters.",
+     "why": [
+      "",
+      "Off the line of reasoning.",
+      "A fact, not commentary.",
+      "Irrelevant."
+     ],
+     "src": "draft"
+    },
+    {
+     "id": "C3",
+     "type": "mcq",
+     "skill": "Syntax",
+     "topic": "Syntax",
+     "stem": "Which is the best way to combine sentences 7, 8 and 9?",
+     "options": [
+      "Students are tired, stressed and often working after school",
+      "Students are tired, and they are also stressed, and many of them also work after school too",
+      "Students: tired. Stressed. Working.",
+      "Tired, students are stressed working"
+     ],
+     "ans": 0,
+     "exp": "Parallel structure joins three equal ideas cleanly.",
+     "why": [
+      "",
+      "Wordy and repetitive.",
+      "Choppy fragments.",
+      "Unclear."
+     ],
+     "src": "draft"
+    },
+    {
+     "id": "C4",
+     "type": "mcq",
+     "skill": "Transitions",
+     "topic": "Transitions",
+     "stem": "Which transition is best at the start of sentence 11?",
+     "options": [
+      "For example, as was mentioned in the second paragraph of this draft,",
+      "In conclusion,",
+      "Similarly,",
+      "To address this concern,"
+     ],
+     "ans": 3,
+     "exp": "Sentence 11 answers the concern in sentence 10.",
+     "why": [
+      "It doesn't introduce an example, and it's wordy.",
+      "It isn't the conclusion.",
+      "It's a response, not a similarity.",
+      ""
+     ],
+     "src": "draft"
+    },
+    {
+     "id": "C5",
+     "type": "mcq",
+     "skill": "Counterargument",
+     "topic": "Counterargument",
+     "stem": "The writer is considering adding a sentence admitting that later starts could push practices past dark. Should she?",
+     "options": [
+      "No, because mentioning any problem with her plan will always make the reader reject it",
+      "No, it's off topic",
+      "Yes, to change her position",
+      "Yes: conceding a real cost makes her more credible"
+     ],
+     "ans": 3,
+     "exp": "Acknowledging a real drawback, then answering it, strengthens the argument.",
+     "why": [
+      "A fair concession usually builds ethos.",
+      "It's on topic.",
+      "Conceding isn't switching.",
+      ""
+     ],
+     "src": "draft"
+    },
+    {
+     "id": "C6",
+     "type": "mcq",
+     "skill": "Audience",
+     "topic": "Audience",
+     "stem": "The draft will be read aloud at a school board meeting. Which sentence, added to the last paragraph, best fits that audience?",
+     "options": [
+      "Teenagers deserve to sleep in, and adults should finally start listening to what we want",
+      "Better attendance also means more state funding for the district",
+      "Sleep is nice",
+      "I am tired every morning"
+     ],
+     "ans": 1,
+     "exp": "Officials respond to budget and outcomes.",
+     "why": [
+      "Doesn't speak to the board's priorities.",
+      "",
+      "Too casual and vague.",
+      "Personal, not aimed at the board."
+     ],
+     "src": "draft"
+    },
+    {
+     "id": "C7",
+     "type": "mcq",
+     "skill": "Punctuation",
+     "topic": "Punctuation",
+     "stem": "Which revision of sentence 12 uses punctuation to create a dramatic pause before the key idea?",
+     "options": [
+      "Changing the bell schedule is not simple; but, it is worth it, in the end, for everyone",
+      "Changing the bell schedule is not simple — but it is worth it",
+      "Changing (the bell schedule) is not simple",
+      "Changing the bell schedule: not simple"
+     ],
+     "ans": 1,
+     "exp": "A dash creates a strong break that spotlights what follows.",
+     "why": [
+      "Clunky; the commas break it up without emphasis.",
+      "",
+      "Parentheses don't emphasize.",
+      "Drops the key idea."
+     ],
+     "src": "draft"
+    },
+    {
+     "id": "C8",
+     "type": "mcq",
+     "skill": "Conclusion",
+     "topic": "Conclusion",
+     "stem": "Which replacement for sentence 13 would make the strongest ending?",
+     "options": [
+      "Do you agree with me that our district should start high school later in the morning or not?",
+      "That is my argument",
+      "A school day should begin when students are ready to learn, not when buses leave",
+      "In conclusion, school should start later because of attendance, stress and families"
+     ],
+     "ans": 2,
+     "exp": "It ends on a memorable idea, not a summary or a question.",
+     "why": [
+      "Don't end on a question.",
+      "Empty.",
+      "",
+      "Just lists the points again."
+     ],
+     "src": "draft"
+    }
+   ]
+  }
+ ]
+}

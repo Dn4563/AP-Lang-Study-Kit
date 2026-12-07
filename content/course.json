@@ -1,0 +1,27 @@
+{
+  "id": "aplang",
+  "name": "AP English Language",
+  "tagline": "Rhetorical analysis, argument and the essays. Pick a part to study; progress in each one is saved in this browser.",
+  "hub": "https://dn4563.github.io/Study-Hub-by-David/",
+  "accent": "#2D5F7A",
+  "accentDark": "#8EC3DE",
+  "examTab": "Practice",
+  "midterm": {
+    "date": "2026-12-14",
+    "mins": 40,
+    "mc": 0,
+    "laq": 2,
+    "laqKinds": ["ra", "arg"],
+    "units": ["u1", "u2", "u3", "u4"],
+    "format": "one essay: you choose a rhetorical analysis OR an argument essay. The mock gives you one prompt of each; write the one you would pick",
+    "note": "The 40-minute clock here is about what the AP exam allows per essay; check your class's real time.",
+    "verify": "Date and format from David (Dec 7: Mon Dec 14; students choose a rhetorical analysis or an argument essay). Time limit and period: VERIFY. Vocabulary in the News isn't in the midterm review (VERIFY whether it's tested)."
+  },
+  "units": [
+    { "id": "u1", "dir": "unit-01-situation", "label": "Part 1", "title": "The Rhetorical Situation", "blurb": "Rhetoric, SPACEM CAT (speaker, purpose, audience, context, exigence, message, choices, appeals, tone), purpose vs. claim, and the appeals.", "learnMix": true },
+    { "id": "u2", "dir": "unit-02-choices", "label": "Part 2", "title": "Rhetorical Choices", "blurb": "Diction, syntax, devices and arrangement: what each choice is and what it does.", "learnMix": true, "recall": true },
+    { "id": "u3", "dir": "unit-03-argument", "label": "Part 3", "title": "Argument", "blurb": "Claims of fact, value and policy, thesis types, the classical model, induction and deduction, Rogerian argument, and REHUGO evidence.", "learnMix": true, "recall": true },
+    { "id": "u4", "dir": "unit-04-essays", "label": "Part 4", "title": "Writing the Essays", "blurb": "The 6-point rubric, the rhetorical analysis and argument essays step by step, common mistakes, and six practice essays with models.", "learnMix": true, "recall": true },
+    { "id": "u5", "dir": "unit-05-vocab", "label": "Part 5", "title": "Vocabulary in the News", "blurb": "The 35 words on your Vocabulary in the News list, with meanings and examples.", "learnMix": true, "recall": true }
+  ]
+}

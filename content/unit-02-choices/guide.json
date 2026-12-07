@@ -1,0 +1,154 @@
+{
+ "flows": [
+  {
+   "id": "F1",
+   "title": "Writing about any choice",
+   "deck": 1,
+   "steps": [
+    "Name it precisely (\"clinical diction,\" \"short, assertive sentences\")",
+    "Quote a short example",
+    "Say what it does to THIS audience",
+    "Tie it to the writer's purpose"
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "title": "Diction pairs",
+   "rows": [
+    [
+     "Kind",
+     "Sounds",
+     "Example"
+    ],
+    [
+     "Concrete / abstract",
+     "Vivid and physical / big principles",
+     "\"steel\" / \"freedom\""
+    ],
+    [
+     "Colloquial / formal",
+     "Casual / official",
+     "\"a bad break\" / \"remuneration\""
+    ],
+    [
+     "Monosyllabic / polysyllabic",
+     "Blunt / learned",
+     "\"we will not fail\" / \"incontrovertible\""
+    ],
+    [
+     "Denotation / connotation",
+     "Dictionary / feeling",
+     "house / home"
+    ]
+   ],
+   "deck": 1
+  },
+  {
+   "title": "Sentence shapes",
+   "rows": [
+    [
+     "Shape",
+     "What it does"
+    ],
+    [
+     "Short, assertive",
+     "Certainty and force"
+    ],
+    [
+     "Parallel",
+     "Equal items, rhythm, piling up"
+    ],
+    [
+     "Periodic",
+     "Point last: suspense"
+    ],
+    [
+     "Loose",
+     "Point first, details after"
+    ],
+    [
+     "Subordination",
+     "One idea depends on another"
+    ],
+    [
+     "Coordination",
+     "Ideas presented as equal"
+    ]
+   ],
+   "deck": 2
+  },
+  {
+   "title": "Modes of development",
+   "rows": [
+    [
+     "Mode",
+     "Question it answers"
+    ],
+    [
+     "Narration",
+     "What happened?"
+    ],
+    [
+     "Description",
+     "What is it like?"
+    ],
+    [
+     "Process analysis",
+     "How does it work?"
+    ],
+    [
+     "Exemplification",
+     "What are examples?"
+    ],
+    [
+     "Comparison/contrast",
+     "How alike or different?"
+    ],
+    [
+     "Classification",
+     "What goes together, and why?"
+    ],
+    [
+     "Definition",
+     "What does it mean?"
+    ],
+    [
+     "Cause and effect",
+     "Why, and what results?"
+    ]
+   ],
+   "deck": 4
+  }
+ ],
+ "cheat": [
+  {
+   "title": "How to write about it (teacher's cheat sheet)",
+   "kind": "list",
+   "items": [
+    "Diction: always with a descriptor (\"employs violent diction\").",
+    "Syntax: describe the structure first (\"short, assertive sentences\"), then its effect.",
+    "Rhetorical question: say what it questions.",
+    "Tone shift: \"the tone shifts from X to Y.\"",
+    "Juxtaposition: name the two things and the relationship.",
+    "Repetition: only when it's on purpose, not just the topic.",
+    "Irony: the gap between expectation and reality."
+   ]
+  },
+  {
+   "title": "Arrangement",
+   "kind": "list",
+   "items": [
+    "Modes: narration, description, process, exemplification, comparison, classification, definition, cause and effect.",
+    "Organization: chronological, order of importance, spatial, past/present/future."
+   ]
+  }
+ ],
+ "topicDeck": {
+  "Choices": 3,
+  "Claims": 3,
+  "Reasoning": 4,
+  "Audience": 1,
+  "Line of reasoning": 4
+ }
+}

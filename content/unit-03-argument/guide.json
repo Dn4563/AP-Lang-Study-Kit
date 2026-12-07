@@ -1,0 +1,173 @@
+{
+ "flows": [
+  {
+   "id": "F1",
+   "title": "Policy argument: fact → value → policy",
+   "deck": 1,
+   "steps": [
+    "Fact: the problem exists",
+    "Value: why it's a problem",
+    "Policy: the change that fixes it"
+   ]
+  },
+  {
+   "id": "F2",
+   "title": "The classical model",
+   "deck": 2,
+   "steps": [
+    "Introduction (exordium): interest + ethos",
+    "Narration: background facts",
+    "Confirmation: the proof",
+    "Refutation/concession: answer the other side",
+    "Conclusion: restate the strongest point"
+   ]
+  },
+  {
+   "id": "F3",
+   "title": "Answering the other side",
+   "deck": 2,
+   "steps": [
+    "Concession: \"Yes, that's true.\"",
+    "Rebuttal: \"Yes, but...\"",
+    "Refutation: \"No, and here's proof.\""
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "title": "Three kinds of claims",
+   "rows": [
+    [
+     "Claim",
+     "Asks",
+     "Example"
+    ],
+    [
+     "Fact",
+     "Is it true?",
+     "Social media is the main cause of teen anxiety"
+    ],
+    [
+     "Value",
+     "Is it good or bad?",
+     "The film is flawed but worthwhile"
+    ],
+    [
+     "Policy",
+     "What should we do?",
+     "High schools should start at 8:30 or later"
+    ]
+   ],
+   "deck": 1
+  },
+  {
+   "title": "Thesis types",
+   "rows": [
+    [
+     "Type",
+     "Looks like",
+     "Use when"
+    ],
+    [
+     "Closed",
+     "Claim + because + reasons",
+     "Timed essays"
+    ],
+    [
+     "Open",
+     "Claim, no list",
+     "Many reasons"
+    ],
+    [
+     "Counterargument",
+     "Although X, Y",
+     "To look fair and reasonable"
+    ]
+   ],
+   "deck": 1
+  },
+  {
+   "title": "REHUGO",
+   "rows": [
+    [
+     "Letter",
+     "Source",
+     "Tip"
+    ],
+    [
+     "R",
+     "Reading",
+     "Books you know well; discuss by theme"
+    ],
+    [
+     "E",
+     "Entertainment",
+     "Films, TV, music with serious themes"
+    ],
+    [
+     "H",
+     "History",
+     "Name the exact event"
+    ],
+    [
+     "U",
+     "Universal truths",
+     "Know who said it"
+    ],
+    [
+     "G",
+     "Government, current events",
+     "Be a student of the world"
+    ],
+    [
+     "O",
+     "Observations",
+     "Your own experience"
+    ]
+   ],
+   "deck": 3
+  }
+ ],
+ "cheat": [
+  {
+   "title": "Claims and theses",
+   "kind": "list",
+   "items": [
+    "A claim is arguable: not a topic, not a fact.",
+    "Fact / value (criteria!) / policy (should).",
+    "Closed thesis lists reasons; open doesn't; counterargument thesis concedes then refutes.",
+    "Qualify: \"most,\" \"often,\" not \"always.\""
+   ]
+  },
+  {
+   "title": "Reasoning",
+   "kind": "list",
+   "items": [
+    "Induction: examples → rule. Deduction: rule → case.",
+    "Syllogism: major premise, minor premise, conclusion. Attack a premise.",
+    "Hasty generalization: too few cases. Fix with \"some.\"",
+    "Rogerian: common ground and compromise, not victory."
+   ]
+  },
+  {
+   "title": "Evidence",
+   "kind": "list",
+   "items": [
+    "REHUGO for ideas; label G / SS / S and use S.",
+    "Embed quotes; follow every piece with commentary.",
+    "Order examples so the order builds the reasoning.",
+    "Switch sides if the other side has the specific evidence."
+   ]
+  }
+ ],
+ "topicDeck": {
+  "Thesis": 1,
+  "Commentary": 3,
+  "Syntax": 2,
+  "Transitions": 2,
+  "Counterargument": 2,
+  "Audience": 3,
+  "Punctuation": 2,
+  "Conclusion": 2
+ }
+}

@@ -1,0 +1,140 @@
+{
+ "flows": [
+  {
+   "id": "F1",
+   "title": "Before you analyze: the six questions",
+   "deck": 1,
+   "steps": [
+    "Who is speaking? (speaker, persona)",
+    "Who is listening? (audience and what they value)",
+    "What's going on? (context: time, place, occasion)",
+    "Why now? (exigence)",
+    "What does the speaker want? (purpose: to + verb)",
+    "How will they get it? (choices, appeals, tone)"
+   ]
+  },
+  {
+   "id": "F2",
+   "title": "Bush's 9/11 address: how the tone moves",
+   "deck": 1,
+   "steps": [
+    "Grief: \"disbelief, terrible sadness\"",
+    "Resolve: \"our country is strong\"",
+    "Action: the government's steps",
+    "Comfort: Psalm 23",
+    "Hope: \"we go forward to defend freedom\""
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "title": "SPACEM CAT",
+   "rows": [
+    [
+     "Letter",
+     "Ask",
+     "Example (9/11 address)"
+    ],
+    [
+     "Speaker",
+     "Who, and why trust them?",
+     "The president"
+    ],
+    [
+     "Purpose",
+     "To + verb: what do they want?",
+     "To comfort the nation and restore confidence"
+    ],
+    [
+     "Audience",
+     "Who, and what do they value?",
+     "Americans, Congress, allies, the attackers"
+    ],
+    [
+     "Context",
+     "Time, place, occasion",
+     "Evening of Sept. 11, 2001, on television"
+    ],
+    [
+     "Exigence",
+     "Why now?",
+     "Thousands killed that morning"
+    ],
+    [
+     "Message",
+     "Main idea",
+     "We are still one strong nation"
+    ],
+    [
+     "Choices",
+     "Structure, diction, syntax, devices",
+     "Imagery, steel metaphor, list of actions"
+    ],
+    [
+     "Appeals",
+     "Which, where, effect",
+     "Pathos (grief), logos (steps), ethos (office)"
+    ],
+    [
+     "Tone",
+     "Attitude and shifts",
+     "Sad, then resolved, then hopeful"
+    ]
+   ],
+   "deck": 1
+  },
+  {
+   "title": "Purpose vs. claim",
+   "rows": [
+    [
+     "",
+     "Claim",
+     "Purpose"
+    ],
+    [
+     "What it is",
+     "What the writer argues is true",
+     "What the writer wants to happen"
+    ],
+    [
+     "Banneker",
+     "Slavery contradicts the principle that all are equal",
+     "To move Jefferson to act against prejudice and slavery"
+    ]
+   ],
+   "deck": 1
+  }
+ ],
+ "cheat": [
+  {
+   "title": "SPACEM CAT",
+   "kind": "list",
+   "items": [
+    "Speaker: who, and their credibility (or persona).",
+    "Purpose: to + verb; inform (understand) and persuade (do).",
+    "Audience: who, and the values the writer assumes.",
+    "Context: time, place, occasion.",
+    "Exigence: the spark. Why now?",
+    "Message: the main idea.",
+    "Choices, Appeals, Tone: how the writer works."
+   ]
+  },
+  {
+   "title": "Appeals",
+   "kind": "list",
+   "items": [
+    "Ethos: credibility. Pathos: emotion (name which!). Logos: reason, facts, cause and effect.",
+    "Don't list \"ethos, pathos, logos\" in a thesis: name the specific move.",
+    "Concession builds ethos; audience-specific appeals speak to their priorities."
+   ]
+  }
+ ],
+ "topicDeck": {
+  "Rhetorical situation": 1,
+  "Choices": 1,
+  "Line of reasoning": 1,
+  "Appeals": 2,
+  "Audience": 1,
+  "Tone": 1
+ }
+}

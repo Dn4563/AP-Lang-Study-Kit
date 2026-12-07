@@ -1,0 +1,214 @@
+{
+ "sections": [
+  {
+   "name": "Set A: Reading a speech (9/11 address)",
+   "mode": "practice",
+   "tips": [
+    "Read the questions first, then the passage, so you know what to look for.",
+    "These are practice questions written for this kit in the style of the AP exam's reading questions. Your midterm is an essay, so treat them as warm-up for analysis.",
+    "\"Primarily\" and \"chiefly\" mean pick the BEST answer: several can be partly true.",
+    "Watch for choices that are too extreme or that describe something the passage doesn't do."
+   ],
+   "sources": {
+    "bush": {
+     "title": "President George W. Bush, address to the nation, September 11, 2001",
+     "attr": "Public domain (a U.S. government work). Full text.",
+     "label": "Primary source",
+     "paras": [
+      "Good evening. Today, our fellow citizens, our way of life, our very freedom came under attack in a series of deliberate and deadly terrorist acts. The victims were in airplanes, or in their offices; secretaries, businessmen and women, military and federal workers; moms and dads, friends and neighbors. Thousands of lives were suddenly ended by evil, despicable acts of terror.",
+      "The pictures of airplanes flying into buildings, fires burning, huge structures collapsing, have filled us with disbelief, terrible sadness, and a quiet, unyielding anger. These acts of mass murder were intended to frighten our nation into chaos and retreat. But they have failed; our country is strong.",
+      "A great people have been moved to defend a great nation. Terrorist attacks can shake the foundations of our biggest buildings, but they cannot touch the foundation of America. These acts shattered steel, but they cannot dent the steel of American resolve.",
+      "America was targeted for attack because we're the brightest beacon for freedom and opportunity in the world. And no one will keep that light from shining.",
+      "Today, our nation saw evil, the very worst of human nature. And we responded with the best of America -- with the daring of our rescue workers, with the caring for strangers and neighbors who came to give blood and help in any way they could.",
+      "Immediately following the first attack, I implemented our government's emergency response plans. Our military is powerful, and it's prepared. Our emergency teams are working in New York City and Washington, D.C. to help with local rescue efforts.",
+      "Our first priority is to get help to those who have been injured, and to take every precaution to protect our citizens at home and around the world from further attacks.",
+      "The functions of our government continue without interruption. Federal agencies in Washington which had to be evacuated today are reopening for essential personnel tonight, and will be open for business tomorrow. Our financial institutions remain strong, and the American economy will be open for business, as well.",
+      "The search is underway for those who are behind these evil acts. I've directed the full resources of our intelligence and law enforcement communities to find those responsible and to bring them to justice. We will make no distinction between the terrorists who committed these acts and those who harbor them.",
+      "I appreciate so very much the members of Congress who have joined me in strongly condemning these attacks. And on behalf of the American people, I thank the many world leaders who have called to offer their condolences and assistance.",
+      "America and our friends and allies join with all those who want peace and security in the world, and we stand together to win the war against terrorism. Tonight, I ask for your prayers for all those who grieve, for the children whose worlds have been shattered, for all whose sense of safety and security has been threatened. And I pray they will be comforted by a power greater than any of us, spoken through the ages in Psalm 23: \"Even though I walk through the valley of the shadow of death, I fear no evil, for You are with me.\"",
+      "This is a day when all Americans from every walk of life unite in our resolve for justice and peace. America has stood down enemies before, and we will do so this time. None of us will ever forget this day. Yet, we go forward to defend freedom and all that is good and just in our world.",
+      "Thank you. Good night, and God bless America."
+     ]
+    }
+   },
+   "questions": [
+    {
+     "id": "A1",
+     "type": "mcq",
+     "skill": "Rhetorical situation",
+     "topic": "Rhetorical situation",
+     "stem": "The list in the first paragraph (\"secretaries, businessmen and women, military and federal workers; moms and dads, friends and neighbors\") primarily serves to",
+     "options": [
+      "identify the specific victims of the attacks by their names and their jobs for the record",
+      "show that the victims were ordinary people like the audience",
+      "prove that the government was the attackers' only target",
+      "shift blame onto the federal workers"
+     ],
+     "ans": 1,
+     "exp": "Ordinary roles let every listener see themselves among the victims.",
+     "why": [
+      "No one is named; the categories are general.",
+      "",
+      "The list includes many kinds of people.",
+      "Nothing assigns blame."
+     ],
+     "src": "bush"
+    },
+    {
+     "id": "A2",
+     "type": "mcq",
+     "skill": "Choices",
+     "topic": "Choices",
+     "stem": "In the third paragraph, the repetition of \"foundation\" and \"steel\" mainly works to",
+     "options": [
+      "turn physical damage into a claim about national strength",
+      "describe the engineering failures that caused the buildings to collapse that morning",
+      "contrast New York with Washington",
+      "introduce the government's plans"
+     ],
+     "ans": 0,
+     "exp": "Each word moves from the literal (buildings) to the figurative (America's resolve).",
+     "why": [
+      "",
+      "It's not technical description.",
+      "Both cities aren't contrasted here.",
+      "Those come later."
+     ],
+     "src": "bush"
+    },
+    {
+     "id": "A3",
+     "type": "mcq",
+     "skill": "Choices",
+     "topic": "Choices",
+     "stem": "The fifth paragraph (\"Today, our nation saw evil... And we responded with the best of America\") is built mainly on",
+     "options": [
+      "a chronological account of the rescue efforts from the morning to the evening of the attacks",
+      "a statistic about blood donations",
+      "a juxtaposition of the worst and the best",
+      "a concession to critics"
+     ],
+     "ans": 2,
+     "exp": "Worst of human nature vs. best of America.",
+     "why": [
+      "It isn't a timeline.",
+      "No numbers.",
+      "",
+      "No critics are addressed."
+     ],
+     "src": "bush"
+    },
+    {
+     "id": "A4",
+     "type": "mcq",
+     "skill": "Line of reasoning",
+     "topic": "Line of reasoning",
+     "stem": "Which best describes the movement from the fifth paragraph to the sixth (\"Immediately following the first attack, I implemented...\")?",
+     "options": [
+      "From a description of the attackers to a description of their motives and their plans",
+      "From the nation's response to the government's",
+      "From grief to humor",
+      "From the future to the past"
+     ],
+     "ans": 1,
+     "exp": "He moves from citizens' heroism to the government's concrete steps.",
+     "why": [
+      "The attackers aren't described this way.",
+      "",
+      "No humor.",
+      "Both are about today."
+     ],
+     "src": "bush"
+    },
+    {
+     "id": "A5",
+     "type": "mcq",
+     "skill": "Appeals",
+     "topic": "Appeals",
+     "stem": "The statement that federal agencies \"will be open for business tomorrow\" most likely aims to",
+     "options": [
+      "warn listeners that more attacks will happen at government buildings the next day",
+      "criticize the evacuation",
+      "praise the military",
+      "reassure listeners that normal life will continue"
+     ],
+     "ans": 3,
+     "exp": "Routine continuing signals stability.",
+     "why": [
+      "It does the opposite.",
+      "No criticism.",
+      "It's about agencies, not the military.",
+      ""
+     ],
+     "src": "bush"
+    },
+    {
+     "id": "A6",
+     "type": "mcq",
+     "skill": "Audience",
+     "topic": "Audience",
+     "stem": "Thanking \"the many world leaders who have called\" suggests that Bush's audience includes",
+     "options": [
+      "people outside the United States as well",
+      "only members of Congress, who are the people he thanks in the sentence just before it",
+      "only the victims' families",
+      "the terrorists alone"
+     ],
+     "ans": 0,
+     "exp": "He speaks to Americans and to allies abroad.",
+     "why": [
+      "",
+      "He also addresses the world.",
+      "Too narrow.",
+      "Too narrow."
+     ],
+     "src": "bush"
+    },
+    {
+     "id": "A7",
+     "type": "mcq",
+     "skill": "Choices",
+     "topic": "Choices",
+     "stem": "The quotation from Psalm 23 near the end chiefly serves to",
+     "options": [
+      "prove that the government's emergency plans will succeed in protecting citizens from further harm",
+      "introduce a new argument",
+      "offer comfort in familiar, shared words",
+      "identify the attackers"
+     ],
+     "ans": 2,
+     "exp": "A widely known psalm comforts a grieving audience.",
+     "why": [
+      "It's comfort, not proof.",
+      "It closes, not opens.",
+      "",
+      "No."
+     ],
+     "src": "bush"
+    },
+    {
+     "id": "A8",
+     "type": "mcq",
+     "skill": "Tone",
+     "topic": "Tone",
+     "stem": "Taken as a whole, the address moves in tone from",
+     "options": [
+      "anger to fear to confusion as more details about the attacks become known through the evening",
+      "humor to sadness",
+      "hope to despair",
+      "grief to resolve to hope"
+     ],
+     "ans": 3,
+     "exp": "It begins in sadness and ends going \"forward to defend freedom.\"",
+     "why": [
+      "It moves toward strength.",
+      "No humor.",
+      "Reversed.",
+      ""
+     ],
+     "src": "bush"
+    }
+   ]
+  }
+ ]
+}

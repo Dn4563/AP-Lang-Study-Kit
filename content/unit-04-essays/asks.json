@@ -1,0 +1,1241 @@
+{
+ "Six-point rubric": [
+  {
+   "q": "An essay earns the thesis point, 3 in evidence and commentary, and no sophistication. Score?",
+   "right": "4 out of 6",
+   "wrong": [
+    [
+     "3 out of 6, because sophistication is required before any other points count",
+     "Rows are scored separately."
+    ],
+    [
+     "5 out of 6",
+     "1 + 3 + 0 = 4."
+    ],
+    [
+     "6 out of 6",
+     "No sophistication point."
+    ]
+   ],
+   "exp": "Thesis 1 + Row B 3 + sophistication 0 = 4."
+  }
+ ],
+ "RA thesis point": [
+  {
+   "q": "Which RA thesis earns the point?",
+   "right": "Rice ties her own story to history's surprises to make progress feel possible",
+   "wrong": [
+    [
+     "Rice gives a commencement speech to the graduating class of a university in Texas",
+     "Describes the situation; no choices."
+    ],
+    [
+     "Rice uses several effective rhetorical strategies",
+     "Restates the prompt."
+    ],
+    [
+     "Rice encourages the graduates",
+     "No choices named."
+    ]
+   ],
+   "exp": "It names choices and what they do."
+  }
+ ],
+ "Argument thesis point": [
+  {
+   "q": "Prompt: argue your position on whether private interests threaten national identity. Which earns the point?",
+   "right": "Private interests strengthen a nation when they compete within shared rules",
+   "wrong": [
+    [
+     "This is an interesting question that many people have thought about over the years",
+     "No position."
+    ],
+    [
+     "Some agree and some disagree",
+     "Equivocates."
+    ],
+    [
+     "People want things",
+     "Obvious fact."
+    ]
+   ],
+   "exp": "A clear, defensible position."
+  }
+ ],
+ "Restating the prompt": [
+  {
+   "q": "\"In her speech, she successfully uses different rhetorical strategies to convey her point to the audience.\" Score for Row A?",
+   "right": "0: it only restates the prompt",
+   "wrong": [
+    [
+     "1: it mentions rhetorical strategies, which is what the prompt asks the writer to analyze",
+     "Naming \"strategies\" without saying which is a restatement."
+    ],
+    [
+     "1: it's one sentence",
+     "Length doesn't matter."
+    ],
+    [
+     "0: it's too long",
+     "Length isn't the reason."
+    ]
+   ],
+   "exp": "The College Board's own example of a thesis that earns 0."
+  }
+ ],
+ "Equivocating": [
+  {
+   "q": "\"Maybe libraries will grow, maybe they will disappear.\" Why no thesis point?",
+   "right": "It takes no position",
+   "wrong": [
+    [
+     "It is too short to be a thesis, and a thesis has to be at least two sentences long",
+     "Length isn't the issue."
+    ],
+    [
+     "It mentions libraries",
+     "That's the topic."
+    ],
+    [
+     "It's too specific",
+     "It's vague."
+    ]
+   ],
+   "exp": "Weighing both sides without choosing earns 0."
+  }
+ ],
+ "Obvious-fact thesis": [
+  {
+   "q": "\"Libraries have been around for hundreds of years.\" Why no point?",
+   "right": "No one would dispute it",
+   "wrong": [
+    [
+     "It is about the past, and a thesis has to be about the present or the future",
+     "No such rule."
+    ],
+    [
+     "It's too long",
+     "No."
+    ],
+    [
+     "It has a number",
+     "Not the issue."
+    ]
+   ],
+   "exp": "A fact needs no defense, so it isn't a thesis."
+  }
+ ],
+ "Thesis placement": [
+  {
+   "q": "A student puts a strong thesis in the middle of her second paragraph. Will it earn the point?",
+   "right": "Yes, but it may weaken the line of reasoning",
+   "wrong": [
+    [
+     "No, because the thesis must be the last sentence of the first paragraph to earn credit",
+     "It can be anywhere."
+    ],
+    [
+     "No, a thesis must be one sentence",
+     "It can be more than one."
+    ],
+    [
+     "Only if it's repeated",
+     "No such rule."
+    ]
+   ],
+   "exp": "Anywhere counts, but placement affects the reasoning."
+  }
+ ],
+ "Row B: 1 point": [
+  {
+   "q": "An RA essay retells the passage in order and labels a few devices without explaining them. Likely Row B score?",
+   "right": "1",
+   "wrong": [
+    [
+     "3, because it covers the whole passage from beginning to end in order",
+     "Coverage isn't explanation."
+    ],
+    [
+     "4",
+     "No explanation."
+    ],
+    [
+     "0",
+     "It has some evidence."
+    ]
+   ],
+   "exp": "General evidence plus summary earns 1."
+  }
+ ],
+ "Row B: 2 points": [
+  {
+   "q": "An essay has some specific quotes and explains a few, but its paragraphs don't connect to a thesis. Score?",
+   "right": "2",
+   "wrong": [
+    [
+     "4, since it uses specific quotes in every paragraph from the passage",
+     "No line of reasoning."
+    ],
+    [
+     "1",
+     "It does explain some."
+    ],
+    [
+     "3",
+     "3 needs a line of reasoning."
+    ]
+   ],
+   "exp": "Some specific evidence, no line of reasoning: 2."
+  }
+ ],
+ "Row B: 3 points": [
+  {
+   "q": "Every claim has specific evidence and a line of reasoning, but one body paragraph is mostly quotes with little explanation. Score?",
+   "right": "3",
+   "wrong": [
+    [
+     "4, because the line of reasoning is clear even if one paragraph is thin",
+     "4 needs consistent commentary."
+    ],
+    [
+     "2",
+     "It has a line of reasoning."
+    ],
+    [
+     "1",
+     "Too low."
+    ]
+   ],
+   "exp": "Explaining only some of the evidence: 3."
+  }
+ ],
+ "Row B: 4 points": [
+  {
+   "q": "What separates a 4 from a 3 in an RA essay?",
+   "right": "Commentary explains every piece, across several choices",
+   "wrong": [
+    [
+     "A 4 always uses more quotations and longer paragraphs than a 3 does",
+     "Quantity isn't the line."
+    ],
+    [
+     "A 4 has a longer thesis",
+     "No."
+    ],
+    [
+     "A 4 needs perfect spelling",
+     "Only errors that block meaning matter."
+    ]
+   ],
+   "exp": "Consistent explanation of how multiple choices serve the purpose."
+  }
+ ],
+ "Grammar and the 4th point": [
+  {
+   "q": "An essay explains everything well, but sentence errors make several claims hard to follow. Highest Row B score?",
+   "right": "3",
+   "wrong": [
+    [
+     "4, since grammar is scored only in the sophistication row of the rubric",
+     "Errors that block meaning cap Row B."
+    ],
+    [
+     "2",
+     "Errors cost only the 4th point."
+    ],
+    [
+     "0",
+     "Too harsh."
+    ]
+   ],
+   "exp": "Errors that interfere with meaning block the 4th point."
+  }
+ ],
+ "Repeating one choice": [
+  {
+   "q": "An RA essay analyzes three different metaphors in Bush's speech, each doing new work. Can that earn the 4th point?",
+   "right": "Yes, if each instance adds to the analysis",
+   "wrong": [
+    [
+     "No, because the essay must analyze at least three different kinds of choices",
+     "Repeated choices can count."
+    ],
+    [
+     "No, metaphors aren't choices",
+     "They are."
+    ],
+    [
+     "Only with a counterargument",
+     "Not required in RA."
+    ]
+   ],
+   "exp": "Multiple instances of one choice count if each contributes."
+  }
+ ],
+ "Sophistication point": [
+  {
+   "q": "A student adds one clever sentence about \"the human condition\" to the end of a plain essay. Sophistication?",
+   "right": "No: it must run through the argument",
+   "wrong": [
+    [
+     "Yes, because the conclusion is where the sophistication point is always awarded",
+     "It's not a single phrase."
+    ],
+    [
+     "Yes, any big idea counts",
+     "Must be part of the argument."
+    ],
+    [
+     "Only if it's a question",
+     "No."
+    ]
+   ],
+   "exp": "Sophistication must be part of the argument, not a phrase."
+  }
+ ],
+ "Sweeping generalizations": [
+  {
+   "q": "Which opening will NOT help earn sophistication?",
+   "right": "\"Since the beginning of time, people have...\"",
+   "wrong": [
+    [
+     "\"Banneker writes as a free man to the author of the words he will hold against him.\"",
+     "Specific to the situation; a strong start."
+    ],
+    [
+     "\"Stanton borrows the nation's founding words to indict it.\"",
+     "Specific and analytical."
+    ],
+    [
+     "\"Bush spoke to a nation that had watched the attacks live.\"",
+     "Specific context."
+    ]
+   ],
+   "exp": "Sweeping generalizations are named as not earning the point."
+  }
+ ],
+ "Hinting at other arguments": [
+  {
+   "q": "\"While some may argue otherwise, later start times are best.\" Is that enough for sophistication?",
+   "right": "No: it mentions but doesn't explore",
+   "wrong": [
+    [
+     "Yes, because any reference to the other side shows a complex understanding",
+     "Only hinting doesn't count."
+    ],
+    [
+     "Yes, if it's in the thesis",
+     "Placement doesn't change it."
+    ],
+    [
+     "No, counterarguments are banned",
+     "They're encouraged when explored."
+    ]
+   ],
+   "exp": "Exploring the other side can earn it; a nod can't."
+  }
+ ],
+ "Choices in isolation": [
+  {
+   "q": "An RA essay has three good paragraphs, each on a separate choice, never connected. What does it miss?",
+   "right": "How the choices work together",
+   "wrong": [
+    [
+     "A fourth body paragraph on another choice, since four choices are needed",
+     "More choices don't fix it."
+    ],
+    [
+     "A longer conclusion",
+     "Not the issue."
+    ],
+    [
+     "More quotes",
+     "Not the issue."
+    ]
+   ],
+   "exp": "Examining choices individually doesn't earn sophistication."
+  }
+ ],
+ "RA sophistication: significance": [
+  {
+   "q": "Which sentence shows the significance of a choice given the situation?",
+   "right": "Quoting Jefferson's own words to Jefferson leaves him no room to object",
+   "wrong": [
+    [
+     "Banneker uses a quotation from the Declaration of Independence in his letter",
+     "Identifies, doesn't explain significance."
+    ],
+    [
+     "Banneker writes a letter",
+     "Summary."
+    ],
+    [
+     "Quotes are effective",
+     "Generic."
+    ]
+   ],
+   "exp": "Why this choice matters for this audience and moment."
+  }
+ ],
+ "RA sophistication: tensions": [
+  {
+   "q": "Bush's speech moves from grief to resolve. Which sentence explains the purpose of that tension?",
+   "right": "He grieves first so his resolve feels earned",
+   "wrong": [
+    [
+     "The tone of the speech changes partway through from sad to determined",
+     "Identifies the shift; doesn't explain its purpose."
+    ],
+    [
+     "Bush is sad",
+     "Partial."
+    ],
+    [
+     "The speech is short",
+     "Irrelevant."
+    ]
+   ],
+   "exp": "Explaining what a tension or shift accomplishes."
+  }
+ ],
+ "Argument sophistication: nuance": [
+  {
+   "q": "Which thesis shows nuance on later school start times?",
+   "right": "Later starts help most students, but only if buses and jobs adjust too",
+   "wrong": [
+    [
+     "Later start times are the single best idea in the entire history of education",
+     "Absolute, not nuanced."
+    ],
+    [
+     "Start times should change",
+     "Simple."
+    ],
+    [
+     "Some like it, some don't",
+     "Equivocates."
+    ]
+   ],
+   "exp": "A qualified position that explores tensions."
+  }
+ ],
+ "Argument sophistication: implications": [
+  {
+   "q": "Which sentence situates an argument about phone bans in a broader context?",
+   "right": "A ban treats a habit that follows students home",
+   "wrong": [
+    [
+     "Phones are bad and should be banned in every classroom in every school",
+     "No broader context."
+    ],
+    [
+     "I agree with the ban",
+     "Just a position."
+    ],
+    [
+     "Phones are popular",
+     "Fact."
+    ]
+   ],
+   "exp": "Naming implications and limits in a wider context."
+  }
+ ],
+ "Vivid, persuasive style": [
+  {
+   "q": "Which sentence best shows a vivid, persuasive style?",
+   "right": "Stanton turns the nation's birth certificate into an indictment",
+   "wrong": [
+    [
+     "Stanton uses a lot of good rhetorical strategies that are very effective in the passage",
+     "Vague and flat."
+    ],
+    [
+     "Stanton writes about rights",
+     "Plain summary."
+    ],
+    [
+     "Stanton is effective",
+     "Empty."
+    ]
+   ],
+   "exp": "Precise, vivid phrasing that strengthens the analysis."
+  }
+ ],
+ "The LEGO picture of the rubric": [
+  {
+   "q": "In the class's LEGO picture, a Row B essay that gives broad summary is like what?",
+   "right": "Duplo blocks",
+   "wrong": [
+    [
+     "A 1,000-piece set where every piece connects to the instructions",
+     "That's a 4."
+    ],
+    [
+     "A collector's set",
+     "That's sophistication."
+    ],
+    [
+     "A bucket of loose pieces",
+     "That's 0."
+    ]
+   ],
+   "exp": "Summary is the 1-point level."
+  }
+ ],
+ "AP = Answer the Prompt": [
+  {
+   "q": "A prompt asks how a writer develops her argument about the value of libraries. A student writes about whether libraries are good. Problem?",
+   "right": "It doesn't answer the prompt",
+   "wrong": [
+    [
+     "It is too short to earn any points under the College Board's rules for length",
+     "Length isn't the issue."
+    ],
+    [
+     "It uses too many quotes",
+     "Not the issue."
+    ],
+    [
+     "Its tone is too formal",
+     "Not the issue."
+    ]
+   ],
+   "exp": "The prompt asks how she argues, not whether she's right."
+  }
+ ],
+ "TAG": [
+  {
+   "q": "For Banneker's 1791 letter to Thomas Jefferson, what goes into TAG?",
+   "right": "The 1791 letter, Banneker, a letter",
+   "wrong": [
+    [
+     "Jefferson, the Declaration of Independence and slavery in America",
+     "Those are audience and topic."
+    ],
+    [
+     "Ethos, pathos, logos",
+     "Appeals."
+    ],
+    [
+     "Thesis, argument, grammar",
+     "Rubric."
+    ]
+   ],
+   "exp": "Title, author, genre."
+  }
+ ],
+ "Exigence as an appositive": [
+  {
+   "q": "Which sentence uses exigence as an appositive?",
+   "right": "Banneker—a free Black astronomer writing to the author of \"all men are created equal\"—...",
+   "wrong": [
+    [
+     "Banneker wrote a letter in 1791. He was a free Black astronomer. Then he wrote to Jefferson about it.",
+     "Separate sentences, not an appositive."
+    ],
+    [
+     "Banneker wrote to Jefferson",
+     "No appositive."
+    ],
+    [
+     "In 1791, a letter",
+     "Fragment."
+    ]
+   ],
+   "exp": "A descriptive phrase set off by dashes or commas inside the thesis."
+  }
+ ],
+ "The command": [
+  {
+   "q": "Prompt: \"Write an essay that analyzes the rhetorical choices Stanton makes to argue for women's rights.\" What is the command?",
+   "right": "Analyze the rhetorical choices Stanton makes",
+   "wrong": [
+    [
+     "Argue whether women in 1848 deserved the same rights as men did",
+     "That's not what you're asked to do."
+    ],
+    [
+     "Write an essay",
+     "Too general."
+    ],
+    [
+     "Summarize the Declaration",
+     "Not the task."
+    ]
+   ],
+   "exp": "From \"analyze\" to the end: what you must do."
+  }
+ ],
+ "What \"analyze\" means": [
+  {
+   "q": "Which paragraph plan matches what \"analyze\" means?",
+   "right": "Name a choice, break it down, explain how it works",
+   "wrong": [
+    [
+     "Summarize the paragraph, then say whether you agree with the writer's view",
+     "That's summary and opinion."
+    ],
+    [
+     "List every device you can find",
+     "Identifying alone isn't analyzing."
+    ],
+    [
+     "Quote, then move on",
+     "No explanation."
+    ]
+   ],
+   "exp": "Identify, break down, explain how."
+  }
+ ],
+ "The conquer question": [
+  {
+   "q": "Prompt: \"...analyze the rhetorical choices Kincaid makes to convey her attitude toward England.\" What is the conquer question?",
+   "right": "What is Kincaid's attitude toward England?",
+   "wrong": [
+    [
+     "What rhetorical strategies does Kincaid use in the passage to convey her attitude?",
+     "The conquer question says nothing about strategies."
+    ],
+    [
+     "Who is Kincaid?",
+     "Not from the prompt."
+    ],
+    [
+     "Is England good?",
+     "Opinion."
+    ]
+   ],
+   "exp": "Start with \"What,\" from the words after the infinitive, nothing about strategies."
+  }
+ ],
+ "Purpose sentence parts": [
+  {
+   "q": "Abigail Adams's letter: which pair states inform and persuade?",
+   "right": "Understand his privilege; make the most of his trip",
+   "wrong": [
+    [
+     "Use metaphors and examples; write a long letter to her son abroad",
+     "Those are choices, not purposes."
+    ],
+    [
+     "Be sad; be happy",
+     "Not purposes."
+    ],
+    [
+     "Travel; come home",
+     "Not hers."
+    ]
+   ],
+   "exp": "Inform = understand; persuade = do."
+  }
+ ],
+ "Six pieces of evidence": [
+  {
+   "q": "A student finds five quotes, all from the first paragraph. What does the handout say to do?",
+   "right": "Take two each from beginning, middle and end",
+   "wrong": [
+    [
+     "Keep all five, since the opening of a passage always holds its strongest material",
+     "Covering the whole text is the goal."
+    ],
+    [
+     "Use only one",
+     "Too few."
+    ],
+    [
+     "Skip evidence",
+     "No."
+    ]
+   ],
+   "exp": "Spread evidence across the whole passage."
+  }
+ ],
+ "Group choices, don't go line by line": [
+  {
+   "q": "Which plan is better for body paragraphs on the Declaration of Sentiments?",
+   "right": "One on borrowed wording, one on the list, one on the closing resolve",
+   "wrong": [
+    [
+     "Paragraph 1 on lines 1 to 10, paragraph 2 on lines 11 to 20, paragraph 3 on the rest",
+     "A tour of the passage."
+    ],
+    [
+     "One paragraph for the whole text",
+     "Too crowded."
+    ],
+    [
+     "Seven paragraphs, one per device",
+     "Choices in isolation."
+    ]
+   ],
+   "exp": "Organize by choice and point, not by line numbers."
+  }
+ ],
+ "How, not what": [
+  {
+   "q": "Which sentence analyzes rather than summarizes?",
+   "right": "Stanton's repeated \"He has\" turns men into one defendant",
+   "wrong": [
+    [
+     "Stanton lists many ways men have kept women from voting, owning property and studying",
+     "Summary of what she says."
+    ],
+    [
+     "Stanton was at Seneca Falls",
+     "Context."
+    ],
+    [
+     "Stanton wrote in 1848",
+     "Context."
+    ]
+   ],
+   "exp": "Analysis explains how the choice works."
+  }
+ ],
+ "RA thesis template": [
+  {
+   "q": "Which follows the template?",
+   "right": "In his 1791 letter, Banneker praises, quotes and shames Jefferson to expose slavery's hypocrisy",
+   "wrong": [
+    [
+     "Banneker's letter is a very powerful letter that uses many different strategies to get its message across to Jefferson",
+     "Vague."
+    ],
+    [
+     "Banneker wrote to Jefferson about slavery",
+     "Summary."
+    ],
+    [
+     "Slavery is wrong",
+     "Opinion, no choices."
+    ]
+   ],
+   "exp": "Genre, title, author, choices, inform and persuade."
+  }
+ ],
+ "Specific thesis": [
+  {
+   "q": "Which phrase does the cheat sheet say to avoid?",
+   "right": "\"to convey his message\"",
+   "wrong": [
+    [
+     "\"to expose the hypocrisy of slavery to a man who had written that all are equal\"",
+     "That's specific."
+    ],
+    [
+     "\"in order to comfort a frightened nation\"",
+     "Specific."
+    ],
+    [
+     "\"to remind him of his privilege\"",
+     "Specific."
+    ]
+   ],
+   "exp": "Name the actual purpose."
+  }
+ ],
+ "Active verbs": [
+  {
+   "q": "Which verb best replaces \"uses\" in \"Bush uses imagery of collapsing towers\"?",
+   "right": "evokes",
+   "wrong": [
+    [
+     "utilizes, since it is a longer and more formal way of saying the same thing",
+     "Still just \"uses.\""
+    ],
+    [
+     "has",
+     "Vague."
+    ],
+    [
+     "does",
+     "Vague."
+    ]
+   ],
+   "exp": "Active verbs show what the choice does."
+  }
+ ],
+ "Topic sentence (what and why)": [
+  {
+   "q": "Which is the best topic sentence?",
+   "right": "First, Banneker praises Jefferson's ideals to make his charge harder to deny",
+   "wrong": [
+    [
+     "Banneker's letter has a whole lot of really interesting rhetorical choices in its first part",
+     "No choice, no why."
+    ],
+    [
+     "Banneker was a mathematician",
+     "Context."
+    ],
+    [
+     "This paragraph is about praise",
+     "No why."
+    ]
+   ],
+   "exp": "Ordering word + writer + choice + why."
+  }
+ ],
+ "Evidence sentence (where)": [
+  {
+   "q": "Which evidence sentence follows the handout?",
+   "right": "Take, for example, how Bush calls America \"the brightest beacon\" right after the attacks",
+   "wrong": [
+    [
+     "\"The brightest beacon for freedom and opportunity in the world.\" (Bush, September 11, 2001, his address)",
+     "Dropped in with no context."
+    ],
+    [
+     "Bush says many things",
+     "No evidence."
+    ],
+    [
+     "See paragraph 4",
+     "No quote."
+    ]
+   ],
+   "exp": "Context + short embedded quote + where it appears."
+  }
+ ],
+ "Commentary sentences (how)": [
+  {
+   "q": "After quoting \"brightest beacon,\" which commentary is strongest?",
+   "right": "The beacon recasts the attack as proof of America's light, turning fear into pride",
+   "wrong": [
+    [
+     "This is a metaphor because Bush compares America to a beacon in his speech that night",
+     "Labels without explaining how."
+    ],
+    [
+     "This is a good metaphor",
+     "Empty."
+    ],
+    [
+     "This shows pathos",
+     "Label only."
+    ]
+   ],
+   "exp": "Explain how the choice works on the audience."
+  }
+ ],
+ "Closing sentence of a body paragraph": [
+  {
+   "q": "Which closes a body paragraph on Bush's imagery best?",
+   "right": "All of this would move a stunned nation to trust that it can recover",
+   "wrong": [
+    [
+     "In conclusion, Bush uses imagery a lot in his speech, which is very effective",
+     "Repeats, doesn't tie to purpose."
+    ],
+    [
+     "That is the end of my paragraph",
+     "No."
+    ],
+    [
+     "Next, I will discuss tone",
+     "Signposting only."
+    ]
+   ],
+   "exp": "Tie the paragraph back to the purpose."
+  }
+ ],
+ "Stronger paragraphs": [
+  {
+   "q": "Which body paragraph plan is stronger?",
+   "right": "How his praise and his quotation work together",
+   "wrong": [
+    [
+     "A paragraph on each of seven separate devices found in the first half of the letter",
+     "Choices in isolation."
+    ],
+    [
+     "Only the first sentence",
+     "Too narrow."
+    ],
+    [
+     "A summary of the letter",
+     "Summary."
+    ]
+   ],
+   "exp": "Two choices working together across the text."
+  }
+ ],
+ "Glass slipper conclusion": [
+  {
+   "q": "Which conclusion sentence follows the glass slipper method?",
+   "right": "Banneker holds a mirror to the founders: equality is a promise, kept or broken",
+   "wrong": [
+    [
+     "In conclusion, Banneker uses praise, quotation and contrast to make his argument effective",
+     "Lists strategies again."
+    ],
+    [
+     "That is why Banneker is effective",
+     "Empty."
+    ],
+    [
+     "Wasn't Banneker effective?",
+     "Ends on a question."
+    ]
+   ],
+   "exp": "Abstract ideas, tied to purpose, with a metaphor and a universal reach."
+  }
+ ],
+ "Never end on a question": [
+  {
+   "q": "A student ends: \"Will we ever learn?\" What does the handout say?",
+   "right": "End with a universal application",
+   "wrong": [
+    [
+     "Good choice, because a question always leaves the reader thinking after the essay",
+     "The handout says never end with a question."
+    ],
+    [
+     "Add two more questions",
+     "No."
+    ],
+    [
+     "End with a summary of strategies",
+     "Also discouraged."
+    ]
+   ],
+   "exp": "Never end with a question."
+  }
+ ],
+ "Argument essay task": [
+  {
+   "q": "The ownership prompt asks you to argue a position on how owning things affects character. What evidence may you use?",
+   "right": "Reading, experience or observation",
+   "wrong": [
+    [
+     "Only the quotations from Plato, Aristotle and Sartre that are printed in the prompt",
+     "You bring your own evidence."
+    ],
+    [
+     "Only statistics",
+     "Any specific evidence."
+    ],
+    [
+     "No evidence",
+     "Evidence is required."
+    ]
+   ],
+   "exp": "\"Use appropriate evidence from your reading, experience, or observations.\""
+  }
+ ],
+ "Gut reaction, then brainstorm": [
+  {
+   "q": "A student's gut says \"agree,\" but her brainstorm chart has better examples for \"disagree.\" What now?",
+   "right": "Argue \"disagree\"",
+   "wrong": [
+    [
+     "Argue \"agree\" anyway, since first reactions are usually the most honest",
+     "Follow the evidence."
+    ],
+    [
+     "Argue both",
+     "Equivocates."
+    ],
+    [
+     "Start over",
+     "Not needed."
+    ]
+   ],
+   "exp": "Brainstorm both sides, then choose the one you can support."
+  }
+ ],
+ "Thesis beyond yes or no": [
+  {
+   "q": "Which thesis goes beyond yes or no?",
+   "right": "Ownership builds character when it brings responsibility, not just possession",
+   "wrong": [
+    [
+     "I agree with Aristotle that owning things is good for people and their character",
+     "Just agrees."
+    ],
+    [
+     "Yes",
+     "No reasoning."
+    ],
+    [
+     "Ownership is complicated",
+     "No position."
+    ]
+   ],
+   "exp": "Say why or how, not just agree."
+  }
+ ],
+ "The audience is well-read": [
+  {
+   "q": "Why might a vague example about \"a famous war\" hurt an argument essay?",
+   "right": "Readers who know history notice vagueness",
+   "wrong": [
+    [
+     "The audience will not have heard of any wars and will be confused by the reference",
+     "They're well-read."
+    ],
+    [
+     "Wars are banned topics",
+     "No."
+    ],
+    [
+     "It's too specific",
+     "It's vague."
+    ]
+   ],
+   "exp": "A well-read audience rewards specifics."
+  }
+ ],
+ "Two or three body paragraphs": [
+  {
+   "q": "With 40 minutes, which plan fits the handout best?",
+   "right": "Two or three specific examples, each explained",
+   "wrong": [
+    [
+     "Seven short examples, each mentioned in one sentence to show how much you know",
+     "Breadth without depth."
+    ],
+    [
+     "One example only",
+     "Usually too thin."
+    ],
+    [
+     "No examples",
+     "No."
+    ]
+   ],
+   "exp": "Fewer examples, explained deeply."
+  }
+ ],
+ "Counterargument paragraph": [
+  {
+   "q": "In an essay for later start times, which counterargument paragraph opening is strongest?",
+   "right": "Critics rightly worry about after-school jobs, yet...",
+   "wrong": [
+    [
+     "Some people might disagree with me, but they are wrong for many reasons",
+     "Dismisses without engaging."
+    ],
+    [
+     "Everyone agrees with me",
+     "Not true."
+    ],
+    [
+     "Nobody works after school",
+     "False."
+    ]
+   ],
+   "exp": "Concede fairly, then answer."
+  }
+ ],
+ "Analytical voice": [
+  {
+   "q": "Revise: \"I believe Bush's imagery is effective.\"",
+   "right": "Bush's imagery makes the attack impossible to look away from",
+   "wrong": [
+    [
+     "I personally think and also believe that the imagery Bush uses is effective",
+     "Still \"I think.\""
+    ],
+    [
+     "Bush's imagery is very good",
+     "Vague and casual."
+    ],
+    [
+     "Imagery",
+     "Fragment."
+    ]
+   ],
+   "exp": "State the claim directly."
+  }
+ ],
+ "Formal register": [
+  {
+   "q": "Revise: \"Treuer throws a lot of stats at the reader to hit harder.\"",
+   "right": "Treuer stacks statistics to make the scale undeniable",
+   "wrong": [
+    [
+     "Treuer throws a really very large number of stats at the reader so it hits even harder",
+     "Even more casual."
+    ],
+    [
+     "Treuer uses stats",
+     "Vague."
+    ],
+    [
+     "Stats hit hard",
+     "Casual."
+    ]
+   ],
+   "exp": "Precise, formal verbs."
+  }
+ ],
+ "Vague choice in the thesis": [
+  {
+   "q": "Which thesis names its choice most exactly?",
+   "right": "...by citing a tribe's stake in a football stadium and a famous casino chain...",
+   "wrong": [
+    [
+     "...by using relatable references to the culture of the people who read the book...",
+     "Vague."
+    ],
+    [
+     "...by using references...",
+     "Vague."
+    ],
+    [
+     "...by using culture...",
+     "Vague."
+    ]
+   ],
+   "exp": "Name the actual choice."
+  }
+ ],
+ "Switching effects": [
+  {
+   "q": "An essay says choice 1 creates empathy, choice 2 makes readers uncomfortable, choice 3 sparks curiosity, with no link. Fix?",
+   "right": "Tie every choice to one consistent purpose",
+   "wrong": [
+    [
+     "Add a fourth choice that creates yet another effect, such as surprise or anger",
+     "Makes it worse."
+    ],
+    [
+     "Remove the thesis",
+     "No."
+    ],
+    [
+     "Make the paragraphs shorter",
+     "Not the issue."
+    ]
+   ],
+   "exp": "A line of reasoning keeps one purpose throughout."
+  }
+ ],
+ "Topic sentence doesn't match": [
+  {
+   "q": "A paragraph's topic sentence is about statistics, but half the paragraph analyzes a sports reference. Best fix?",
+   "right": "Match the topic sentence or split the paragraph",
+   "wrong": [
+    [
+     "Add more statistics to the second half of the paragraph to balance it out",
+     "The mismatch remains."
+    ],
+    [
+     "Delete the topic sentence",
+     "Then nothing guides it."
+    ],
+    [
+     "Nothing",
+     "It's a real problem."
+    ]
+   ],
+   "exp": "The topic sentence must match what the paragraph does."
+  }
+ ],
+ "One paragraph, one job": [
+  {
+   "q": "Paragraph 3 covers a cliché, a pronoun shift and the ending. What does the self-review suggest?",
+   "right": "Split it into two paragraphs",
+   "wrong": [
+    [
+     "Add a fourth idea, since a long paragraph shows that the writer knows a lot",
+     "Too much already."
+    ],
+    [
+     "Delete it",
+     "The ideas are good."
+    ],
+    [
+     "Move it to the intro",
+     "No."
+    ]
+   ],
+   "exp": "One paragraph that does too much should be two."
+  }
+ ],
+ "Listing evidence": [
+  {
+   "q": "A paragraph quotes five statistics in a row, then one sentence of comment. Why is this weak?",
+   "right": "It reads as summary; analyze fewer",
+   "wrong": [
+    [
+     "Five is too few, since a strong paragraph needs at least eight statistics",
+     "More isn't better."
+    ],
+    [
+     "Statistics can't be quoted",
+     "They can."
+    ],
+    [
+     "It's too short",
+     "It's under-analyzed."
+    ]
+   ],
+   "exp": "Fewer pieces, each explained."
+  }
+ ],
+ "Empty commentary": [
+  {
+   "q": "\"This creates a beautiful image for the reader.\" Why is this weak commentary?",
+   "right": "It doesn't say how it serves the purpose",
+   "wrong": [
+    [
+     "It is too long and should be cut down to a few words like \"good image\"",
+     "Shorter is still empty."
+    ],
+    [
+     "\"Image\" is spelled wrong",
+     "No."
+    ],
+    [
+     "It's too formal",
+     "No."
+    ]
+   ],
+   "exp": "Commentary must link the choice to the purpose."
+  }
+ ],
+ "Mislabeled choice": [
+  {
+   "q": "A student calls \"as American as apple pie\" a statistic. Effect on the essay?",
+   "right": "It undercuts her credibility",
+   "wrong": [
+    [
+     "None, because readers only care about the effect and never about the label",
+     "A wrong label shows a misreading."
+    ],
+    [
+     "It earns sophistication",
+     "No."
+    ],
+    [
+     "It strengthens the thesis",
+     "No."
+    ]
+   ],
+   "exp": "It's a simile/comparison; mislabeling weakens the analysis."
+  }
+ ],
+ "Unclear \"this\"": [
+  {
+   "q": "Which revision fixes \"This line shows the irony\"?",
+   "right": "This comparison to apple pie shows the irony",
+   "wrong": [
+    [
+     "This shows the irony of the line that was mentioned somewhere above in the paragraph",
+     "Still unclear."
+    ],
+    [
+     "This line, this irony",
+     "Worse."
+    ],
+    [
+     "Irony",
+     "Fragment."
+    ]
+   ],
+   "exp": "Name what \"this\" refers to."
+  }
+ ]
+}

@@ -1,0 +1,224 @@
+{
+ "sections": [
+  {
+   "name": "Vocabulary check",
+   "mode": "practice",
+   "tips": [
+    "Replace the words in capitals with the word from your list that means the same thing.",
+    "Read the whole sentence: the right word fits both the meaning and the grammar."
+   ],
+   "questions": [
+    {
+     "id": "V1",
+     "type": "mcq",
+     "skill": "Vocabulary",
+     "topic": "Vocabulary",
+     "stem": "The senator's claim was SHOWN TO BE WRONG by the budget office's own numbers. Which word fits?",
+     "options": [
+      "reproved",
+      "extolled",
+      "refuted",
+      "surmised"
+     ],
+     "ans": 2,
+     "exp": "Refute: prove wrong.",
+     "why": [
+      "Reprove means scold gently.",
+      "Extol means praise.",
+      "",
+      "Surmise means guess."
+     ]
+    },
+    {
+     "id": "V2",
+     "type": "mcq",
+     "skill": "Vocabulary",
+     "topic": "Vocabulary",
+     "stem": "Her answer was CLEAR AND BRIEF: two sentences that said everything. Which word fits?",
+     "options": [
+      "succinct",
+      "magnanimous",
+      "vehement",
+      "tenuous"
+     ],
+     "ans": 0,
+     "exp": "Succinct: clear and concise.",
+     "why": [
+      "",
+      "Generous to a rival.",
+      "Forceful, not brief.",
+      "Weak."
+     ]
+    },
+    {
+     "id": "V3",
+     "type": "mcq",
+     "skill": "Vocabulary",
+     "topic": "Vocabulary",
+     "stem": "Fear of the storm SPREAD THROUGH every corner of the town. Which word fits?",
+     "options": [
+      "permeated",
+      "segregated",
+      "invalidated",
+      "relegated"
+     ],
+     "ans": 0,
+     "exp": "Permeate: spread through.",
+     "why": [
+      "",
+      "Separated.",
+      "Took away its force.",
+      "Demoted."
+     ]
+    },
+    {
+     "id": "V4",
+     "type": "mcq",
+     "skill": "Vocabulary",
+     "topic": "Vocabulary",
+     "stem": "The link between the two events is VERY WEAK, based on one coincidence. Which word fits?",
+     "options": [
+      "incontrovertible",
+      "tenuous",
+      "pivotal",
+      "judicious"
+     ],
+     "ans": 1,
+     "exp": "Tenuous: weak, slight.",
+     "why": [
+      "The opposite: undeniable.",
+      "",
+      "Crucial.",
+      "Wise."
+     ]
+    },
+    {
+     "id": "V5",
+     "type": "mcq",
+     "skill": "Vocabulary",
+     "topic": "Vocabulary",
+     "stem": "The council voted to CANCEL the parking rule it had passed last month. Which word fits?",
+     "options": [
+      "rescind",
+      "correlate",
+      "extol",
+      "dissent"
+     ],
+     "ans": 0,
+     "exp": "Rescind: repeal or cancel.",
+     "why": [
+      "",
+      "Change together.",
+      "Praise.",
+      "Disagree."
+     ]
+    },
+    {
+     "id": "V6",
+     "type": "mcq",
+     "skill": "Vocabulary",
+     "topic": "Vocabulary",
+     "stem": "The winning coach was GENEROUS TOWARD HER RIVAL, praising the other team's effort. Which word fits?",
+     "options": [
+      "odious",
+      "spurious",
+      "incontrovertible",
+      "magnanimous"
+     ],
+     "ans": 3,
+     "exp": "Magnanimous: generous to a rival.",
+     "why": [
+      "Hateful.",
+      "Fake.",
+      "Undeniable; describes facts, not a person.",
+      ""
+     ]
+    },
+    {
+     "id": "V7",
+     "type": "mcq",
+     "skill": "Vocabulary",
+     "topic": "Vocabulary",
+     "stem": "Online trolls SPOKE ABUSIVELY ABOUT the referee for days after the game. Which word fits?",
+     "options": [
+      "extolled",
+      "vilified",
+      "reproved",
+      "contradicted"
+     ],
+     "ans": 1,
+     "exp": "Vilify: attack with abuse.",
+     "why": [
+      "Praised.",
+      "",
+      "Reprove is gentle, not abusive.",
+      "Asserted the opposite; not abuse."
+     ]
+    },
+    {
+     "id": "V8",
+     "type": "mcq",
+     "skill": "Vocabulary",
+     "topic": "Vocabulary",
+     "stem": "With only a hunch and no proof, the detective could only GUESS where the thief went. Which word fits?",
+     "options": [
+      "refute",
+      "contradict",
+      "surmise",
+      "invalidate"
+     ],
+     "ans": 2,
+     "exp": "Surmise: suppose without evidence.",
+     "why": [
+      "Prove wrong.",
+      "Assert the opposite.",
+      "",
+      "Take away its force."
+     ]
+    },
+    {
+     "id": "V9",
+     "type": "mcq",
+     "skill": "Vocabulary",
+     "topic": "Vocabulary",
+     "stem": "The class reached GENERAL AGREEMENT that the trip should be in May. Which word fits?",
+     "options": [
+      "dissent",
+      "insurrection",
+      "surfeit",
+      "consensus"
+     ],
+     "ans": 3,
+     "exp": "Consensus: general agreement.",
+     "why": [
+      "Disagreement.",
+      "Uprising.",
+      "Too much of something.",
+      ""
+     ]
+    },
+    {
+     "id": "V10",
+     "type": "mcq",
+     "skill": "Vocabulary",
+     "topic": "Vocabulary",
+     "stem": "After seeing the price, his support for the plan began to BECOME UNSTEADY. Which word fits?",
+     "options": [
+      "permeate",
+      "waver",
+      "correlate",
+      "preclude"
+     ],
+     "ans": 1,
+     "exp": "Waver: become uncertain.",
+     "why": [
+      "Spread through.",
+      "",
+      "Change together.",
+      "Prevent."
+     ]
+    }
+   ]
+  }
+ ]
+}

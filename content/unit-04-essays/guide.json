@@ -1,0 +1,172 @@
+{
+ "flows": [
+  {
+   "id": "F1",
+   "title": "Rhetorical analysis: from prompt to essay",
+   "deck": 2,
+   "steps": [
+    "TAG: title, author, genre",
+    "Mark the exigence details for an appositive",
+    "Command: from \"analyze\" to the end",
+    "Conquer question: \"What...?\" (no strategies)",
+    "Answer it: inform (understand) + persuade (do)",
+    "Six pieces of evidence: 2 beginning, 2 middle, 2 end",
+    "Thesis: choices + inform + persuade",
+    "Body: topic sentence, evidence, 2+ sentences of commentary, back to purpose",
+    "Glass slipper conclusion"
+   ]
+  },
+  {
+   "id": "F2",
+   "title": "Argument: from prompt to essay",
+   "deck": 3,
+   "steps": [
+    "What is the prompt asking? Possible positions?",
+    "Gut reaction",
+    "REHUGO brainstorm for both sides",
+    "Label evidence G / SS / S",
+    "Pick the side with the specific evidence",
+    "Thesis that says why",
+    "2 or 3 body paragraphs, ordered so they build",
+    "Counterargument: concede, then rebut",
+    "Conclusion: implications or limits"
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "title": "The 6-point rubric",
+   "rows": [
+    [
+     "Row",
+     "Points",
+     "Earns it",
+     "Doesn't"
+    ],
+    [
+     "A: Thesis",
+     "1",
+     "Defensible; RA names the choices",
+     "Restates prompt, fence-sits, states a fact"
+    ],
+    [
+     "B: Evidence and commentary",
+     "4",
+     "Specific evidence for every claim, every piece explained (RA: multiple choices)",
+     "Summary, labels without explanation, no line of reasoning"
+    ],
+    [
+     "C: Sophistication",
+     "1",
+     "Significance, tensions, nuance, implications, vivid style, throughout",
+     "\"Since the beginning of time,\" a quick \"some may argue,\" choices in isolation"
+    ]
+   ],
+   "deck": 1
+  },
+  {
+   "title": "Row B levels",
+   "rows": [
+    [
+     "Points",
+     "Looks like"
+    ],
+    [
+     "1",
+     "General evidence, summary"
+    ],
+    [
+     "2",
+     "Some specific evidence, some explanation, no line of reasoning"
+    ],
+    [
+     "3",
+     "Specific evidence for all claims, explanation uneven"
+    ],
+    [
+     "4",
+     "Every piece explained; in RA, how multiple choices serve the purpose"
+    ]
+   ],
+   "deck": 1
+  },
+  {
+   "title": "RA body paragraph",
+   "rows": [
+    [
+     "Sentence",
+     "Job",
+     "Starts like"
+    ],
+    [
+     "Topic sentence",
+     "What + why",
+     "\"First, Banneker praises... in order to...\""
+    ],
+    [
+     "Evidence",
+     "Where",
+     "\"Take, for example, how...\""
+    ],
+    [
+     "Commentary (2+)",
+     "How",
+     "\"This exposes / highlights / evokes...\""
+    ],
+    [
+     "Closing",
+     "Back to purpose",
+     "\"All of this would move...\""
+    ]
+   ],
+   "deck": 2
+  }
+ ],
+ "cheat": [
+  {
+   "title": "RA thesis template",
+   "kind": "list",
+   "items": [
+    "In the (genre) (title), (context), (author) (choice 1), (choice 2) and (choice 3) in order to (what the audience should understand), ultimately moving (audience) to (what they should do).",
+    "Never \"to convey his message.\" Never \"ethos, pathos, logos.\" Never \"uses.\""
+   ]
+  },
+  {
+   "title": "RA steps",
+   "kind": "list",
+   "items": [
+    "TAG → command → conquer question (\"What...?\") → inform + persuade.",
+    "Six pieces of evidence: 2 beginning, 2 middle, 2 end.",
+    "Group by choice, not line by line. HOW, not WHAT.",
+    "Glass slipper: abstract ideas, tie to purpose (metaphor), universal application. No question at the end."
+   ]
+  },
+  {
+   "title": "Argument steps",
+   "kind": "list",
+   "items": [
+    "Gut reaction, then REHUGO for both sides.",
+    "Specific (S) evidence; argue the side with more of it.",
+    "Thesis says why, not just agree or disagree.",
+    "Counterargument: concede, then rebut or refute.",
+    "Drop \"I think\"; formal register."
+   ]
+  },
+  {
+   "title": "Mistakes to avoid",
+   "kind": "list",
+   "items": [
+    "Vague choice in the thesis: name it exactly.",
+    "Switching effects: one purpose through every paragraph.",
+    "Topic sentence must match the paragraph; one job per paragraph.",
+    "Fewer pieces of evidence, each analyzed; no lists of numbers.",
+    "Commentary that says how, not \"a beautiful image.\"",
+    "Label choices correctly; make \"this\" clear."
+   ]
+  }
+ ],
+ "topicDeck": {
+  "Rhetorical analysis essay": 2,
+  "Argument essay": 3
+ }
+}

@@ -1,0 +1,737 @@
+{
+ "Commonality": [
+  {
+   "q": "The three novels come from different centuries, yet they share one ___: a narrator who can't be trusted.",
+   "right": "commonality",
+   "wrong": [
+    [
+     "consensus",
+     "Consensus is agreement among people, not a shared trait."
+    ],
+    [
+     "insurrection",
+     "An uprising, not a shared trait."
+    ],
+    [
+     "multitude",
+     "Multitude is a large number."
+    ]
+   ],
+   "exp": "A shared feature is a commonality."
+  }
+ ],
+ "Consensus": [
+  {
+   "q": "After two hours of debate, the student council finally reached a ___ on the dance theme.",
+   "right": "consensus",
+   "wrong": [
+    [
+     "dissent",
+     "Dissent is disagreement, the opposite."
+    ],
+    [
+     "commonality",
+     "A shared trait, not an agreement reached."
+    ],
+    [
+     "solidarity",
+     "Unity of feeling, not a decision."
+    ]
+   ],
+   "exp": "General agreement is consensus."
+  }
+ ],
+ "Contradict": [
+  {
+   "q": "Security footage shows him at the mall, which contradicts his claim that he was home. What does the footage do to his claim?",
+   "right": "Shows the opposite is true",
+   "wrong": [
+    [
+     "Praises the claim and makes it sound even more believable to the jury",
+     "That would be extol."
+    ],
+    [
+     "Moves up and down with it",
+     "That's correlate."
+    ],
+    [
+     "Guesses at it",
+     "That's surmise."
+    ]
+   ],
+   "exp": "To contradict is to assert or show the opposite."
+  }
+ ],
+ "Correlate": [
+  {
+   "q": "The study found that hours of sleep ___ with test scores: more sleep, higher scores.",
+   "right": "correlate",
+   "wrong": [
+    [
+     "contradict",
+     "They move together, not oppose."
+    ],
+    [
+     "waver",
+     "Waver means become unsteady."
+    ],
+    [
+     "refute",
+     "Refute means prove wrong."
+    ]
+   ],
+   "exp": "A change in one goes with a change in the other."
+  }
+ ],
+ "Dissent": [
+  {
+   "q": "Seven justices agreed; two chose to ___, writing their own opinion against the ruling.",
+   "right": "dissent",
+   "wrong": [
+    [
+     "rescind",
+     "Rescind means cancel a law or decision."
+    ],
+    [
+     "extol",
+     "Praise isn't disagreement."
+    ],
+    [
+     "relegate",
+     "Relegate means demote."
+    ]
+   ],
+   "exp": "Disagreeing with the majority is dissent."
+  }
+ ],
+ "Extol": [
+  {
+   "q": "In her speech, the coach ___ the virtues of early practice, calling it the team's secret weapon.",
+   "right": "extolled",
+   "wrong": [
+    [
+     "vilified",
+     "Vilify is to attack, the opposite."
+    ],
+    [
+     "reproved",
+     "Reprove is to scold."
+    ],
+    [
+     "refuted",
+     "Refute is to disprove."
+    ]
+   ],
+   "exp": "Enthusiastic praise."
+  }
+ ],
+ "Incontrovertible": [
+  {
+   "q": "A lawyer calls the fingerprint evidence incontrovertible. What is she saying about it?",
+   "right": "No one can reasonably dispute it",
+   "wrong": [
+    [
+     "It is weak and could easily be explained away by the other side in court",
+     "That's tenuous."
+    ],
+    [
+     "It is fake",
+     "That's spurious."
+    ],
+    [
+     "It is unimportant",
+     "That's trivial."
+    ]
+   ],
+   "exp": "Incontrovertible means impossible to deny."
+  }
+ ],
+ "Inhabitants": [
+  {
+   "q": "After the wildfire, the town's ___ waited in shelters until it was safe to go home.",
+   "right": "inhabitants",
+   "wrong": [
+    [
+     "populace",
+     "Close, but populace means the general public of a country or region."
+    ],
+    [
+     "multitude",
+     "A large number, not residents."
+    ],
+    [
+     "insurrection",
+     "An uprising."
+    ]
+   ],
+   "exp": "People who live in a place."
+  }
+ ],
+ "Insurrection": [
+  {
+   "q": "Which event is an insurrection?",
+   "right": "An armed group storms the capital to topple the government",
+   "wrong": [
+    [
+     "Two justices write a dissent disagreeing with the court's majority opinion on a case",
+     "That's dissent, done within the system."
+    ],
+    [
+     "A town council votes to repeal a law",
+     "That's rescinding."
+    ],
+    [
+     "Fans march in solidarity",
+     "Peaceful unity, not an uprising."
+    ]
+   ],
+   "exp": "A violent uprising against authority."
+  }
+ ],
+ "Invalidate": [
+  {
+   "q": "A single missing signature can ___ the entire contract.",
+   "right": "invalidate",
+   "wrong": [
+    [
+     "correlate",
+     "Correlate means change together."
+    ],
+    [
+     "permeate",
+     "Permeate means spread through."
+    ],
+    [
+     "contradict",
+     "A missing signature doesn't assert the opposite of anything."
+    ]
+   ],
+   "exp": "Take away its legal force."
+  }
+ ],
+ "Judicious": [
+  {
+   "q": "With only $50 left for the trip, she had to be ___ about every purchase.",
+   "right": "judicious",
+   "wrong": [
+    [
+     "magnanimous",
+     "Generous to a rival, not careful with money."
+    ],
+    [
+     "vehement",
+     "Forceful, not careful."
+    ],
+    [
+     "spurious",
+     "Fake."
+    ]
+   ],
+   "exp": "Wise and careful."
+  }
+ ],
+ "Lucid": [
+  {
+   "q": "The teacher's ___ explanation finally made syllogisms make sense.",
+   "right": "lucid",
+   "wrong": [
+    [
+     "tenuous",
+     "Weak, not clear."
+    ],
+    [
+     "odious",
+     "Hateful."
+    ],
+    [
+     "viable",
+     "Workable, not clear."
+    ]
+   ],
+   "exp": "Clear and easy to understand."
+  }
+ ],
+ "Magnanimous": [
+  {
+   "q": "Though she lost the election, she was ___, congratulating her opponent and offering to help.",
+   "right": "magnanimous",
+   "wrong": [
+    [
+     "judicious",
+     "Careful, not generous to a rival."
+    ],
+    [
+     "vehement",
+     "Forceful."
+    ],
+    [
+     "incontrovertible",
+     "Undeniable; describes facts, not kindness."
+    ]
+   ],
+   "exp": "Generous toward a rival."
+  }
+ ],
+ "Multitude": [
+  {
+   "q": "The new law affects a ___ of programs, from school lunches to bus routes.",
+   "right": "multitude",
+   "wrong": [
+    [
+     "commonality",
+     "A shared trait, not a large number."
+    ],
+    [
+     "consensus",
+     "Agreement."
+    ],
+    [
+     "populace",
+     "The public."
+    ]
+   ],
+   "exp": "A large number."
+  }
+ ],
+ "Odious": [
+  {
+   "q": "Most voters found the plan to close every public library ___.",
+   "right": "odious",
+   "wrong": [
+    [
+     "lucid",
+     "Clear, not hateful."
+    ],
+    [
+     "pivotal",
+     "Crucial, not disliked."
+    ],
+    [
+     "succinct",
+     "Brief."
+    ]
+   ],
+   "exp": "Arousing strong dislike."
+  }
+ ],
+ "Permeate": [
+  {
+   "q": "The smell of burnt popcorn began to ___ the entire dorm.",
+   "right": "permeate",
+   "wrong": [
+    [
+     "segregate",
+     "Separate, the opposite of spreading."
+    ],
+    [
+     "preclude",
+     "Prevent."
+    ],
+    [
+     "relegate",
+     "Demote."
+    ]
+   ],
+   "exp": "Spread through every part."
+  }
+ ],
+ "Pivotal": [
+  {
+   "q": "The Seneca Falls Convention was a ___ moment in the fight for women's rights.",
+   "right": "pivotal",
+   "wrong": [
+    [
+     "trivial",
+     "The opposite: unimportant."
+    ],
+    [
+     "tenuous",
+     "Weak."
+    ],
+    [
+     "spurious",
+     "Fake."
+    ]
+   ],
+   "exp": "Of crucial importance."
+  }
+ ],
+ "Populace": [
+  {
+   "q": "The president's address was meant to calm a frightened ___.",
+   "right": "populace",
+   "wrong": [
+    [
+     "inhabitants",
+     "Close, but inhabitants live in a particular place, not a nation's public."
+    ],
+    [
+     "multitude",
+     "Just a large number."
+    ],
+    [
+     "consensus",
+     "Agreement."
+    ]
+   ],
+   "exp": "The general public of a country."
+  }
+ ],
+ "Preclude": [
+  {
+   "q": "A sprained ankle may ___ him from playing in Friday's game.",
+   "right": "preclude",
+   "wrong": [
+    [
+     "permeate",
+     "Spread through."
+    ],
+    [
+     "correlate",
+     "Change together."
+    ],
+    [
+     "extol",
+     "Praise."
+    ]
+   ],
+   "exp": "Prevent in advance."
+  }
+ ],
+ "Refute": [
+  {
+   "q": "The scientist used new data to ___ the claim that the river was safe to drink.",
+   "right": "refute",
+   "wrong": [
+    [
+     "surmise",
+     "Surmise is to guess, not to disprove."
+    ],
+    [
+     "extol",
+     "Praise."
+    ],
+    [
+     "waver",
+     "Hesitate."
+    ]
+   ],
+   "exp": "Prove a claim wrong."
+  }
+ ],
+ "Relegate": [
+  {
+   "q": "After the merger, her office was ___ to a windowless room in the basement.",
+   "right": "relegated",
+   "wrong": [
+    [
+     "segregated",
+     "Separated, but relegate means moved to a lower place."
+    ],
+    [
+     "rescinded",
+     "Canceled."
+    ],
+    [
+     "extolled",
+     "Praised."
+    ]
+   ],
+   "exp": "Moved to a lower position."
+  }
+ ],
+ "Reprove": [
+  {
+   "q": "The principal gently ___ the students for leaving trash in the hallway.",
+   "right": "reproved",
+   "wrong": [
+    [
+     "vilified",
+     "Vilify is harsh, abusive attack; reprove is a gentle scolding."
+    ],
+    [
+     "extolled",
+     "Praised."
+    ],
+    [
+     "refuted",
+     "Disproved."
+    ]
+   ],
+   "exp": "A gentle scolding to correct a fault."
+  }
+ ],
+ "Rescind": [
+  {
+   "q": "After the protests, the board voted to ___ the new dress code.",
+   "right": "rescind",
+   "wrong": [
+    [
+     "relegate",
+     "Demote."
+    ],
+    [
+     "preclude",
+     "Prevent beforehand."
+    ],
+    [
+     "dissent",
+     "Disagree."
+    ]
+   ],
+   "exp": "Cancel or repeal."
+  }
+ ],
+ "Segregate": [
+  {
+   "q": "The museum ___ the fragile artifacts in a separate climate-controlled room.",
+   "right": "segregated",
+   "wrong": [
+    [
+     "permeated",
+     "Spread through."
+    ],
+    [
+     "correlated",
+     "Linked."
+    ],
+    [
+     "relegated",
+     "Demoted, not just separated."
+    ]
+   ],
+   "exp": "Set apart from the rest."
+  }
+ ],
+ "Solidarity": [
+  {
+   "q": "Students wore green ribbons in ___ with the classmate recovering in the hospital.",
+   "right": "solidarity",
+   "wrong": [
+    [
+     "dissent",
+     "Disagreement."
+    ],
+    [
+     "surfeit",
+     "Too much."
+    ],
+    [
+     "insurrection",
+     "Uprising."
+    ]
+   ],
+   "exp": "Unity with a shared cause."
+  }
+ ],
+ "Spurious": [
+  {
+   "q": "The website's ___ statistics looked official but were completely made up.",
+   "right": "spurious",
+   "wrong": [
+    [
+     "incontrovertible",
+     "The opposite: undeniable."
+    ],
+    [
+     "lucid",
+     "Clear."
+    ],
+    [
+     "pivotal",
+     "Crucial."
+    ]
+   ],
+   "exp": "False while seeming genuine."
+  }
+ ],
+ "Succinct": [
+  {
+   "q": "The AP rubric rewards a ___ thesis: clear and in few words.",
+   "right": "succinct",
+   "wrong": [
+    [
+     "tenuous",
+     "Weak."
+    ],
+    [
+     "vehement",
+     "Forceful."
+    ],
+    [
+     "odious",
+     "Hateful."
+    ]
+   ],
+   "exp": "Concise."
+  }
+ ],
+ "Surfeit": [
+  {
+   "q": "The cafeteria had a ___ of pizza and no vegetables at all.",
+   "right": "surfeit",
+   "wrong": [
+    [
+     "multitude",
+     "Close, but surfeit means too much."
+    ],
+    [
+     "commonality",
+     "Shared trait."
+    ],
+    [
+     "consensus",
+     "Agreement."
+    ]
+   ],
+   "exp": "An overabundance."
+  }
+ ],
+ "Surmise": [
+  {
+   "q": "With no note left behind, we could only ___ that he had gone home early.",
+   "right": "surmise",
+   "wrong": [
+    [
+     "refute",
+     "Refute is to disprove with proof."
+    ],
+    [
+     "rescind",
+     "Cancel."
+    ],
+    [
+     "extol",
+     "Praise."
+    ]
+   ],
+   "exp": "Guess without solid evidence."
+  }
+ ],
+ "Tenuous": [
+  {
+   "q": "The argument rests on a ___ link between video games and grades.",
+   "right": "tenuous",
+   "wrong": [
+    [
+     "incontrovertible",
+     "The opposite: undeniable."
+    ],
+    [
+     "pivotal",
+     "Crucial."
+    ],
+    [
+     "judicious",
+     "Wise."
+    ]
+   ],
+   "exp": "Very weak."
+  }
+ ],
+ "Trivial": [
+  {
+   "q": "Arguing about the font when the essay is due in an hour is ___.",
+   "right": "trivial",
+   "wrong": [
+    [
+     "pivotal",
+     "The opposite: crucial."
+    ],
+    [
+     "viable",
+     "Workable."
+    ],
+    [
+     "odious",
+     "Hateful."
+    ]
+   ],
+   "exp": "Of little importance."
+  }
+ ],
+ "Vehemently": [
+  {
+   "q": "The senator ___ denied the accusations, pounding the podium.",
+   "right": "vehemently",
+   "wrong": [
+    [
+     "succinctly",
+     "Briefly, not forcefully."
+    ],
+    [
+     "judiciously",
+     "Carefully."
+    ],
+    [
+     "magnanimously",
+     "Generously."
+    ]
+   ],
+   "exp": "Forcefully, passionately."
+  }
+ ],
+ "Viable": [
+  {
+   "q": "Without more funding, the after-school program is no longer ___.",
+   "right": "viable",
+   "wrong": [
+    [
+     "trivial",
+     "Unimportant."
+    ],
+    [
+     "lucid",
+     "Clear."
+    ],
+    [
+     "spurious",
+     "Fake."
+    ]
+   ],
+   "exp": "Capable of working."
+  }
+ ],
+ "Vilify": [
+  {
+   "q": "Online critics ___ the referee after the controversial call, calling him a cheat.",
+   "right": "vilified",
+   "wrong": [
+    [
+     "reproved",
+     "Reprove is gentle; this is abusive."
+    ],
+    [
+     "extolled",
+     "Praised."
+    ],
+    [
+     "refuted",
+     "Disproved."
+    ]
+   ],
+   "exp": "Speak about someone abusively."
+  }
+ ],
+ "Waver": [
+  {
+   "q": "Her support for the plan began to ___ when she saw the cost.",
+   "right": "waver",
+   "wrong": [
+    [
+     "permeate",
+     "Spread through."
+    ],
+    [
+     "correlate",
+     "Change together."
+    ],
+    [
+     "rescind",
+     "Cancel."
+    ]
+   ],
+   "exp": "Become uncertain."
+  }
+ ]
+}
