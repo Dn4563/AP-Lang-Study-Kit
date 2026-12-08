@@ -4,6 +4,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
 E = runpy.run_path(os.path.join(HERE, "essays.py"))
 M = runpy.run_path(os.path.join(HERE, "mcq.py"))
+MM = runpy.run_path(os.path.join(HERE, "mcq_mid.py"))
 
 def paras(name):
     return [p.strip() for p in open(os.path.join(HERE, "passages", name + ".txt")).read().split("\n\n") if p.strip()]
@@ -12,6 +13,10 @@ SOURCES = {
  "banneker": {"title": "Benjamin Banneker, letter to Thomas Jefferson (1791), excerpt", "attr": "Public domain. Text as printed in William Wells Brown, The Black Man (1863); a few sentences of the letter are left out between paragraphs.", "label": "Primary source", "paras": paras("banneker")},
  "sentiments": {"title": "Declaration of Sentiments, Seneca Falls Convention (1848), excerpt", "attr": "Public domain. Some of the grievances are left out.", "label": "Primary source", "paras": paras("sentiments")},
  "bush": {"title": "President George W. Bush, address to the nation, September 11, 2001", "attr": "Public domain (a U.S. government work). Full text.", "label": "Primary source", "paras": paras("bush")},
+ "douglass": {"title": "Frederick Douglass, \"What to the Slave Is the Fourth of July?\" (speech in Rochester, New York, July 5, 1852), excerpt", "attr": "Public domain. Text as printed in Douglass, My Bondage and My Freedom (1855); some paragraphs are left out.", "label": "Primary source", "paras": paras("douglass")},
+ "lincoln": {"title": "Abraham Lincoln, Second Inaugural Address (March 4, 1865)", "attr": "Public domain (a U.S. government work). Full text.", "label": "Primary source", "paras": paras("lincoln")},
+ "phones": {"title": MM["PHONES_TITLE"], "attr": "A practice draft written for this kit.", "label": "Practice draft", "paras": MM["PHONES_PARAS"]},
+ "trail": {"title": MM["TRAIL_TITLE"], "attr": "A practice draft written for this kit.", "label": "Practice draft", "paras": MM["TRAIL_PARAS"]},
  "draft": {"title": M["DRAFT_TITLE"], "attr": "A practice draft written for this kit.", "label": "Practice draft", "paras": M["DRAFT_PARAS"]},
 }
 
@@ -27,7 +32,7 @@ def build(prefix, items, seed, src):
     return qs
 
 MC_TIPS = ["Read the questions first, then the passage, so you know what to look for.",
- "These are practice questions written for this kit in the style of the AP exam's reading questions. Your midterm is an essay, so treat them as warm-up for analysis.",
+ "These are practice questions written for this kit in the style of the AP exam's reading questions. Every set here is also in the mock midterm.",
  "\"Primarily\" and \"chiefly\" mean pick the BEST answer: several can be partly true.",
  "Watch for choices that are too extreme or that describe something the passage doesn't do."]
 
@@ -60,9 +65,12 @@ def write(unit_dir, sections):
     json.dump({"sections": sections}, open(p, "w"), indent=1, ensure_ascii=False)
     print("wrote", p, sum(len(s["questions"]) for s in sections), "questions")
 
-write("unit-01-situation", [{"name": "Set A: Reading a speech (9/11 address)", "mode": "practice", "tips": MC_TIPS, "sources": {"bush": SOURCES["bush"]}, "questions": build("A", M["BUSH"], 11, "bush")}])
-write("unit-02-choices", [{"name": "Set B: Reading a declaration (1848)", "mode": "practice", "tips": MC_TIPS, "sources": {"sentiments": SOURCES["sentiments"]}, "questions": build("B", M["SENTIMENTS"], 22, "sentiments")}])
-write("unit-03-argument", [{"name": "Set C: Revising a draft", "mode": "practice", "tips": ["These questions ask how to improve a student's draft, like the AP exam's writing questions.", "Ask what the writer is trying to do in that spot (preview, explain, transition, concede, end), then pick the revision that does it best."] , "sources": {"draft": SOURCES["draft"]}, "questions": build("C", M["DRAFT"], 33, "draft")}])
+def mc(name, key, items, seed, prefix, tips=MC_TIPS):
+    return {"name": name, "mode": "practice", "tips": tips, "sources": {key: SOURCES[key]}, "questions": build(prefix, items, seed, key)}
+DRAFT_TIPS = ["These questions ask how to improve a student's draft, like the AP exam's writing questions.", "Ask what the writer is trying to do in that spot (preview, explain, transition, concede, end), then pick the revision that does it best."]
+write("unit-01-situation", [mc("Set A: Reading a speech (9/11 address)", "bush", M["BUSH"], 11, "A"), mc("Set D: Reading a speech (Douglass, 1852)", "douglass", MM["DOUGLASS"], 44, "D")])
+write("unit-02-choices", [mc("Set B: Reading a declaration (1848)", "sentiments", M["SENTIMENTS"], 22, "B"), mc("Set E: Reading a speech (Lincoln, 1865)", "lincoln", MM["LINCOLN"], 66, "E")])
+write("unit-03-argument", [mc("Set C: Revising a draft", "draft", M["DRAFT"], 33, "C", DRAFT_TIPS), mc("Set F: Revising a draft (phones)", "phones", MM["PHONES"], 77, "F", DRAFT_TIPS), mc("Set G: Revising a draft (rail trail)", "trail", MM["TRAIL"], 88, "G", DRAFT_TIPS)])
 write("unit-05-vocab", [{"name": "Vocabulary check", "mode": "practice", "tips": ["Replace the words in capitals with the word from your list that means the same thing.", "Read the whole sentence: the right word fits both the meaning and the grammar."], "questions": build("V", M["VOCAB"], 55, None)}])
 ras = [essay(e) for e in E["ESSAYS"] if e["kind"] == "ra"]
 args = [essay(e) for e in E["ESSAYS"] if e["kind"] == "arg"]

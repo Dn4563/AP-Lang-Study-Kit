@@ -199,6 +199,472 @@
      "src": "draft"
     }
    ]
+  },
+  {
+   "name": "Set F: Revising a draft (phones)",
+   "mode": "practice",
+   "tips": [
+    "These questions ask how to improve a student's draft, like the AP exam's writing questions.",
+    "Ask what the writer is trying to do in that spot (preview, explain, transition, concede, end), then pick the revision that does it best."
+   ],
+   "sources": {
+    "phones": {
+     "title": "A student's draft: \"Bell to Bell\"",
+     "attr": "A practice draft written for this kit.",
+     "label": "Practice draft",
+     "paras": [
+      "(1) Last spring, our school tried an experiment: for one month, phones went into locked pouches at the first bell and came out at the last one. (2) Teachers reported that classes started on time more often. (3) The school board should make the bell-to-bell phone policy permanent.",
+      "(4) The strongest reason is attention. (5) A phone face-down on a desk still pulls at a student, because every buzz is a question that has to be ignored. (6) During the pilot month, my English class finished two more chapters of our novel than the class before us had by the same date. (7) That is not proof by itself, but it matches what students wrote in the survey afterward: they could finally follow a whole discussion.",
+      "(8) The policy also changed lunch. (9) Before the pilot, the cafeteria was quiet in an odd way, with tables of students scrolling side by side. (10) During the pilot, people played cards, argued about sports, and met students they had never talked to.",
+      "(11) Some parents worry that they will not be able to reach their children in an emergency. (12) That worry is serious. (13) The front office has a phone line that is always staffed, and teachers already carry radios. (14) A student who truly needs a phone during the day can ask the nurse or the office.",
+      "(15) Phones are not the enemy. (16) But a school day has only so many hours, and they should belong to the people in the room."
+     ]
+    }
+   },
+   "questions": [
+    {
+     "id": "F1",
+     "type": "mcq",
+     "skill": "Reasoning and organization",
+     "topic": "Reasoning and organization",
+     "stem": "The writer wants to revise sentence 3 so it previews the line of reasoning of the whole draft. Which version is best?",
+     "options": [
+      "The school board should keep the policy permanently, because phones are a very serious problem today.",
+      "The school board should consider whether the policy worked, since the results of the pilot were mixed.",
+      "The school board should make the policy permanent so that classes start on time as often as possible.",
+      "Keep the policy: it restores focus, revives lunch, and still keeps students safe."
+     ],
+     "ans": 3,
+     "exp": "The body covers attention (paragraph 2), lunch (3), and the safety worry (4); the best thesis names all three.",
+     "why": [
+      "\"A serious problem\" doesn't preview the draft's three reasons.",
+      "The draft doesn't call the results mixed; it argues for the policy.",
+      "Starting on time is one detail, not the line of reasoning.",
+      ""
+     ],
+     "src": "phones"
+    },
+    {
+     "id": "F2",
+     "type": "mcq",
+     "skill": "Claims and evidence",
+     "topic": "Claims and evidence",
+     "stem": "The writer wants to add a sentence after sentence 5 to support the claim that a silent phone still distracts. Which is best?",
+     "options": [
+      "Many of the phones that students carry cost more than a month of school lunches.",
+      "In the survey, most students said they checked a silent phone during each class.",
+      "Some teachers have allowed phones in class for research on certain group projects.",
+      "The pouches used in the pilot were bought from a company that makes them for concerts."
+     ],
+     "ans": 1,
+     "exp": "Evidence must match the exact claim: a phone that makes no sound still pulls attention.",
+     "why": [
+      "Price is off topic; it doesn't show distraction.",
+      "",
+      "This weakens the point and doesn't support it.",
+      "Where the pouches came from says nothing about attention."
+     ],
+     "src": "phones"
+    },
+    {
+     "id": "F3",
+     "type": "mcq",
+     "skill": "Reasoning and organization",
+     "topic": "Reasoning and organization",
+     "stem": "The writer is considering deleting the words \"That is not proof by itself\" from sentence 7. Should the writer keep them?",
+     "options": [
+      "Yes; limiting the claim makes the writer more credible.",
+      "No; admitting any weakness lets the board reject the whole argument.",
+      "No; the words repeat a point already made in sentence 6 of the draft.",
+      "Yes; the words show that the pilot month failed to change anything."
+     ],
+     "ans": 0,
+     "exp": "One class's pace is thin evidence; saying so, then adding the survey, is a careful qualification.",
+     "why": [
+      "",
+      "Qualifying a claim builds trust; it doesn't sink the argument.",
+      "Sentence 6 gives the evidence; it never admits a limit.",
+      "The words limit the claim; they don't say the pilot failed."
+     ],
+     "src": "phones"
+    },
+    {
+     "id": "F4",
+     "type": "mcq",
+     "skill": "Reasoning and organization",
+     "topic": "Reasoning and organization",
+     "stem": "The writer wants to revise sentence 8 to link the second paragraph to the third. Which version is best?",
+     "options": [
+      "In conclusion, lunch was also changed by the new policy.",
+      "However, lunch turned out to be a very different story.",
+      "The pouches helped outside class too, starting at lunch.",
+      "Lunch is the most important part of the day for students."
+     ],
+     "ans": 2,
+     "exp": "\"Outside class too\" ties the new point (lunch) to the old one (class) and shows the same cause at work.",
+     "why": [
+      "\"In conclusion\" marks an ending, not the next reason.",
+      "\"However\" signals a contrast, but lunch also improved.",
+      "",
+      "This claim is unsupported and doesn't link to attention."
+     ],
+     "src": "phones"
+    },
+    {
+     "id": "F5",
+     "type": "mcq",
+     "skill": "Style",
+     "topic": "Style",
+     "stem": "In sentence 9, the phrase \"quiet in an odd way\" mainly helps the writer",
+     "options": [
+      "make the isolation phones cause easy to picture",
+      "suggest that the cafeteria staff kept students silent",
+      "show that students preferred a quiet lunch to a loud one",
+      "argue that phones should be banned from all public places"
+     ],
+     "ans": 0,
+     "exp": "A cafeteria is expected to be loud; \"odd\" quiet sets up the contrast in sentence 10.",
+     "why": [
+      "",
+      "The quiet comes from scrolling, not from rules.",
+      "The draft presents the quiet as a loss.",
+      "The draft argues only about the school day."
+     ],
+     "src": "phones"
+    },
+    {
+     "id": "F6",
+     "type": "mcq",
+     "skill": "Reasoning and organization",
+     "topic": "Reasoning and organization",
+     "stem": "The writer wants to revise sentence 12 to acknowledge the parents' worry while leading into the response in sentences 13-14. Which version is best?",
+     "options": [
+      "That worry is common, but most parents do not really mean it.",
+      "That worry is serious, and it is the strongest reason to drop the policy.",
+      "That worry is fair, and the school already has an answer.",
+      "That worry is serious, so the board should study it for another year."
+     ],
+     "ans": 2,
+     "exp": "A concession that pivots (\"and the school already has an answer\") sets up the rebuttal.",
+     "why": [
+      "It dismisses the parents instead of answering them.",
+      "That concedes the whole argument.",
+      "",
+      "It delays the decision the draft is asking for."
+     ],
+     "src": "phones"
+    },
+    {
+     "id": "F7",
+     "type": "mcq",
+     "skill": "Rhetorical situation",
+     "topic": "Rhetorical situation",
+     "stem": "The writer will read the draft aloud to the school board. Which sentence, added after sentence 14, best speaks to the board's concerns as the people who run the school?",
+     "options": [
+      "Students will thank the board for years for making their school days better.",
+      "The pouches cost little, and the pilot needed no new staff.",
+      "Other countries have banned phones in schools for many years now, and done well.",
+      "Parents who disagree can always choose to send their children to another school."
+     ],
+     "ans": 1,
+     "exp": "Board members weigh cost and staffing; the right answer meets them there.",
+     "why": [
+      "Gratitude isn't a concern the board must weigh in a decision.",
+      "",
+      "Vague and unsourced; it doesn't address running this school.",
+      "It insults part of the board's community."
+     ],
+     "src": "phones"
+    },
+    {
+     "id": "F8",
+     "type": "mcq",
+     "skill": "Reasoning and organization",
+     "topic": "Reasoning and organization",
+     "stem": "The writer wants to add this sentence to the third paragraph: \"Some students said they also slept better during the pilot.\" Should the writer add it?",
+     "options": [
+      "Yes; it adds a strong reason that the board will find convincing.",
+      "Yes; it shows that the policy helped every student at the school.",
+      "No; it argues against the claim that phones distract students.",
+      "No; it strays from the paragraph's focus on lunch."
+     ],
+     "ans": 3,
+     "exp": "Each paragraph develops one reason; sleep belongs nowhere in this line of reasoning.",
+     "why": [
+      "It's a new, unsupported reason that doesn't fit the paragraph.",
+      "\"Some students\" doesn't show that every student was helped.",
+      "Better sleep wouldn't argue against that claim.",
+      ""
+     ],
+     "src": "phones"
+    },
+    {
+     "id": "F9",
+     "type": "mcq",
+     "skill": "Style",
+     "topic": "Style",
+     "stem": "Sentence 10 lists \"played cards, argued about sports, and met students they had never talked to.\" The list mainly serves to",
+     "options": [
+      "prove that students' grades rose while the pilot was underway",
+      "contrast the pilot's lively lunches with the silent ones",
+      "suggest that the cafeteria needs more tables and more games",
+      "argue that students should be allowed to argue during class"
+     ],
+     "ans": 1,
+     "exp": "Three active verbs answer the odd quiet of sentence 9 with noise and connection.",
+     "why": [
+      "It describes social life, not grades.",
+      "",
+      "Furniture and supplies aren't the point.",
+      "The scene is lunch, not class."
+     ],
+     "src": "phones"
+    },
+    {
+     "id": "F10",
+     "type": "mcq",
+     "skill": "Reasoning and organization",
+     "topic": "Reasoning and organization",
+     "stem": "The writer wants to add a final sentence after sentence 16 that calls the board to act and echoes the opening. Which is best?",
+     "options": [
+      "One month showed what a full school year could look like.",
+      "Phones will always be a part of life, so students must learn to use them well.",
+      "In the end, every school must decide for itself what is best for its students.",
+      "Teachers, parents, and students all have opinions about phones in our schools."
+     ],
+     "ans": 0,
+     "exp": "It recalls the month-long pilot from sentence 1 and points to the decision the board can make.",
+     "why": [
+      "",
+      "This undercuts the draft's own call for the policy.",
+      "It is vague and asks for no action from this board.",
+      "This restates the debate; it doesn't call for action."
+     ],
+     "src": "phones"
+    }
+   ]
+  },
+  {
+   "name": "Set G: Revising a draft (rail trail)",
+   "mode": "practice",
+   "tips": [
+    "These questions ask how to improve a student's draft, like the AP exam's writing questions.",
+    "Ask what the writer is trying to do in that spot (preview, explain, transition, concede, end), then pick the revision that does it best."
+   ],
+   "sources": {
+    "trail": {
+     "title": "A student's draft: \"The Old Line\"",
+     "attr": "A practice draft written for this kit.",
+     "label": "Practice draft",
+     "paras": [
+      "(1) For twelve years the old freight line behind Fulton Street has carried nothing but weeds. (2) Neighbors use it as a shortcut anyway, stepping over loose ties and broken glass. (3) The city council should turn the abandoned line into a paved trail.",
+      "(4) A trail would give people a safe way to move. (5) Fulton Street has no bike lane. (6) Its sidewalks end two blocks before the middle school. (7) Children who walk to school now share the road with delivery trucks. (8) A paved path along the line would connect the neighborhood to the school and the library without a single street crossing.",
+      "(9) Trails can also help local businesses. (10) Places that build trails sometimes do better. (11) The empty storefronts at the corner of Fulton and Third could become a stop for people on the trail.",
+      "(12) Critics point out that the city budget is tight. (13) The first mile could be paid for in part by state recreation grants, which the city has never applied for. (14) Volunteers have already offered to clear brush on weekends.",
+      "(15) The line was built to carry goods. (16) It can now carry people."
+     ]
+    }
+   },
+   "questions": [
+    {
+     "id": "G1",
+     "type": "mcq",
+     "skill": "Reasoning and organization",
+     "topic": "Reasoning and organization",
+     "stem": "The writer wants to revise sentence 3 so it previews the line of reasoning of the draft. Which version is best?",
+     "options": [
+      "The city council should turn the line into a trail, because many people in the city like to walk.",
+      "The city council should study whether the line could ever become a trail in the next ten years.",
+      "The city council should turn the line into a trail before the volunteers lose interest and leave.",
+      "The council should pave the line: it is safer, good for business, and affordable."
+     ],
+     "ans": 3,
+     "exp": "The body argues safety (paragraph 2), business (3) and cost (4).",
+     "why": [
+      "It gives one vague reason and misses safety, business and cost.",
+      "It weakens the claim into a study.",
+      "The volunteers are one detail, not the reasoning.",
+      ""
+     ],
+     "src": "trail"
+    },
+    {
+     "id": "G2",
+     "type": "mcq",
+     "skill": "Reasoning and organization",
+     "topic": "Reasoning and organization",
+     "stem": "The writer wants to combine sentences 5 and 6. Which version best keeps both facts and shows how they relate?",
+     "options": [
+      "Fulton has no bike lane, and its sidewalks stop short of the school.",
+      "Fulton has no bike lane, so its sidewalks end two blocks before the middle school.",
+      "Although Fulton has no bike lane, its sidewalks end two blocks before the middle school.",
+      "Fulton has no bike lane, which means the sidewalks end two blocks before the middle school."
+     ],
+     "ans": 0,
+     "exp": "The two facts are parallel problems; \"and\" joins them without inventing a cause or a contrast.",
+     "why": [
+      "",
+      "\"So\" invents a cause: the missing bike lane doesn't end the sidewalks.",
+      "\"Although\" signals a contrast, but both facts point the same way.",
+      "\"Which means\" wrongly makes one fact explain the other."
+     ],
+     "src": "trail"
+    },
+    {
+     "id": "G3",
+     "type": "mcq",
+     "skill": "Claims and evidence",
+     "topic": "Claims and evidence",
+     "stem": "The writer wants to add a sentence after sentence 7 to strengthen the claim that the current route is dangerous. Which is best?",
+     "options": [
+      "Many students would rather ride the bus than walk to school in winter.",
+      "Last year, crossing guards reported three near-misses on Fulton.",
+      "Delivery trucks bring food and supplies to the stores along the street.",
+      "The middle school was built more than fifty years ago, before the line closed."
+     ],
+     "ans": 1,
+     "exp": "Specific, relevant evidence (near-misses on the route) supports \"safe\" in sentence 4.",
+     "why": [
+      "Preferences don't show danger.",
+      "",
+      "It names the trucks' purpose, not a danger.",
+      "The building's age is off topic."
+     ],
+     "src": "trail"
+    },
+    {
+     "id": "G4",
+     "type": "mcq",
+     "skill": "Claims and evidence",
+     "topic": "Claims and evidence",
+     "stem": "Sentence 10 is vague. Which revision gives the most convincing support for sentence 9?",
+     "options": [
+      "After a nearby county opened a rail trail, four shops opened by its entrances.",
+      "Trails are a popular way to spend a weekend for many families across the country today.",
+      "Some business owners say that they would probably like a trail somewhere close to their stores.",
+      "Trails can be used for walking, running, biking, skating and even skiing in the winter."
+     ],
+     "ans": 0,
+     "exp": "A concrete, comparable example (a nearby trail, shops that opened) supports the business claim.",
+     "why": [
+      "",
+      "Popularity isn't evidence that businesses grow.",
+      "A guess about wishes isn't evidence of results.",
+      "It lists uses; it says nothing about business."
+     ],
+     "src": "trail"
+    },
+    {
+     "id": "G5",
+     "type": "mcq",
+     "skill": "Reasoning and organization",
+     "topic": "Reasoning and organization",
+     "stem": "The writer wants to add a word or phrase at the start of sentence 13. Which best shows how it relates to sentence 12?",
+     "options": [
+      "Even so,",
+      "As a result,",
+      "For example,",
+      "Similarly,"
+     ],
+     "ans": 0,
+     "exp": "Sentence 12 concedes a problem; \"Even so\" turns to the rebuttal.",
+     "why": [
+      "",
+      "The grants aren't a result of the tight budget.",
+      "The grants aren't an example of the budget problem.",
+      "The grants answer the critics; they aren't similar to them."
+     ],
+     "src": "trail"
+    },
+    {
+     "id": "G6",
+     "type": "mcq",
+     "skill": "Reasoning and organization",
+     "topic": "Reasoning and organization",
+     "stem": "The writer wants to revise sentence 12 so that it states the critics' concern fairly. Which version is best?",
+     "options": [
+      "Critics who know nothing about trails like to say that money is always tight.",
+      "Critics fairly note that the budget is tight and that repairs already wait.",
+      "Critics point out that the budget is tight, but critics will complain about anything.",
+      "Critics point out that the budget is tight, which proves the trail cannot be built."
+     ],
+     "ans": 1,
+     "exp": "A fair concession (\"fairly note\") earns trust before the rebuttal.",
+     "why": [
+      "It mocks the critics instead of stating their view.",
+      "",
+      "It attacks the people, not their argument.",
+      "It overstates the concern and gives away the argument."
+     ],
+     "src": "trail"
+    },
+    {
+     "id": "G7",
+     "type": "mcq",
+     "skill": "Rhetorical situation",
+     "topic": "Rhetorical situation",
+     "stem": "The writer will present the draft at a city council meeting. Which sentence, added after sentence 14, best addresses the council's likely concern about upkeep?",
+     "options": [
+      "Many people in the neighborhood have been asking for a trail for a long time now.",
+      "A trail would make our city one of the most beautiful places in the whole state.",
+      "The parks department already mows the strip twice a year.",
+      "Council members who vote against the trail will have to explain their votes to voters."
+     ],
+     "ans": 2,
+     "exp": "The council weighs costs that never end; showing upkeep is already partly covered answers that.",
+     "why": [
+      "Demand doesn't address upkeep.",
+      "Unsupported praise that ignores upkeep.",
+      "",
+      "A threat, and it says nothing about upkeep."
+     ],
+     "src": "trail"
+    },
+    {
+     "id": "G8",
+     "type": "mcq",
+     "skill": "Reasoning and organization",
+     "topic": "Reasoning and organization",
+     "stem": "The writer is considering adding this sentence to the end of the second paragraph: \"Many neighbors also enjoy watching birds.\" Should the writer add it?",
+     "options": [
+      "Yes; it gives a strong reason that council members will share.",
+      "Yes; it shows that the trail would help every neighbor equally.",
+      "No; it suggests that the trail would be dangerous for wildlife.",
+      "No; it doesn't advance the paragraph's claim about safety."
+     ],
+     "ans": 3,
+     "exp": "A sentence must serve the paragraph's claim; this one drifts from safety.",
+     "why": [
+      "Bird-watching isn't one of the draft's reasons, and it's off the paragraph's point.",
+      "One hobby doesn't show that everyone benefits.",
+      "The sentence says nothing about danger to wildlife.",
+      ""
+     ],
+     "src": "trail"
+    },
+    {
+     "id": "G9",
+     "type": "mcq",
+     "skill": "Style",
+     "topic": "Style",
+     "stem": "The writer ends with two short sentences: \"The line was built to carry goods. It can now carry people.\" What is the main effect?",
+     "options": [
+      "It admits that the trail will cost more than the freight line did.",
+      "It shows that the city still needs freight trains on the old line.",
+      "It echoes the line's past to frame the trail as a new use.",
+      "It changes the subject from the trail to the history of railroads."
+     ],
+     "ans": 2,
+     "exp": "Parallel sentences with the same verb (\"carry\") recast the old line as useful again, echoing sentence 1.",
+     "why": [
+      "No costs are compared.",
+      "It says the line can now serve people instead.",
+      "",
+      "The history serves the point about the trail."
+     ],
+     "src": "trail"
+    }
+   ]
   }
  ]
 }

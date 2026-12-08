@@ -8,14 +8,15 @@
   "examTab": "Practice",
   "midterm": {
     "date": "2026-12-14",
-    "mins": 40,
-    "mc": 0,
+    "mins": 120,
+    "mc": 60,
+    "mcPer": { "u1": 17, "u2": 16, "u3": 27 },
     "laq": 2,
     "laqKinds": ["ra", "arg"],
     "units": ["u1", "u2", "u3", "u4"],
-    "format": "one essay: you choose a rhetorical analysis OR an argument essay. The mock gives you one prompt of each; write the one you would pick",
-    "note": "The 40-minute clock here is about what the AP exam allows per essay; check your class's real time.",
-    "verify": "Date and format from David (Dec 7: Mon Dec 14; students choose a rhetorical analysis or an argument essay). Time limit and period: VERIFY. Vocabulary in the News isn't in the midterm review (VERIFY whether it's tested)."
+    "format": "about 60 multiple-choice questions in passage sets (reading questions on speeches, then writing questions that revise student drafts), then one essay: you choose a rhetorical analysis OR an argument essay. The mock gives you one prompt of each; write the one you would pick",
+    "note": "2 hours in all, like every midterm. The AP exam gives about 1 minute per multiple-choice question and 40 minutes per essay, so aim for about 60 minutes on the multiple choice and 40 on your essay.",
+    "verify": "Date and format from David (Dec 7: Mon Dec 14; students choose a rhetorical analysis or an argument essay; Dec 8: 2 hours, with a multiple-choice section too). The count of about 60 multiple-choice questions is David's estimate: VERIFY. Vocabulary in the News isn't in the midterm review (VERIFY whether it's tested)."
   },
   "units": [
     { "id": "u1", "dir": "unit-01-situation", "label": "Part 1", "title": "The Rhetorical Situation", "blurb": "Rhetoric, SPACEM CAT (speaker, purpose, audience, context, exigence, message, choices, appeals, tone), purpose vs. claim, and the appeals.", "learnMix": true },

@@ -5,7 +5,7 @@
    "mode": "practice",
    "tips": [
     "Read the questions first, then the passage, so you know what to look for.",
-    "These are practice questions written for this kit in the style of the AP exam's reading questions. Your midterm is an essay, so treat them as warm-up for analysis.",
+    "These are practice questions written for this kit in the style of the AP exam's reading questions. Every set here is also in the mock midterm.",
     "\"Primarily\" and \"chiefly\" mean pick the BEST answer: several can be partly true.",
     "Watch for choices that are too extreme or that describe something the passage doesn't do."
    ],
@@ -207,6 +207,230 @@
       ""
      ],
      "src": "bush"
+    }
+   ]
+  },
+  {
+   "name": "Set D: Reading a speech (Douglass, 1852)",
+   "mode": "practice",
+   "tips": [
+    "Read the questions first, then the passage, so you know what to look for.",
+    "These are practice questions written for this kit in the style of the AP exam's reading questions. Every set here is also in the mock midterm.",
+    "\"Primarily\" and \"chiefly\" mean pick the BEST answer: several can be partly true.",
+    "Watch for choices that are too extreme or that describe something the passage doesn't do."
+   ],
+   "sources": {
+    "douglass": {
+     "title": "Frederick Douglass, \"What to the Slave Is the Fourth of July?\" (speech in Rochester, New York, July 5, 1852), excerpt",
+     "attr": "Public domain. Text as printed in Douglass, My Bondage and My Freedom (1855); some paragraphs are left out.",
+     "label": "Primary source",
+     "paras": [
+      "Fellow-citizens, above your national, tumultous joy, I hear the mournful wail of millions, whose chains, heavy and grievous yesterday, are to-day rendered more intolerable by the jubilant shouts that reach them. If I do forget, if I do not faithfully remember those bleeding children of sorrow this day, “may my right hand forget her cunning, and may my tongue cleave to the roof of my mouth!” To forget them, to pass lightly over their wrongs, and to chime in with the popular theme, would be treason most scandalous and shocking, and would make me a reproach before God and the world. My subject, then, fellow-citizens, is AMERICAN SLAVERY. I shall see this day and its popular characteristics from the slave’s point of view. Standing there, identified with the American bondman, making his wrongs mine, I do not hesitate to declare, with all my soul, that the character and conduct of this nation never looked blacker to me than on this Fourth of July. Whether we turn to the declarations of the past, or to the professions of the present, the conduct of the nation seems equally hideous and revolting. America is false to the past, false to the present, and solemnly binds herself to be false to the future. Standing with God and the crushed and bleeding slave on this occasion, I will, in the name of humanity which is outraged, in the name of liberty which is fettered, in the name of the constitution and the bible, which are disregarded and trampled upon, dare to call in question and to denounce, with all the emphasis I can command, everything that serves to perpetuate slavery—the great sin and shame of America! “I will not equivocate; I will not excuse;” I will use the severest language I can command; and yet not one word shall escape me that any man, whose judgment is not blinded by prejudice, or who is not at heart a slaveholder, shall not confess to be right and just.",
+      "But I fancy I hear some one of my audience say, it is just in this circumstance that you and your brother abolitionists fail to make a favorable impression on the public mind. Would you argue more, and denounce less, would you persuade more and rebuke less, your cause would be much more likely to succeed. But, I submit, where all is plain there is nothing to be argued. What point in the anti-slavery creed would you have me argue? On what branch of the subject do the people of this country need light? Must I undertake to prove that the slave is a man? That point is conceded already. Nobody doubts it. The slaveholders themselves acknowledge it in the enactment of laws for their government. They acknowledge it when they punish disobedience on the part of the slave. There are seventy-two crimes in the state of Virginia, which, if committed by a black man (no matter how ignorant he be), subject him to the punishment of death; while only two of these same crimes will subject a white man to the like punishment. What is this but the acknowledgement that the slave is a moral, intellectual, and responsible being. The manhood of the slave is conceded. It is admitted in the fact that southern statute books are covered with enactments forbidding, under severe fines and penalties, the teaching of the slave to read or write. When you can point to any such laws, in reference to the beasts of the field, then I may consent to argue the manhood of the slave. When the dogs in your streets, when the fowls of the air, when the cattle on your hills, when the fish of the sea, and the reptiles that crawl, shall be unable to distinguish the slave from a brute, then will I argue with you that the slave is a man!",
+      "Would you have me argue that man is entitled to liberty? that he is the rightful owner of his own body? You have already declared it. Must I argue the wrongfulness of slavery? Is that a question for republicans? Is it to be settled by the rules of logic and argumentation, as a matter beset with great difficulty, involving a doubtful application of the principle of justice, hard to be understood? How should I look to-day in the presence of Americans, dividing and subdividing a discourse, to show that men have a natural right to freedom, speaking of it relatively and positively, negatively and affirmatively? To do so, would be to make myself ridiculous, and to offer an insult to your understanding. There is not a man beneath the canopy of heaven that does not know that slavery is wrong for him.",
+      "At a time like this, scorching irony, not convincing argument, is needed. Oh! had I the ability, and could I reach the nation’s ear, I would to-day pour out a fiery stream of biting ridicule, blasting reproach, withering sarcasm, and stern rebuke. For it is not light that is needed, but fire; it is not the gentle shower, but thunder. We need the storm, the whirlwind, and the earthquake. The feeling of the nation must be quickened; the conscience of the nation must be roused; the propriety of the nation must be startled; the hypocrisy of the nation must be exposed; and its crimes against God and man must be proclaimed and denounced.",
+      "What to the American slave is your Fourth of July? I answer, a day that reveals to him, more than all other days in the year, the gross injustice and cruelty to which he is the constant victim. To him, your celebration is a sham; your boasted liberty, an unholy license; your national greatness, swelling vanity; your sounds of rejoicing are empty and heartless; your denunciations of tyrants, brass-fronted impudence; your shouts of liberty and equality, hollow mockery; your prayers and hymns, your sermons and thanksgivings, with all your religious parade and solemnity, are to him mere bombast, fraud, deception, impiety, and hypocrisy—a thin veil to cover up crimes which would disgrace a nation of savages. There is not a nation on the earth guilty of practices more shocking and bloody, than are the people of these United States, at this very hour."
+     ]
+    }
+   },
+   "questions": [
+    {
+     "id": "D1",
+     "type": "mcq",
+     "skill": "Rhetorical situation",
+     "topic": "Rhetorical situation",
+     "stem": "In the first paragraph, Douglass's promise to see the day \"from the slave's point of view\" primarily serves to",
+     "options": [
+      "set his view of the holiday against the audience's celebration",
+      "show that he expects the audience to share his view without effort",
+      "suggest that he cannot judge the holiday fairly from where he stands",
+      "announce that the speech will be a history of the Fourth of July"
+     ],
+     "ans": 0,
+     "exp": "He speaks to people celebrating; taking the slave's view turns their joy into the thing he examines.",
+     "why": [
+      "",
+      "He expects resistance; that is why he answers an objection next.",
+      "He claims his view is the just one, not a limited one.",
+      "The subject he names is American slavery, not the holiday's history."
+     ],
+     "src": "douglass"
+    },
+    {
+     "id": "D2",
+     "type": "mcq",
+     "skill": "Style",
+     "topic": "Style",
+     "stem": "The quoted line \"I will not equivocate; I will not excuse\" mainly helps Douglass",
+     "options": [
+      "apologize ahead of time for the anger he is about to express",
+      "signal that his harsh language is chosen, not careless",
+      "show that he has borrowed most of his argument from other writers",
+      "suggest that he is unsure which side of the issue he supports"
+     ],
+     "ans": 1,
+     "exp": "Two short, parallel refusals tell the audience that the severity they hear is a deliberate stance.",
+     "why": [
+      "It refuses to soften anything; it isn't an apology.",
+      "",
+      "One quoted line doesn't make the argument borrowed.",
+      "\"Not equivocate\" means he won't hedge; he is sure."
+     ],
+     "src": "douglass"
+    },
+    {
+     "id": "D3",
+     "type": "mcq",
+     "skill": "Reasoning and organization",
+     "topic": "Reasoning and organization",
+     "stem": "The claim that no word will escape him that any man \"whose judgment is not blinded by prejudice\" would not \"confess to be right and just\" primarily",
+     "options": [
+      "frames disagreement with him as a sign of prejudice",
+      "admits that many fair listeners will reject much of what he says",
+      "promises the audience that he will avoid any language that offends",
+      "shifts the speech's focus from slavery to the nature of judgment"
+     ],
+     "ans": 0,
+     "exp": "He preempts objections: anyone who disagrees is, by his framing, either prejudiced or a slaveholder at heart.",
+     "why": [
+      "",
+      "He claims the opposite: every fair listener will agree.",
+      "He has just promised \"the severest language I can command.\"",
+      "It is one clause about his audience; the subject stays slavery."
+     ],
+     "src": "douglass"
+    },
+    {
+     "id": "D4",
+     "type": "mcq",
+     "skill": "Reasoning and organization",
+     "topic": "Reasoning and organization",
+     "stem": "The second paragraph opens with an imagined listener's advice to \"argue more, and denounce less\" in order to",
+     "options": [
+      "concede that his speech should be gentler than he had planned",
+      "show that abolitionists disagree about whether slavery is wrong",
+      "raise a likely objection to his style so that he can answer it",
+      "introduce a new speaker who will deliver the rest of the address"
+     ],
+     "ans": 2,
+     "exp": "Voicing a counterargument lets him rebut it: where all is plain, there is nothing to argue.",
+     "why": [
+      "He goes on to reject the advice, not accept it.",
+      "The objection is about method, not about whether slavery is wrong.",
+      "",
+      "The voice is imagined; Douglass keeps speaking."
+     ],
+     "src": "douglass"
+    },
+    {
+     "id": "D5",
+     "type": "mcq",
+     "skill": "Claims and evidence",
+     "topic": "Claims and evidence",
+     "stem": "The detail that seventy-two crimes in Virginia bring death for a black man but only two for a white man functions mainly as",
+     "options": [
+      "evidence that slaveholders' own laws admit the slave is a man",
+      "proof that Virginia's laws were harsher than those of other states",
+      "a concession that some laws treat the enslaved and the free alike",
+      "a statistic that shows crime was rising among the enslaved people"
+     ],
+     "ans": 0,
+     "exp": "Punishing someone as a responsible being concedes that he is one; the law contradicts the slaveholder's claim.",
+     "why": [
+      "",
+      "He isn't comparing states; he is reading what the laws assume.",
+      "The numbers show unequal treatment, not equal treatment.",
+      "Nothing is said about how often crimes happen."
+     ],
+     "src": "douglass"
+    },
+    {
+     "id": "D6",
+     "type": "mcq",
+     "skill": "Style",
+     "topic": "Style",
+     "stem": "The sentence beginning \"When the dogs in your streets, when the fowls of the air\" mainly works by",
+     "options": [
+      "listing animals to suggest that slaves were treated like pets",
+      "drawing on nature imagery to soften the speech's harsh tone",
+      "asking the audience to look for laws that protect the animals",
+      "showing through absurdity that the point needs no argument"
+     ],
+     "ans": 3,
+     "exp": "He will argue the point only when animals can't tell a slave from a brute, which will never happen.",
+     "why": [
+      "The list sets an impossible condition; it doesn't describe treatment.",
+      "The image sharpens the scorn; it doesn't soften anything.",
+      "He mentions laws about animals only to show none exist like those for slaves.",
+      ""
+     ],
+     "src": "douglass"
+    },
+    {
+     "id": "D7",
+     "type": "mcq",
+     "skill": "Rhetorical situation",
+     "topic": "Rhetorical situation",
+     "stem": "In the third paragraph, the sentence \"You have already declared it\" primarily",
+     "options": [
+      "accuses the audience of having personally owned enslaved people",
+      "shows that Douglass agrees the question of slavery is hard to settle",
+      "introduces evidence from a law that the audience has never heard of",
+      "turns the nation's own founding ideals against slavery"
+     ],
+     "ans": 3,
+     "exp": "Speaking on the Fourth of July, he reminds Americans that they already proclaimed liberty a natural right.",
+     "why": [
+      "It refers to what the nation declared, not to private conduct.",
+      "He says it is \"plain\"; arguing it would insult them.",
+      "It points to a declaration they know well: liberty as a right.",
+      ""
+     ],
+     "src": "douglass"
+    },
+    {
+     "id": "D8",
+     "type": "mcq",
+     "skill": "Reasoning and organization",
+     "topic": "Reasoning and organization",
+     "stem": "The statement \"it is not light that is needed, but fire\" chiefly serves to",
+     "options": [
+      "admit that his arguments so far have been weak and unclear",
+      "justify his move from reasoning to scorching rebuke",
+      "warn that violence will soon follow if the nation does not change",
+      "contrast the North's ignorance with the South's open cruelty"
+     ],
+     "ans": 1,
+     "exp": "Light (argument) informs; fire (rebuke) rouses a conscience that already knows the truth.",
+     "why": [
+      "He says argument is unneeded, not that his was weak.",
+      "",
+      "\"Fire\" here is rebuke and ridicule, not a threat of violence.",
+      "No regions are contrasted here; the whole nation must be roused."
+     ],
+     "src": "douglass"
+    },
+    {
+     "id": "D9",
+     "type": "mcq",
+     "skill": "Style",
+     "topic": "Style",
+     "stem": "In the last paragraph, the series \"your celebration is a sham; your boasted liberty, an unholy license\" is built mainly on",
+     "options": [
+      "a timeline of how the Fourth of July holiday has changed",
+      "a calm comparison of American and European holiday customs",
+      "pairing each point of national pride with its falseness",
+      "a list of the specific laws that he wants Congress to repeal"
+     ],
+     "ans": 2,
+     "exp": "Parallel clauses with the verb left out (\"your boasted liberty, an unholy license\") hit each value in turn.",
+     "why": [
+      "It is a list of judgments, not events in order.",
+      "The tone is scathing, and Europe isn't compared here.",
+      "",
+      "No laws are named; each item recasts a part of the celebration."
+     ],
+     "src": "douglass"
     }
    ]
   }

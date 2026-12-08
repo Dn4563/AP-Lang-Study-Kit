@@ -17,7 +17,7 @@ These apply to every new unit in this kit, and to any rework of an old one. This
 ## Sources and privacy
 - Class materials are in David's Google Drive: School 2026-27 → AP Lang (Teacher Materials, My Essays & Work, Midterm 2026).
 - Keep the teacher's name, classmates' names and class codes off the site.
-- Don't copy copyrighted passages or question sets onto the site (Fiveable's questions, the 2025 exam's Rez Life passage, newspaper editorials and news quotes). Write our own questions; practice passages are public domain (Banneker 1791, the Declaration of Sentiments 1848, the 9/11 presidential address 2001) or written for the kit.
+- Don't copy copyrighted passages or question sets onto the site (Fiveable's questions, the 2025 exam's Rez Life passage, newspaper editorials and news quotes). Write our own questions; practice passages are public domain (Banneker 1791, the Declaration of Sentiments 1848, Douglass 1852, Lincoln's Second Inaugural 1865, the 9/11 presidential address 2001) or written for the kit.
 - Essays: content in `scripts/content-src/essays.py`; `python3 scripts/content-src/make.py` writes `practice.json`. Every essay part needs a key-word checklist its model passes (npm test checks this).
 
 ## Process
@@ -29,4 +29,6 @@ These apply to every new unit in this kit, and to any rework of an old one. This
 - Before building anything, describe the plan to David in the chat in plain words and wait for his OK.
 
 ## Midterm
-- The midterm (Mon Dec 14) is one essay: each student chooses a rhetorical analysis OR an argument essay (from David). The mock draws one prompt of each kind (`"laq": 2, "laqKinds": ["ra", "arg"]`, `"mc": 0`); the student writes one.
+- The midterm (Mon Dec 14) is 2 hours: a multiple-choice section (about 60 questions, David's estimate, VERIFY) and one essay, where each student chooses a rhetorical analysis OR an argument essay (from David, Dec 7-8).
+- The mock is every MC set in Parts 1-3 (`"mc": 60`, `"mcPer": {"u1": 17, "u2": 16, "u3": 27}`, passage sets stay whole), then one prompt of each essay kind (`"laq": 2, "laqKinds": ["ra", "arg"]`). Adding a set changes the counts: update `mcPer` to match.
+- MC sets are in `scripts/content-src/mcq.py` and `mcq_mid.py`: reading sets on public-domain passages and writing sets that revise drafts written for the kit. Fiveable's printable is a style reference only.

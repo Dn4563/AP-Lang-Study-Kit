@@ -5,7 +5,7 @@
    "mode": "practice",
    "tips": [
     "Read the questions first, then the passage, so you know what to look for.",
-    "These are practice questions written for this kit in the style of the AP exam's reading questions. Your midterm is an essay, so treat them as warm-up for analysis.",
+    "These are practice questions written for this kit in the style of the AP exam's reading questions. Every set here is also in the mock midterm.",
     "\"Primarily\" and \"chiefly\" mean pick the BEST answer: several can be partly true.",
     "Watch for choices that are too extreme or that describe something the passage doesn't do."
    ],
@@ -208,6 +208,207 @@
       "It's resolve."
      ],
      "src": "sentiments"
+    }
+   ]
+  },
+  {
+   "name": "Set E: Reading a speech (Lincoln, 1865)",
+   "mode": "practice",
+   "tips": [
+    "Read the questions first, then the passage, so you know what to look for.",
+    "These are practice questions written for this kit in the style of the AP exam's reading questions. Every set here is also in the mock midterm.",
+    "\"Primarily\" and \"chiefly\" mean pick the BEST answer: several can be partly true.",
+    "Watch for choices that are too extreme or that describe something the passage doesn't do."
+   ],
+   "sources": {
+    "lincoln": {
+     "title": "Abraham Lincoln, Second Inaugural Address (March 4, 1865)",
+     "attr": "Public domain (a U.S. government work). Full text.",
+     "label": "Primary source",
+     "paras": [
+      "At this second appearing to take the oath of the Presidential office there is less occasion for an extended address than there was at the first. Then a statement somewhat in detail of a course to be pursued seemed fitting and proper. Now, at the expiration of four years, during which public declarations have been constantly called forth on every point and phase of the great contest which still absorbs the attention and engrosses the energies of the nation, little that is new could be presented. The progress of our arms, upon which all else chiefly depends, is as well known to the public as to myself, and it is, I trust, reasonably satisfactory and encouraging to all. With high hope for the future, no prediction in regard to it is ventured.",
+      "On the occasion corresponding to this four years ago all thoughts were anxiously directed to an impending civil war. All dreaded it, all sought to avert it. While the inaugural address was being delivered from this place, devoted altogether to saving the Union without war, insurgent agents were in the city seeking to destroy it without war--seeking to dissolve the Union and divide effects by negotiation. Both parties deprecated war, but one of them would make war rather than let the nation survive, and the other would accept war rather than let it perish, and the war came.",
+      "One-eighth of the whole population were colored slaves, not distributed generally over the Union, but localized in the southern part of it. These slaves constituted a peculiar and powerful interest. All knew that this interest was somehow the cause of the war. To strengthen, perpetuate, and extend this interest was the object for which the insurgents would rend the Union even by war, while the Government claimed no right to do more than to restrict the territorial enlargement of it. Neither party expected for the war the magnitude or the duration which it has already attained. Neither anticipated that the cause of the conflict might cease with or even before the conflict itself should cease. Each looked for an easier triumph, and a result less fundamental and astounding. Both read the same Bible and pray to the same God, and each invokes His aid against the other. It may seem strange that any men should dare to ask a just God's assistance in wringing their bread from the sweat of other men's faces, but let us judge not, that we be not judged. The prayers of both could not be answered. That of neither has been answered fully. The Almighty has His own purposes. \"Woe unto the world because of offenses; for it must needs be that offenses come, but woe to that man by whom the offense cometh.\" If we shall suppose that American slavery is one of those offenses which, in the providence of God, must needs come, but which, having continued through His appointed time, He now wills to remove, and that He gives to both North and South this terrible war as the woe due to those by whom the offense came, shall we discern therein any departure from those divine attributes which the believers in a living God always ascribe to Him? Fondly do we hope, fervently do we pray, that this mighty scourge of war may speedily pass away. Yet, if God wills that it continue until all the wealth piled by the bondsman's two hundred and fifty years of unrequited toil shall be sunk, and until every drop of blood drawn with the lash shall be paid by another drawn with the sword, as was said three thousand years ago, so still it must be said \"the judgments of the Lord are true and righteous altogether.\"",
+      "With malice toward none, with charity for all, with firmness in the right as God gives us to see the right, let us strive on to finish the work we are in, to bind up the nation's wounds, to care for him who shall have borne the battle and for his widow and his orphan, to do all which may achieve and cherish a just and lasting peace among ourselves and with all nations."
+     ]
+    }
+   },
+   "questions": [
+    {
+     "id": "E1",
+     "type": "mcq",
+     "skill": "Rhetorical situation",
+     "topic": "Rhetorical situation",
+     "stem": "Lincoln's remark in the first paragraph that \"little that is new could be presented\" primarily serves to",
+     "options": [
+      "lower hopes for new policy and prepare for reflection",
+      "apologize to the audience for how short the war has lasted so far",
+      "suggest that the war's outcome is still too uncertain to discuss",
+      "criticize the newspapers for reporting too much about the war"
+     ],
+     "ans": 0,
+     "exp": "With no new policy to announce, he turns to what the war means.",
+     "why": [
+      "",
+      "The war has lasted four years; he doesn't call that short.",
+      "He calls the progress of the war \"reasonably satisfactory.\"",
+      "He says the public knows the facts; he blames no one."
+     ],
+     "src": "lincoln"
+    },
+    {
+     "id": "E2",
+     "type": "mcq",
+     "skill": "Style",
+     "topic": "Style",
+     "stem": "The sentence ending \"and the war came\" is notable chiefly for",
+     "options": [
+      "using a long list of battles to show how the war began",
+      "placing all of the blame for the war on the Union side",
+      "weighing both sides, then ending on a blunt clause",
+      "quoting the insurgent agents who came to Washington"
+     ],
+     "ans": 2,
+     "exp": "Parallel clauses weigh the two sides; the short ending makes the war seem to arrive like a fact no one chose.",
+     "why": [
+      "No battles are named.",
+      "He says one side would \"make\" war and the other \"accept\" it.",
+      "",
+      "No one is quoted in this sentence."
+     ],
+     "src": "lincoln"
+    },
+    {
+     "id": "E3",
+     "type": "mcq",
+     "skill": "Claims and evidence",
+     "topic": "Claims and evidence",
+     "stem": "The opening statement that \"one-eighth of the whole population were colored slaves\" mainly helps Lincoln",
+     "options": [
+      "ground his claim about the war's cause in a concrete fact",
+      "argue that slavery was spread evenly across all the states",
+      "show that the slave population had grown during the war",
+      "prove that the Government planned to end slavery at once"
+     ],
+     "ans": 0,
+     "exp": "A plain figure leads into \"All knew that this interest was somehow the cause of the war.\"",
+     "why": [
+      "",
+      "He says it was \"localized in the southern part.\"",
+      "No change over time is described.",
+      "He says the Government sought only to restrict its spread."
+     ],
+     "src": "lincoln"
+    },
+    {
+     "id": "E4",
+     "type": "mcq",
+     "skill": "Style",
+     "topic": "Style",
+     "stem": "The repetition of \"same\" in \"Both read the same Bible and pray to the same God\" chiefly",
+     "options": [
+      "mocks Southerners for claiming to be religious",
+      "stresses what both sides share, even at war",
+      "proves that the war was mainly about religion",
+      "shows that the North prayed more sincerely"
+     ],
+     "ans": 1,
+     "exp": "The shared faith sets up his point that both cannot be answered, and he will not judge.",
+     "why": [
+      "He includes both sides; he isn't mocking one.",
+      "",
+      "He has just named slavery as the cause.",
+      "\"Both\" puts them on the same footing."
+     ],
+     "src": "lincoln"
+    },
+    {
+     "id": "E5",
+     "type": "mcq",
+     "skill": "Reasoning and organization",
+     "topic": "Reasoning and organization",
+     "stem": "Coming right after his reference to men \"wringing their bread from the sweat of other men's faces,\" the words \"let us judge not, that we be not judged\" primarily",
+     "options": [
+      "take back his claim that slavery was the cause of the war",
+      "suggest that the North has no moral position on slavery at all",
+      "warn the South that it will be harshly punished after the war",
+      "temper a judgment of slaveholders with humility"
+     ],
+     "ans": 3,
+     "exp": "He states the wrong, then refuses to gloat: a turn that suits reconciliation.",
+     "why": [
+      "He keeps that claim; he only declines to condemn.",
+      "He has just called asking God's help for slavery \"strange.\"",
+      "\"Judge not\" points away from punishment.",
+      ""
+     ],
+     "src": "lincoln"
+    },
+    {
+     "id": "E6",
+     "type": "mcq",
+     "skill": "Reasoning and organization",
+     "topic": "Reasoning and organization",
+     "stem": "Lincoln frames the claim that the war may be God's punishment as a supposition (\"If we shall suppose...\") mainly in order to",
+     "options": [
+      "show that he doubts that slavery is a moral offense at all",
+      "signal that the argument is a joke not to be taken seriously",
+      "prove the claim with evidence from the battles of the war",
+      "offer a hard reading without claiming to know God's will"
+     ],
+     "ans": 3,
+     "exp": "\"The Almighty has His own purposes\": the conditional keeps him humble while still pressing the point.",
+     "why": [
+      "He calls slavery an offense God \"now wills to remove.\"",
+      "The tone is solemn throughout.",
+      "He offers no battle evidence; he reasons from Scripture.",
+      ""
+     ],
+     "src": "lincoln"
+    },
+    {
+     "id": "E7",
+     "type": "mcq",
+     "skill": "Style",
+     "topic": "Style",
+     "stem": "The phrase \"every drop of blood drawn with the lash shall be paid by another drawn with the sword\" chiefly",
+     "options": [
+      "argues that the Union army should treat prisoners more cruelly",
+      "describes a specific battle in which slaves fought for freedom",
+      "pairs lash and sword to cast the war as payment for slavery",
+      "promises that the war will end very soon, whatever its cost"
+     ],
+     "ans": 2,
+     "exp": "The balanced images make the war's suffering a weighed repayment for 250 years of it.",
+     "why": [
+      "It describes a divine reckoning, not a policy.",
+      "No battle is described.",
+      "",
+      "He says it may continue \"until\" the debt is paid."
+     ],
+     "src": "lincoln"
+    },
+    {
+     "id": "E8",
+     "type": "mcq",
+     "skill": "Reasoning and organization",
+     "topic": "Reasoning and organization",
+     "stem": "The final paragraph's series of \"to\" phrases (\"to finish the work,\" \"to bind up the nation's wounds,\" \"to care for him\") mainly marks a shift from",
+     "options": [
+      "praising the army to criticizing its generals",
+      "explaining the war to the duties of peace",
+      "a hopeful tone to a mood of despair and defeat",
+      "domestic matters to a plan for a foreign war"
+     ],
+     "ans": 1,
+     "exp": "\"With malice toward none, with charity for all\" turns reflection into a program for healing.",
+     "why": [
+      "No generals are criticized.",
+      "",
+      "The ending is hopeful: \"a just and lasting peace.\"",
+      "\"All nations\" means peace with them, not war."
+     ],
+     "src": "lincoln"
     }
    ]
   }
