@@ -124,6 +124,38 @@
  ],
  "cheat": [
   {
+   "title": "Big ideas",
+   "kind": "list",
+   "items": [
+    "All essays use the 6-point rubric: thesis (1), evidence and commentary (4), sophistication (1).",
+    "Rhetorical analysis: explain HOW the writer's choices serve the purpose, in the order of the text.",
+    "Argument: take a position, prove it with specific evidence, answer the other side, show why it matters.",
+    "Midterm: you choose ONE essay, rhetorical analysis or argument."
+   ]
+  },
+  {
+   "title": "The 6-point rubric",
+   "kind": "table",
+   "rows": [
+    [
+     "Row",
+     "Earns it (not: ...)"
+    ],
+    [
+     "A: Thesis (1)",
+     "Defensible; RA names the choices (not: restating the prompt, fence-sitting, a fact)"
+    ],
+    [
+     "B: Evidence + commentary (4)",
+     "Specific evidence for every claim, all explained (not: summary, labels)"
+    ],
+    [
+     "C: Sophistication (1)",
+     "Significance, tensions, nuance or implications (not: sweeping generalizations)"
+    ]
+   ]
+  },
+  {
    "title": "RA thesis template",
    "kind": "list",
    "items": [
@@ -132,24 +164,33 @@
    ]
   },
   {
-   "title": "RA steps",
+   "title": "Steps",
    "kind": "list",
    "items": [
-    "TAG → command → conquer question (\"What...?\") → inform + persuade.",
-    "Six pieces of evidence: 2 beginning, 2 middle, 2 end.",
-    "Group by choice, not line by line. HOW, not WHAT.",
-    "Glass slipper: abstract ideas, tie to purpose (metaphor), universal application. No question at the end."
+    "RA: TAG → command → conquer question (\"What...?\") → inform + persuade → 6 pieces of evidence (2 beginning, 2 middle, 2 end).",
+    "RA paragraph: topic sentence (what + why) → evidence (where) → 2+ commentary (how) → back to purpose.",
+    "Argument: gut reaction → REHUGO both sides → pick the side with specific evidence → thesis that says why → 2–3 body paragraphs → counterargument → implications."
    ]
   },
   {
-   "title": "Argument steps",
+   "title": "What the strong 2013 \"ownership\" essays did",
    "kind": "list",
    "items": [
-    "Gut reaction, then REHUGO for both sides.",
-    "Specific (S) evidence; argue the side with more of it.",
-    "Thesis says why, not just agree or disagree.",
-    "Counterargument: concede, then rebut or refute.",
-    "Drop \"I think\"; formal register."
+    "One claim with layers: ownership builds an individual sense of self AND a group identity (sample RR).",
+    "Specific history: in ancient Greece only men with enough property could vote, so property marked who was a citizen (RR).",
+    "A present-day example that extends the history: immigrants buying a house as the sign of the American Dream (RR).",
+    "Two literary works followed closely: King Lear loses land and family, then his identity; Offred loses her family and her name (sample X).",
+    "Balanced, qualified position: ownership helps in moderation, harms when it becomes the only drive (sample BBB)."
+   ]
+  },
+  {
+   "title": "Where the weaker ones lost points",
+   "kind": "list",
+   "items": [
+    "Agreeing with Plato AND Aristotle without explaining how both can be true: no clear position (sample P).",
+    "Restating the prompt or defining ownership as \"when you own something\" (sample F).",
+    "Only personal examples (my car, my soccer) with little explanation: Row B stays low (samples L, B).",
+    "Ideas listed (names, lives, Jordans) without a line of reasoning tying them together (sample WWW)."
    ]
   },
   {
@@ -158,10 +199,9 @@
    "items": [
     "Vague choice in the thesis: name it exactly.",
     "Switching effects: one purpose through every paragraph.",
-    "Topic sentence must match the paragraph; one job per paragraph.",
-    "Fewer pieces of evidence, each analyzed; no lists of numbers.",
-    "Commentary that says how, not \"a beautiful image.\"",
-    "Label choices correctly; make \"this\" clear."
+    "One paragraph, one job; the topic sentence matches it.",
+    "Fewer pieces of evidence, each analyzed.",
+    "Commentary says how, not \"a beautiful image\". Make \"this\" clear."
    ]
   }
  ],

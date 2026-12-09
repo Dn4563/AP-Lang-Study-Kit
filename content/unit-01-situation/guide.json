@@ -107,25 +107,76 @@
  ],
  "cheat": [
   {
-   "title": "SPACEM CAT",
+   "title": "Big ideas",
    "kind": "list",
    "items": [
-    "Speaker: who, and their credibility (or persona).",
-    "Purpose: to + verb; inform (understand) and persuade (do).",
-    "Audience: who, and the values the writer assumes.",
-    "Context: time, place, occasion.",
-    "Exigence: the spark. Why now?",
-    "Message: the main idea.",
-    "Choices, Appeals, Tone: how the writer works."
+    "Rhetoric is the choices a writer makes to reach a purpose with an audience. Every choice depends on the situation.",
+    "Before you analyze, answer SPACEM CAT: who, why, to whom, when, what spark, what message, which choices.",
+    "Purpose is what the writer wants the audience to understand or do; it is not the claim.",
+    "Appeals are named precisely: which emotion, what kind of credibility, which reasoning."
    ]
   },
   {
-   "title": "Appeals",
+   "title": "SPACEM CAT",
    "kind": "list",
    "items": [
-    "Ethos: credibility. Pathos: emotion (name which!). Logos: reason, facts, cause and effect.",
-    "Don't list \"ethos, pathos, logos\" in a thesis: name the specific move.",
-    "Concession builds ethos; audience-specific appeals speak to their priorities."
+    "Speaker: who, and why we trust them (or a persona the author created)",
+    "Purpose: \"to + verb\"; inform (understand) and persuade (do)",
+    "Audience: who, and the values the writer assumes they hold",
+    "Context: time, place, occasion",
+    "Exigence: the spark. Why now?",
+    "Message: the main idea",
+    "Choices, Appeals, Tone: how the writer gets there"
+   ]
+  },
+  {
+   "title": "Comparisons",
+   "kind": "table",
+   "rows": [
+    [
+     "This",
+     "vs. this"
+    ],
+    [
+     "Claim: what the writer argues is true",
+     "Purpose: what the writer wants to happen"
+    ],
+    [
+     "Exigence: the specific spark",
+     "Context: the time, place and occasion around it"
+    ],
+    [
+     "Speaker: the voice in the text",
+     "Author: the real person (can differ: persona)"
+    ],
+    [
+     "Ethos: credibility",
+     "Pathos: a named emotion (pity, pride, fear)"
+    ],
+    [
+     "Logos: reasons, facts, cause and effect",
+     "Sufficient evidence: enough of it for THIS audience"
+    ]
+   ]
+  },
+  {
+   "title": "Cause and effect",
+   "kind": "list",
+   "items": [
+    "Speaker concedes a point → seems fair → ethos goes up.",
+    "Writer misjudges the audience (Sebastian's song) → the appeal fails, however clever.",
+    "Gehrig downplays his illness → the crowd sees gratitude, not self-pity → stronger pathos.",
+    "Bush's tone moves grief → resolve → hope → a shaken nation is steadied."
+   ]
+  },
+  {
+   "title": "Common traps",
+   "kind": "list",
+   "items": [
+    "\"Uses pathos\" earns nothing: name the emotion and say how it moves THIS audience.",
+    "Don't list \"ethos, pathos, logos\" in a thesis; name the specific move.",
+    "Purpose is not \"to convey his message\". Write \"to + verb\" with a real goal.",
+    "The speaker isn't always the author."
    ]
   }
  ],

@@ -139,7 +139,7 @@ ESSAYS = [
  }},
 # ---------------------------------------------------------------- ARG 3: ownership and character
 {"id": "ARG3", "kind": "arg", "src": "", "title": "Argument: ownership and character",
- "lead": "Philosophers have long disagreed about what owning things does to a person. Plato held that owning objects is harmful to a person's character. Aristotle argued that owning material goods helps a person develop moral character. Jean-Paul Sartre widened the idea, saying that we can also come to own intangible things, such as a skill or knowledge we master. Write an essay that argues your position on how ownership affects a person's character.",
+ "lead": "Philosophers have long disagreed about what owning things does to a person. Plato held that owning objects is harmful to a person's character. Aristotle argued that owning material goods helps a person develop moral character. Jean-Paul Sartre widened the idea, saying that we can also come to own intangible things, such as a skill or knowledge we master. Write an essay that argues your position on how ownership affects a person's character. (Based on the 2013 AP exam's argument question on ownership and the self; the cheat sheet shows what real essays on it did.)",
  "parts": {
   "A": ("Ownership shapes character, but what we own matters less than how we come to own it. Possessions handed to us or chased for status tend to corrupt, as Plato feared; things we earn and must care for, including the skills Sartre describes, build responsibility, as Aristotle hoped. Ownership improves character when it demands work and care, and harms it when it becomes a substitute for them.",
         [["ownership", "own"], ["character"], ["work", "care", "earn", "responsibility"]],

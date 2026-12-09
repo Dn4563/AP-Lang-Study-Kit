@@ -1,5 +1,7 @@
 # python3 scripts/content-src/guides.py -> guide.json (chains, tables, cheat sheet) and watch.md for every unit.
-import json, os
+import json, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from cheat import CHEAT
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
 
 def T(title, rows, deck=None):
@@ -94,6 +96,7 @@ G = {
   "(deck 2) The handout calls TAG \"Title, Author, Genre.\" The prep chart in the RA notes shows only \"T:\", \"A (Speaker):\" and \"G:\".",
   "(deck 2) The conquer question never mentions strategies. \"What strategies does Kincaid use?\" is the command, not the conquer question.",
   "(deck 3) The midterm format is from David: you choose a rhetorical analysis OR an argument essay. The time limit is VERIFY; the mock uses 40 minutes, about what the AP exam allows per essay.",
+  "(deck 3) The 2013 \"ownership\" samples in your Midterm 2026 folder have no scores or reader comments. The cheat sheet calls RR, X and BBB the strong ones and P, F, L, B and WWW weaker from reading them against the 6-point rubric, and from the order the file lists them; the actual scores are VERIFY.",
   "(deck 4) These mistakes come from a student's review of their own graded essay. They are the most likely ways to lose Row B points on the midterm.",
  ]},
 "unit-05-vocab": {
@@ -108,6 +111,7 @@ G = {
 
 for d, g in G.items():
     watch = g.pop("watch")
+    if d in CHEAT: g["cheat"] = CHEAT[d]
     json.dump(g, open(os.path.join(ROOT, "content", d, "guide.json"), "w"), indent=1, ensure_ascii=False)
     open(os.path.join(ROOT, "content", d, "watch.md"), "w").write("# Watch out\n\nNotes where your sources disagree, are easy to misread, or need checking. Each starts with the deck it belongs to.\n\n" + "\n".join("- " + w for w in watch) + "\n")
     print("wrote", d)

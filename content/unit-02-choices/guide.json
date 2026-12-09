@@ -123,6 +123,62 @@
  ],
  "cheat": [
   {
+   "title": "Big ideas",
+   "kind": "list",
+   "items": [
+    "Every word and sentence is a choice; analysis says what the choice DOES for the purpose.",
+    "Name the choice precisely, quote it, explain its effect on this audience, tie it to the purpose.",
+    "Arrangement (the order and the mode) is a choice too."
+   ]
+  },
+  {
+   "title": "Must-know terms",
+   "kind": "list",
+   "items": [
+    "Connotation: the feeling a word carries beyond its dictionary meaning",
+    "Concrete diction: physical, vivid words (\"steel\")",
+    "Abstract diction: big ideas (\"freedom\")",
+    "Archaic diction: old-fashioned words that add weight or a scriptural feel",
+    "Periodic sentence: main point held to the end (suspense)",
+    "Loose sentence: main point first, details after",
+    "Parallel structure: equal ideas in the same grammatical form",
+    "Juxtaposition: two things set side by side to show a contrast",
+    "Analogy: explains the unfamiliar through something familiar",
+    "Allusion: a reference to a known text, event or person",
+    "Irony: the gap between what's expected and what happens"
+   ]
+  },
+  {
+   "title": "Comparisons",
+   "kind": "table",
+   "rows": [
+    [
+     "This",
+     "vs. this"
+    ],
+    [
+     "Denotation: dictionary meaning",
+     "Connotation: feeling (house / home)"
+    ],
+    [
+     "Colloquial: casual",
+     "Formal: official"
+    ],
+    [
+     "Coordination: ideas presented as equal",
+     "Subordination: one idea depends on another"
+    ],
+    [
+     "Periodic: point last",
+     "Loose: point first"
+    ],
+    [
+     "Metaphor: says one thing IS another",
+     "Analogy: a longer comparison that explains"
+    ]
+   ]
+  },
+  {
    "title": "How to write about it (teacher's cheat sheet)",
    "kind": "list",
    "items": [
@@ -141,6 +197,15 @@
    "items": [
     "Modes: narration, description, process, exemplification, comparison, classification, definition, cause and effect.",
     "Organization: chronological, order of importance, spatial, past/present/future."
+   ]
+  },
+  {
+   "title": "Common traps",
+   "kind": "list",
+   "items": [
+    "\"Uses diction\" says nothing: every word has diction. Name the kind.",
+    "A paragraph of device labels is summary, not analysis.",
+    "An analogy only works if THIS audience knows the familiar side."
    ]
   }
  ],

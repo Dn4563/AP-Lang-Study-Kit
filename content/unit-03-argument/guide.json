@@ -130,33 +130,77 @@
  ],
  "cheat": [
   {
-   "title": "Claims and theses",
+   "title": "Big ideas",
    "kind": "list",
    "items": [
-    "A claim is arguable: not a topic, not a fact.",
-    "Fact / value (criteria!) / policy (should).",
-    "Closed thesis lists reasons; open doesn't; counterargument thesis concedes then refutes.",
-    "Qualify: \"most,\" \"often,\" not \"always.\""
+    "An argument is a defensible claim supported by a line of reasoning and specific evidence.",
+    "Claims are fact (is it true?), value (is it good? needs criteria) or policy (what should we do?).",
+    "Strong arguments answer the other side (concede, rebut or refute).",
+    "Specific evidence plus commentary wins; general evidence costs credibility."
    ]
   },
   {
-   "title": "Reasoning",
+   "title": "Must-know terms",
    "kind": "list",
    "items": [
-    "Induction: examples → rule. Deduction: rule → case.",
-    "Syllogism: major premise, minor premise, conclusion. Attack a premise.",
-    "Hasty generalization: too few cases. Fix with \"some.\"",
-    "Rogerian: common ground and compromise, not victory."
+    "Defensible claim: a position a reasonable person could disagree with",
+    "Line of reasoning: claims in an order that builds to the thesis",
+    "Qualifying: limiting a claim (\"most\", \"often\") so it holds up",
+    "Induction: many examples lead to a general rule",
+    "Deduction: a general rule applied to a case",
+    "Syllogism: major premise + minor premise → conclusion",
+    "Hasty generalization: a rule from too few cases",
+    "Rogerian argument: build common ground and seek a compromise",
+    "Commentary: explains how the evidence proves the claim",
+    "REHUGO: Reading, Entertainment, History, Universal truths, Government, Observations"
    ]
   },
   {
-   "title": "Evidence",
+   "title": "Comparisons",
+   "kind": "table",
+   "rows": [
+    [
+     "This",
+     "vs. this"
+    ],
+    [
+     "Concession: \"Yes, that's true.\"",
+     "Rebuttal: \"Yes, but...\" / Refutation: \"No, and here's proof.\""
+    ],
+    [
+     "Closed thesis: claim + reasons",
+     "Open thesis: claim only (many reasons)"
+    ],
+    [
+     "Topic: \"single-sex classrooms\"",
+     "Claim: \"single-sex classrooms are ineffective because...\""
+    ],
+    [
+     "General evidence: \"in WWII bad things happened\"",
+     "Specific evidence: a named event, date, detail"
+    ],
+    [
+     "Position: the side you take",
+     "Perspective: the lens you argue from"
+    ]
+   ]
+  },
+  {
+   "title": "Cause and effect",
    "kind": "list",
    "items": [
-    "REHUGO for ideas; label G / SS / S and use S.",
-    "Embed quotes; follow every piece with commentary.",
-    "Order examples so the order builds the reasoning.",
-    "Switch sides if the other side has the specific evidence."
+    "Fact → value → policy: prove the problem, show why it's bad, then propose the fix.",
+    "Attack a premise → the syllogism's conclusion falls.",
+    "Label evidence G / SS / S → argue the side with more S → a stronger essay."
+   ]
+  },
+  {
+   "title": "Common traps",
+   "kind": "list",
+   "items": [
+    "A fact is not a claim; nobody can argue against it.",
+    "Qualify \"always\" and \"never\"; they invite a counterexample.",
+    "Evidence without commentary is a list, not an argument."
    ]
   }
  ],

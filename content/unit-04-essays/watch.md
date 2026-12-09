@@ -7,4 +7,5 @@ Notes where your sources disagree, are easy to misread, or need checking. Each s
 - (deck 2) The handout calls TAG "Title, Author, Genre." The prep chart in the RA notes shows only "T:", "A (Speaker):" and "G:".
 - (deck 2) The conquer question never mentions strategies. "What strategies does Kincaid use?" is the command, not the conquer question.
 - (deck 3) The midterm format is from David: you choose a rhetorical analysis OR an argument essay. The time limit is VERIFY; the mock uses 40 minutes, about what the AP exam allows per essay.
+- (deck 3) The 2013 "ownership" samples in your Midterm 2026 folder have no scores or reader comments. The cheat sheet calls RR, X and BBB the strong ones and P, F, L, B and WWW weaker from reading them against the 6-point rubric, and from the order the file lists them; the actual scores are VERIFY.
 - (deck 4) These mistakes come from a student's review of their own graded essay. They are the most likely ways to lose Row B points on the midterm.
